@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-11-28T17:33:33.490Z",
+  "fetchedAt": "2026-11-28T23:41:38.099Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -297,14 +297,14 @@
         "summary": {
           "name": "Corener",
           "surname": "Hardboiled",
-          "level": 46,
+          "level": 47,
           "race": "Tauren",
           "class": "Druid",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795838776000,
+          "lastUpdated": 1795908254000,
           "honorableKills": 2
         },
         "talents": [
@@ -314,7 +314,7 @@
           },
           {
             "name": "Restoration",
-            "points": 5
+            "points": 6
           }
         ],
         "equipment": [
@@ -606,8 +606,8 @@
         }
       },
       "updated": {
-        "summary": "2026-11-28T07:49:48.423Z",
-        "talents": "2026-11-25T19:17:22.609Z",
+        "summary": "2026-11-28T23:41:38.099Z",
+        "talents": "2026-11-28T23:41:38.099Z",
         "equipment": "2026-11-26T03:34:54.193Z",
         "professions": "2026-11-28T07:49:48.423Z",
         "media": "2026-11-10T19:54:12.713Z"
@@ -628,7 +628,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795818559000,
+          "lastUpdated": 1795901781000,
           "honorableKills": 2
         },
         "talents": [
@@ -659,15 +659,15 @@
           {
             "slot": "Neck",
             "slotType": "NECK",
-            "id": 279859,
-            "name": "Indoctrinated Choker",
-            "quality": "UNCOMMON",
+            "id": 19159,
+            "name": "Woven Ivy Necklace",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133298.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134196.jpg",
             "stats": [
-              "+5 Stamina",
-              "+8 Attack Power",
-              "+6 Spirit"
+              "+9 Agility",
+              "+6 Strength",
+              "+10 Stamina"
             ],
             "enchants": []
           },
@@ -889,7 +889,7 @@
           },
           {
             "name": "Skinning",
-            "skill": 244,
+            "skill": 245,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
             "primary": true
@@ -908,10 +908,10 @@
         }
       },
       "updated": {
-        "summary": "2026-11-27T23:28:13.247Z",
+        "summary": "2026-11-28T23:41:38.099Z",
         "talents": "2026-11-25T08:35:18.291Z",
-        "equipment": "2026-11-24T23:53:58.237Z",
-        "professions": "2026-11-27T23:28:13.247Z",
+        "equipment": "2026-11-28T23:41:38.099Z",
+        "professions": "2026-11-28T23:41:38.099Z",
         "media": "2026-11-10T19:54:12.713Z"
       },
       "error": null
