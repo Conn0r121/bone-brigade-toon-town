@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-11-29T07:28:36.831Z",
+  "fetchedAt": "2026-11-29T17:52:23.380Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -927,7 +927,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795824977000,
+          "lastUpdated": 1795972305000,
           "honorableKills": 0
         },
         "talents": [
@@ -1186,7 +1186,7 @@
         "professions": [
           {
             "name": "Tailoring",
-            "skill": 193,
+            "skill": 195,
             "max": 225,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
             "primary": true
@@ -1219,10 +1219,10 @@
         }
       },
       "updated": {
-        "summary": "2026-11-28T07:49:48.423Z",
+        "summary": "2026-11-29T17:52:23.380Z",
         "talents": "2026-11-26T16:55:32.207Z",
         "equipment": "2026-11-27T23:28:13.247Z",
-        "professions": "2026-11-28T07:49:48.423Z",
+        "professions": "2026-11-29T17:52:23.380Z",
         "media": "2026-11-10T20:19:24.488Z"
       },
       "error": null
@@ -1848,7 +1848,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795932589000,
+          "lastUpdated": 1795974219000,
           "honorableKills": 0
         },
         "talents": [
@@ -1923,17 +1923,19 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 17777,
-            "name": "Relentless Chain",
-            "quality": "UNCOMMON",
+            "id": 8349,
+            "name": "Feathered Breastplate",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132629.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132721.jpg",
             "stats": [
-              "+11 Intellect",
-              "+11 Stamina",
-              "+20 Attack Power"
+              "+10 Intellect",
+              "+19 Spell Power",
+              "+24 Spirit"
             ],
-            "enchants": []
+            "enchants": [
+              "Enchanted: Attack Power +6 and Armor +24"
+            ]
           },
           {
             "slot": "Shirt",
@@ -1949,15 +1951,15 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 270042,
-            "name": "Technician's Bracers",
-            "quality": "UNCOMMON",
+            "id": 272186,
+            "name": "Overgrown Cuffs",
+            "quality": "RARE",
             "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132601.jpg",
             "stats": [
-              "+4 Intellect",
-              "+4 Strength",
-              "+4 Stamina"
+              "+7 Agility",
+              "+7 Stamina",
+              "+14 Attack Power"
             ],
             "enchants": []
           },
@@ -2022,7 +2024,9 @@
               "+11 Intellect",
               "+8 Spell Power"
             ],
-            "enchants": []
+            "enchants": [
+              "Enchanted: Attack Power +6 and Armor +24"
+            ]
           },
           {
             "slot": "Ring 1",
@@ -2079,18 +2083,17 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 9413,
-            "name": "The Rockpounder",
+            "id": 287015,
+            "name": "Supreme Smasher",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133049.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133046.jpg",
             "stats": [
-              "+5 Strength",
-              "+28 Critical Strike"
+              "+18 Strength",
+              "+6 Stamina",
+              "+15 Expertise"
             ],
-            "enchants": [
-              "Windfury 2"
-            ]
+            "enchants": []
           },
           {
             "slot": "Ranged",
@@ -2140,9 +2143,9 @@
         }
       },
       "updated": {
-        "summary": "2026-11-29T07:28:36.831Z",
+        "summary": "2026-11-29T17:52:23.380Z",
         "talents": "2026-11-29T07:28:36.831Z",
-        "equipment": "2026-11-29T07:28:36.831Z",
+        "equipment": "2026-11-29T17:52:23.380Z",
         "professions": "2026-11-24T02:13:09.631Z",
         "media": "2026-11-10T20:19:24.488Z"
       },
