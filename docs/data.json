@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-11-28T23:41:38.099Z",
+  "fetchedAt": "2026-11-29T07:28:36.831Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -297,14 +297,14 @@
         "summary": {
           "name": "Corener",
           "surname": "Hardboiled",
-          "level": 47,
+          "level": 49,
           "race": "Tauren",
           "class": "Druid",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795908254000,
+          "lastUpdated": 1795936884000,
           "honorableKills": 2
         },
         "talents": [
@@ -314,22 +314,22 @@
           },
           {
             "name": "Restoration",
-            "points": 6
+            "points": 8
           }
         ],
         "equipment": [
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 276105,
-            "name": "Scoutmaster's Eyepatch",
-            "quality": "UNCOMMON",
+            "id": 9534,
+            "name": "Engineer's Guild Headpiece",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133148.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133135.jpg",
             "stats": [
-              "+12 Stamina",
-              "+5 Hit",
-              "+10 Spirit"
+              "+10 Spell Damage",
+              "+29 Spell Healing",
+              "+22 Spirit"
             ],
             "enchants": []
           },
@@ -351,14 +351,14 @@
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 9389,
-            "name": "Revelosh's Spaulders of the Boar",
-            "quality": "RARE",
+            "id": 270098,
+            "name": "Dank Shoulderpads",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135056.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135032.jpg",
             "stats": [
-              "+12 Strength",
-              "+12 Spirit"
+              "+4 Agility",
+              "+13 Stamina"
             ],
             "enchants": []
           },
@@ -404,14 +404,15 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 270032,
-            "name": "Cultist's Armguards",
+            "id": 272186,
+            "name": "Overgrown Cuffs",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132611.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132601.jpg",
             "stats": [
+              "+7 Agility",
               "+7 Stamina",
-              "+10 Attack Power"
+              "+14 Attack Power"
             ],
             "enchants": []
           },
@@ -436,15 +437,14 @@
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 9891,
-            "name": "Huntsman's Belt of the Bandit",
+            "id": 17778,
+            "name": "Sagebrush Girdle",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132506.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132514.jpg",
             "stats": [
-              "+4 Agility",
-              "+9 Stamina",
-              "+10 Attack Power"
+              "+9 Intellect",
+              "+11 Agility"
             ],
             "enchants": []
           },
@@ -467,18 +467,17 @@
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 9398,
-            "name": "Worn Running Boots",
+            "id": 17728,
+            "name": "Albino Crocscale Boots",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132536.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
             "stats": [
-              "+13 Agility",
-              "+10 Stamina"
+              "+20 Agility",
+              "+5 Stamina",
+              "+6 Nature Resistance"
             ],
-            "enchants": [
-              "Enchanted: Attack Power +8 and Armor +32"
-            ]
+            "enchants": []
           },
           {
             "slot": "Ring 1",
@@ -566,14 +565,14 @@
         "professions": [
           {
             "name": "Alchemy",
-            "skill": 225,
-            "max": 225,
+            "skill": 300,
+            "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136240.jpg",
             "primary": true
           },
           {
             "name": "Herbalism",
-            "skill": 224,
+            "skill": 226,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
             "primary": true
@@ -606,10 +605,10 @@
         }
       },
       "updated": {
-        "summary": "2026-11-28T23:41:38.099Z",
-        "talents": "2026-11-28T23:41:38.099Z",
-        "equipment": "2026-11-26T03:34:54.193Z",
-        "professions": "2026-11-28T07:49:48.423Z",
+        "summary": "2026-11-29T07:28:36.831Z",
+        "talents": "2026-11-29T07:28:36.831Z",
+        "equipment": "2026-11-29T07:28:36.831Z",
+        "professions": "2026-11-29T07:28:36.831Z",
         "media": "2026-11-10T19:54:12.713Z"
       },
       "error": null
@@ -621,20 +620,20 @@
         "summary": {
           "name": "Trandy",
           "surname": "Reid",
-          "level": 47,
+          "level": 49,
           "race": "Orc",
           "class": "Hunter",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795901781000,
+          "lastUpdated": 1795934954000,
           "honorableKills": 2
         },
         "talents": [
           {
             "name": "Marksmanship",
-            "points": 36
+            "points": 38
           },
           {
             "name": "Beast Mastery",
@@ -705,18 +704,17 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 273026,
-            "name": "Garb of Florid Feathers",
+            "id": 274639,
+            "name": "Sacrificial Chain Vest",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133684.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132747.jpg",
             "stats": [
-              "+15 Intellect",
-              "+9 Agility"
+              "+6 Intellect",
+              "+34 Attack Power",
+              "+16 Spirit"
             ],
-            "enchants": [
-              "Enchanted: Stamina +3 and Armor +24"
-            ]
+            "enchants": []
           },
           {
             "slot": "Shirt",
@@ -760,29 +758,29 @@
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 279882,
-            "name": "Rusted Troll War Belt",
+            "id": 17778,
+            "name": "Sagebrush Girdle",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132498.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132514.jpg",
             "stats": [
               "+9 Intellect",
-              "+4 Stamina",
-              "+12 Attack Power"
+              "+11 Agility"
             ],
             "enchants": []
           },
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 8206,
-            "name": "Tough Scorpid Leggings",
-            "quality": "UNCOMMON",
+            "id": 17754,
+            "name": "Infernal Trickster Leggings",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134592.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134706.jpg",
             "stats": [
-              "+10 Intellect",
-              "+17 Agility"
+              "+8 Intellect",
+              "+20 Agility",
+              "+10 Spirit"
             ],
             "enchants": []
           },
@@ -803,39 +801,38 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
-            "id": 11986,
-            "name": "Thallium Hoop of the Wolf",
-            "quality": "UNCOMMON",
+            "id": 9533,
+            "name": "Masons Fraternity Ring",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133348.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
             "stats": [
-              "+6 Agility",
-              "+6 Spirit"
+              "+14 Agility",
+              "+5 Stamina"
             ],
             "enchants": []
           },
           {
             "slot": "Ring 2",
             "slotType": "FINGER_2",
-            "id": 6748,
-            "name": "Monkey Ring",
+            "id": 11999,
+            "name": "Lodestone Hoop of Agility",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133356.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133344.jpg",
             "stats": [
-              "+5 Agility",
-              "+5 Spirit"
+              "+11 Agility"
             ],
             "enchants": []
           },
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 276895,
-            "name": "Transformative Cocoon",
+            "id": 11122,
+            "name": "Carrot on a Stick",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237431.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
             "stats": [],
             "enchants": []
           },
@@ -870,11 +867,11 @@
           {
             "slot": "Ranged",
             "slotType": "RANGED",
-            "id": 2825,
-            "name": "Bow of Searing Arrows",
-            "quality": "EPIC",
+            "id": 17753,
+            "name": "Verdant Keeper's Aim",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135497.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135491.jpg",
             "stats": [],
             "enchants": []
           }
@@ -889,7 +886,7 @@
           },
           {
             "name": "Skinning",
-            "skill": 245,
+            "skill": 260,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
             "primary": true
@@ -908,10 +905,10 @@
         }
       },
       "updated": {
-        "summary": "2026-11-28T23:41:38.099Z",
-        "talents": "2026-11-25T08:35:18.291Z",
-        "equipment": "2026-11-28T23:41:38.099Z",
-        "professions": "2026-11-28T23:41:38.099Z",
+        "summary": "2026-11-29T07:28:36.831Z",
+        "talents": "2026-11-29T07:28:36.831Z",
+        "equipment": "2026-11-29T07:28:36.831Z",
+        "professions": "2026-11-29T07:28:36.831Z",
         "media": "2026-11-10T19:54:12.713Z"
       },
       "error": null
@@ -1844,20 +1841,20 @@
         "summary": {
           "name": "Chubarious",
           "surname": "Hubbarious",
-          "level": 46,
+          "level": 48,
           "race": "Troll",
           "class": "Shaman",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795845083000,
+          "lastUpdated": 1795932589000,
           "honorableKills": 0
         },
         "talents": [
           {
             "name": "Enhancement",
-            "points": 29
+            "points": 31
           },
           {
             "name": "Restoration",
@@ -1868,15 +1865,14 @@
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 279930,
-            "name": "Saltseer's Helm",
-            "quality": "UNCOMMON",
+            "id": 270099,
+            "name": "Magister Cowl",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133117.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133111.jpg",
             "stats": [
-              "+12 Intellect",
-              "+8 Spell Power",
-              "+5 Spirit"
+              "+8 Mana Regeneration per 5 sec",
+              "+18 Spell Power"
             ],
             "enchants": []
           },
@@ -1927,21 +1923,17 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 10764,
-            "name": "Deathchill Armor",
-            "quality": "RARE",
+            "id": 17777,
+            "name": "Relentless Chain",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132747.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132629.jpg",
             "stats": [
-              "+9 Intellect",
-              "+3 Stamina",
-              "+7 Spell Damage",
-              "+20 Spell Healing",
-              "+15 Spirit"
+              "+11 Intellect",
+              "+11 Stamina",
+              "+20 Attack Power"
             ],
-            "enchants": [
-              "Enchanted: Attack Power +8 and Armor +32"
-            ]
+            "enchants": []
           },
           {
             "slot": "Shirt",
@@ -2035,13 +2027,13 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
-            "id": 273030,
-            "name": "Ring of Power Regulation",
-            "quality": "RARE",
+            "id": 17768,
+            "name": "Woodseed Hoop",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133370.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133360.jpg",
             "stats": [
-              "+3 Mana Regeneration per 5 sec",
+              "+10 Intellect",
               "+6 Spell Power"
             ],
             "enchants": []
@@ -2063,11 +2055,11 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 280766,
-            "name": "Satchel of Potions",
+            "id": 11122,
+            "name": "Carrot on a Stick",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
             "stats": [],
             "enchants": []
           },
@@ -2148,9 +2140,9 @@
         }
       },
       "updated": {
-        "summary": "2026-11-28T07:49:48.423Z",
-        "talents": "2026-11-27T23:28:13.247Z",
-        "equipment": "2026-11-25T08:35:18.291Z",
+        "summary": "2026-11-29T07:28:36.831Z",
+        "talents": "2026-11-29T07:28:36.831Z",
+        "equipment": "2026-11-29T07:28:36.831Z",
         "professions": "2026-11-24T02:13:09.631Z",
         "media": "2026-11-10T20:19:24.488Z"
       },
