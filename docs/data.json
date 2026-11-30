@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-11-30T00:17:23.085Z",
+  "fetchedAt": "2026-11-30T13:41:41.473Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -304,7 +304,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795936884000,
+          "lastUpdated": 1796013657000,
           "honorableKills": 2
         },
         "talents": [
@@ -512,14 +512,12 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 270225,
-            "name": "Jewel of the Guard Captain",
+            "id": 11122,
+            "name": "Carrot on a Stick",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
-            "stats": [
-              "+7 Critical Strike"
-            ],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
+            "stats": [],
             "enchants": []
           },
           {
@@ -605,9 +603,9 @@
         }
       },
       "updated": {
-        "summary": "2026-11-29T07:28:36.831Z",
+        "summary": "2026-11-30T13:41:41.473Z",
         "talents": "2026-11-29T07:28:36.831Z",
-        "equipment": "2026-11-29T07:28:36.831Z",
+        "equipment": "2026-11-30T13:41:41.473Z",
         "professions": "2026-11-29T07:28:36.831Z",
         "media": "2026-11-10T19:54:12.713Z"
       },
@@ -620,20 +618,20 @@
         "summary": {
           "name": "Trandy",
           "surname": "Reid",
-          "level": 49,
+          "level": 50,
           "race": "Orc",
           "class": "Hunter",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795976426000,
+          "lastUpdated": 1796013639000,
           "honorableKills": 2
         },
         "talents": [
           {
             "name": "Marksmanship",
-            "points": 38
+            "points": 39
           },
           {
             "name": "Beast Mastery",
@@ -838,13 +836,13 @@
           {
             "slot": "Trinket 2",
             "slotType": "TRINKET_2",
-            "id": 5079,
-            "name": "Cold Basilisk Eye",
-            "quality": "UNCOMMON",
+            "id": 274641,
+            "name": "Theka's Last Breath",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133884.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134457.jpg",
             "stats": [
-              "+9 Frost Resistance"
+              "+6 Mana Regeneration per 5 sec"
             ],
             "enchants": []
           },
@@ -877,14 +875,14 @@
         "professions": [
           {
             "name": "Leatherworking",
-            "skill": 250,
+            "skill": 255,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136247.jpg",
             "primary": true
           },
           {
             "name": "Skinning",
-            "skill": 260,
+            "skill": 274,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
             "primary": true
@@ -903,10 +901,10 @@
         }
       },
       "updated": {
-        "summary": "2026-11-30T00:17:23.085Z",
-        "talents": "2026-11-29T07:28:36.831Z",
-        "equipment": "2026-11-30T00:17:23.085Z",
-        "professions": "2026-11-29T07:28:36.831Z",
+        "summary": "2026-11-30T13:41:41.473Z",
+        "talents": "2026-11-30T13:41:41.473Z",
+        "equipment": "2026-11-30T13:41:41.473Z",
+        "professions": "2026-11-30T13:41:41.473Z",
         "media": "2026-11-10T19:54:12.713Z"
       },
       "error": null
@@ -918,14 +916,14 @@
         "summary": {
           "name": "Cannon",
           "surname": "Eye",
-          "level": 43,
+          "level": 45,
           "race": "Undead",
           "class": "Priest",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795989163000,
+          "lastUpdated": 1796015571000,
           "honorableKills": 0
         },
         "talents": [
@@ -935,7 +933,7 @@
           },
           {
             "name": "Holy",
-            "points": 10
+            "points": 11
           },
           {
             "name": "Discipline",
@@ -946,14 +944,14 @@
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 275010,
-            "name": "Strongly Scented Hood",
+            "id": 9470,
+            "name": "Bad Mojo Mask",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133164.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132482.jpg",
             "stats": [
-              "+15 Spell Power",
-              "+21 Spirit"
+              "+21 Intellect",
+              "+20 Shadow Damage"
             ],
             "enchants": []
           },
@@ -1142,6 +1140,17 @@
             "enchants": []
           },
           {
+            "slot": "Trinket 2",
+            "slotType": "TRINKET_2",
+            "id": 274648,
+            "name": "The Desert Rose",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134128.jpg",
+            "stats": [],
+            "enchants": []
+          },
+          {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
             "id": 9419,
@@ -1217,9 +1226,9 @@
         }
       },
       "updated": {
-        "summary": "2026-11-30T00:17:23.085Z",
-        "talents": "2026-11-26T16:55:32.207Z",
-        "equipment": "2026-11-27T23:28:13.247Z",
+        "summary": "2026-11-30T13:41:41.473Z",
+        "talents": "2026-11-30T13:41:41.473Z",
+        "equipment": "2026-11-30T13:41:41.473Z",
         "professions": "2026-11-29T17:52:23.380Z",
         "media": "2026-11-10T20:19:24.488Z"
       },
@@ -1534,20 +1543,20 @@
         "summary": {
           "name": "Wagwan",
           "surname": "Mebrudduh",
-          "level": 31,
+          "level": 32,
           "race": "Troll",
           "class": "Warlock",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
-          "itemLevel": 28,
-          "lastUpdated": 1795370162000,
+          "itemLevel": null,
+          "lastUpdated": 1796009841000,
           "honorableKills": 3
         },
         "talents": [
           {
             "name": "Affliction",
-            "points": 22
+            "points": 23
           }
         ],
         "equipment": [
@@ -1557,7 +1566,7 @@
             "id": 14178,
             "name": "Watcher's Cap of Intellect",
             "quality": "UNCOMMON",
-            "itemLevel": 31,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133134.jpg",
             "stats": [
               "+12 Intellect"
@@ -1570,7 +1579,7 @@
             "id": 273457,
             "name": "Sorcerer Collar",
             "quality": "RARE",
-            "itemLevel": 22,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133294.jpg",
             "stats": [
               "+2 Intellect",
@@ -1584,7 +1593,7 @@
             "id": 4197,
             "name": "Berylline Pads",
             "quality": "RARE",
-            "itemLevel": 36,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135036.jpg",
             "stats": [
               "+10 Intellect",
@@ -1599,7 +1608,7 @@
             "id": 274149,
             "name": "Thornweaver Drape",
             "quality": "RARE",
-            "itemLevel": 30,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133763.jpg",
             "stats": [
               "+7 Spell Power",
@@ -1615,7 +1624,7 @@
             "id": 273044,
             "name": "Violet Sorcerer's Robes",
             "quality": "RARE",
-            "itemLevel": 32,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132658.jpg",
             "stats": [
               "+15 Intellect",
@@ -1631,7 +1640,7 @@
             "id": 5107,
             "name": "Deckhand's Shirt",
             "quality": "COMMON",
-            "itemLevel": 14,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135016.jpg",
             "stats": [],
             "enchants": []
@@ -1642,7 +1651,7 @@
             "id": 271740,
             "name": "Knife-Polishing Rag",
             "quality": "UNCOMMON",
-            "itemLevel": 33,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132609.jpg",
             "stats": [
               "+6 Spell Power",
@@ -1658,7 +1667,7 @@
             "id": 279877,
             "name": "Blight Gloves",
             "quality": "UNCOMMON",
-            "itemLevel": 24,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132955.jpg",
             "stats": [
               "+5 Spell Power",
@@ -1672,7 +1681,7 @@
             "id": 6908,
             "name": "Ghamoo-ra's Bind",
             "quality": "RARE",
-            "itemLevel": 27,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg",
             "stats": [
               "+7 Stamina",
@@ -1686,7 +1695,7 @@
             "id": 14165,
             "name": "Pagan Britches of the Sorcerer",
             "quality": "UNCOMMON",
-            "itemLevel": 25,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134582.jpg",
             "stats": [
               "+7 Intellect",
@@ -1701,7 +1710,7 @@
             "id": 279843,
             "name": "Enchanted Sandals",
             "quality": "RARE",
-            "itemLevel": 36,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
             "stats": [
               "+10 Stamina",
@@ -1716,7 +1725,7 @@
             "id": 6750,
             "name": "Snake Hoop",
             "quality": "UNCOMMON",
-            "itemLevel": 32,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133348.jpg",
             "stats": [
               "+5 Intellect",
@@ -1730,7 +1739,7 @@
             "id": 279845,
             "name": "Solid Gold Band",
             "quality": "UNCOMMON",
-            "itemLevel": 36,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
             "stats": [
               "+4 Spell Damage",
@@ -1745,7 +1754,7 @@
             "id": 280766,
             "name": "Satchel of Potions",
             "quality": "UNCOMMON",
-            "itemLevel": 33,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
             "stats": [],
             "enchants": []
@@ -1756,7 +1765,7 @@
             "id": 6691,
             "name": "Swinetusk Shank",
             "quality": "RARE",
-            "itemLevel": 35,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133723.jpg",
             "stats": [
               "+6 Stamina",
@@ -1772,7 +1781,7 @@
             "id": 6898,
             "name": "Orb of Soran'ruk",
             "quality": "RARE",
-            "itemLevel": 25,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134335.jpg",
             "stats": [
               "+9 Fire Damage",
@@ -1786,7 +1795,7 @@
             "id": 273043,
             "name": "Wand of Mana Concentration",
             "quality": "RARE",
-            "itemLevel": 32,
+            "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135468.jpg",
             "stats": [
               "+4 Intellect",
@@ -1824,9 +1833,9 @@
         }
       },
       "updated": {
-        "summary": "2026-11-22T19:41:15.671Z",
-        "talents": "2026-11-19T11:41:40.516Z",
-        "equipment": "2026-11-20T02:20:03.678Z",
+        "summary": "2026-11-30T13:41:41.473Z",
+        "talents": "2026-11-30T13:41:41.473Z",
+        "equipment": "2026-11-30T13:41:41.473Z",
         "professions": "2026-11-20T02:20:03.678Z",
         "media": "2026-11-10T20:19:24.488Z"
       },
@@ -1839,14 +1848,14 @@
         "summary": {
           "name": "Chubarious",
           "surname": "Hubbarious",
-          "level": 48,
+          "level": 49,
           "race": "Troll",
           "class": "Shaman",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795993409000,
+          "lastUpdated": 1796013053000,
           "honorableKills": 0
         },
         "talents": [
@@ -1857,6 +1866,10 @@
           {
             "name": "Restoration",
             "points": 8
+          },
+          {
+            "name": "Elemental Combat",
+            "points": 1
           }
         ],
         "equipment": [
@@ -1877,15 +1890,16 @@
           {
             "slot": "Neck",
             "slotType": "NECK",
-            "id": 7888,
-            "name": "Jarkal's Enhancing Necklace",
+            "id": 17707,
+            "name": "Gemshard Heart",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133289.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135227.jpg",
             "stats": [
-              "+1 Intellect",
+              "+9 Intellect",
               "+10 Stamina",
-              "+12 Spell Power"
+              "+5 Spell Damage",
+              "+15 Spell Healing"
             ],
             "enchants": []
           },
@@ -2091,9 +2105,7 @@
               "+6 Stamina",
               "+15 Expertise"
             ],
-            "enchants": [
-              "Windfury 2"
-            ]
+            "enchants": []
           },
           {
             "slot": "Ranged",
@@ -2143,9 +2155,9 @@
         }
       },
       "updated": {
-        "summary": "2026-11-30T00:17:23.085Z",
-        "talents": "2026-11-29T07:28:36.831Z",
-        "equipment": "2026-11-30T00:17:23.085Z",
+        "summary": "2026-11-30T13:41:41.473Z",
+        "talents": "2026-11-30T13:41:41.473Z",
+        "equipment": "2026-11-30T13:41:41.473Z",
         "professions": "2026-11-24T02:13:09.631Z",
         "media": "2026-11-10T20:19:24.488Z"
       },
@@ -2158,20 +2170,20 @@
         "summary": {
           "name": "Alex",
           "surname": "Dotcom",
-          "level": 39,
+          "level": 40,
           "race": "Orc",
           "class": "Warrior",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795989911000,
-          "honorableKills": 1
+          "lastUpdated": 1796006658000,
+          "honorableKills": 2
         },
         "talents": [
           {
             "name": "Fury",
-            "points": 30
+            "points": 31
           }
         ],
         "equipment": [
@@ -2278,14 +2290,14 @@
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 3341,
-            "name": "Gauntlets of Ogre Strength",
-            "quality": "UNCOMMON",
+            "id": 7724,
+            "name": "Gauntlets of Divinity",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132938.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132953.jpg",
             "stats": [
-              "+3 Strength",
-              "+16 Attack Power"
+              "+7 Stamina",
+              "+32 Attack Power"
             ],
             "enchants": []
           },
@@ -2375,6 +2387,21 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
+            "id": 6802,
+            "name": "Sword of Omen",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135317.jpg",
+            "stats": [
+              "+3 Agility",
+              "+9 Strength",
+              "+4 Stamina"
+            ],
+            "enchants": []
+          },
+          {
+            "slot": "Off Hand",
+            "slotType": "OFF_HAND",
             "id": 10823,
             "name": "Vanquisher's Sword",
             "quality": "RARE",
@@ -2382,21 +2409,6 @@
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg",
             "stats": [
               "+22 Attack Power"
-            ],
-            "enchants": []
-          },
-          {
-            "slot": "Off Hand",
-            "slotType": "OFF_HAND",
-            "id": 274598,
-            "name": "Bloodslash Axe",
-            "quality": "RARE",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132404.jpg",
-            "stats": [
-              "+5 Strength",
-              "+5 Stamina",
-              "+6 Health Per 5 Sec."
             ],
             "enchants": []
           },
@@ -2452,9 +2464,9 @@
         }
       },
       "updated": {
-        "summary": "2026-11-30T00:17:23.085Z",
-        "talents": "2026-11-30T00:17:23.085Z",
-        "equipment": "2026-11-30T00:17:23.085Z",
+        "summary": "2026-11-30T13:41:41.473Z",
+        "talents": "2026-11-30T13:41:41.473Z",
+        "equipment": "2026-11-30T13:41:41.473Z",
         "professions": "2026-11-27T12:22:01.360Z",
         "media": "2026-11-10T21:00:00.659Z"
       },
