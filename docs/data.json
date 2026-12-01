@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-11-30T13:41:41.473Z",
+  "fetchedAt": "2026-12-01T05:47:51.468Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -10,20 +10,20 @@
         "summary": {
           "name": "Stardew",
           "surname": "Honeymelon",
-          "level": 37,
+          "level": 38,
           "race": "Undead",
           "class": "Paladin",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1795767668000,
+          "lastUpdated": 1796055682000,
           "honorableKills": 5
         },
         "talents": [
           {
             "name": "Holy",
-            "points": 15
+            "points": 16
           },
           {
             "name": "Retribution",
@@ -72,29 +72,28 @@
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 7684,
-            "name": "Bloodmage Mantle",
-            "quality": "RARE",
+            "id": 250539,
+            "name": "Hard Gold Pauldrons",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135036.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135059.jpg",
             "stats": [
-              "+9 Intellect",
-              "+9 Spell Power",
-              "+9 Health Per 5 Sec."
+              "+11 Strength",
+              "+5 Spell Power"
             ],
             "enchants": []
           },
           {
             "slot": "Back",
             "slotType": "BACK",
-            "id": 279848,
-            "name": "Construct Cloak",
+            "id": 4326,
+            "name": "Long Silken Cloak",
             "quality": "UNCOMMON",
             "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133754.jpg",
             "stats": [
-              "+5 Strength",
-              "+5 Spirit"
+              "+5 Intellect",
+              "+6 Spell Power"
             ],
             "enchants": []
           },
@@ -114,28 +113,16 @@
             "enchants": []
           },
           {
-            "slot": "Shirt",
-            "slotType": "SHIRT",
-            "id": 6125,
-            "name": "Brawler's Harness",
-            "quality": "COMMON",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132719.jpg",
-            "stats": [],
-            "enchants": []
-          },
-          {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 273036,
-            "name": "Graveweave Bindings",
-            "quality": "RARE",
+            "id": 250535,
+            "name": "Hard Gold Bracers",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132609.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236977.jpg",
             "stats": [
               "+6 Strength",
-              "+2 Mana Regeneration per 5 sec",
-              "+5 Spell Power"
+              "+6 Spell Power"
             ],
             "enchants": []
           },
@@ -185,15 +172,15 @@
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 279843,
-            "name": "Enchanted Sandals",
-            "quality": "RARE",
+            "id": 254013,
+            "name": "Earthen Silk Slippers",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/307700.jpg",
             "stats": [
-              "+10 Stamina",
-              "+9 Spell Power",
-              "+50 Bonus Armor"
+              "+6 Spell Damage",
+              "+17 Spell Healing",
+              "+7 Spirit"
             ],
             "enchants": []
           },
@@ -242,7 +229,7 @@
         "professions": [
           {
             "name": "Mining",
-            "skill": 144,
+            "skill": 151,
             "max": 225,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
             "primary": true
@@ -282,10 +269,10 @@
         }
       },
       "updated": {
-        "summary": "2026-11-27T12:22:01.360Z",
-        "talents": "2026-11-18T20:32:01.028Z",
-        "equipment": "2026-11-25T08:35:18.291Z",
-        "professions": "2026-11-17T16:00:22.856Z",
+        "summary": "2026-12-01T05:47:51.468Z",
+        "talents": "2026-12-01T05:47:51.468Z",
+        "equipment": "2026-12-01T05:47:51.468Z",
+        "professions": "2026-12-01T05:47:51.468Z",
         "media": "2026-11-10T19:54:12.713Z"
       },
       "error": null
@@ -297,14 +284,14 @@
         "summary": {
           "name": "Corener",
           "surname": "Hardboiled",
-          "level": 49,
+          "level": 50,
           "race": "Tauren",
           "class": "Druid",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796013657000,
+          "lastUpdated": 1796102022000,
           "honorableKills": 2
         },
         "talents": [
@@ -314,7 +301,7 @@
           },
           {
             "name": "Restoration",
-            "points": 8
+            "points": 9
           }
         ],
         "equipment": [
@@ -437,14 +424,14 @@
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 17778,
-            "name": "Sagebrush Girdle",
+            "id": 281261,
+            "name": "Crystal-flecked Cord",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132514.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132515.jpg",
             "stats": [
-              "+9 Intellect",
-              "+11 Agility"
+              "+14 Intellect",
+              "+9 Stamina"
             ],
             "enchants": []
           },
@@ -512,12 +499,14 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 11122,
-            "name": "Carrot on a Stick",
+            "id": 270225,
+            "name": "Jewel of the Guard Captain",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
-            "stats": [],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
+            "stats": [
+              "+7 Critical Strike"
+            ],
             "enchants": []
           },
           {
@@ -603,9 +592,9 @@
         }
       },
       "updated": {
-        "summary": "2026-11-30T13:41:41.473Z",
-        "talents": "2026-11-29T07:28:36.831Z",
-        "equipment": "2026-11-30T13:41:41.473Z",
+        "summary": "2026-12-01T05:47:51.468Z",
+        "talents": "2026-12-01T05:47:51.468Z",
+        "equipment": "2026-12-01T05:47:51.468Z",
         "professions": "2026-11-29T07:28:36.831Z",
         "media": "2026-11-10T19:54:12.713Z"
       },
@@ -625,17 +614,17 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796013639000,
+          "lastUpdated": 1796074591000,
           "honorableKills": 2
         },
         "talents": [
           {
-            "name": "Marksmanship",
-            "points": 39
+            "name": "Beast Mastery",
+            "points": 31
           },
           {
-            "name": "Beast Mastery",
-            "points": 2
+            "name": "Marksmanship",
+            "points": 10
           }
         ],
         "equipment": [
@@ -882,7 +871,7 @@
           },
           {
             "name": "Skinning",
-            "skill": 274,
+            "skill": 279,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
             "primary": true
@@ -901,10 +890,10 @@
         }
       },
       "updated": {
-        "summary": "2026-11-30T13:41:41.473Z",
-        "talents": "2026-11-30T13:41:41.473Z",
+        "summary": "2026-12-01T05:47:51.468Z",
+        "talents": "2026-12-01T05:47:51.468Z",
         "equipment": "2026-11-30T13:41:41.473Z",
-        "professions": "2026-11-30T13:41:41.473Z",
+        "professions": "2026-12-01T05:47:51.468Z",
         "media": "2026-11-10T19:54:12.713Z"
       },
       "error": null
@@ -916,20 +905,20 @@
         "summary": {
           "name": "Cannon",
           "surname": "Eye",
-          "level": 45,
+          "level": 46,
           "race": "Undead",
           "class": "Priest",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796015571000,
+          "lastUpdated": 1796103134000,
           "honorableKills": 0
         },
         "talents": [
           {
             "name": "Shadow Magic",
-            "points": 22
+            "points": 24
           },
           {
             "name": "Holy",
@@ -1056,14 +1045,16 @@
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 10771,
-            "name": "Deathmage Sash",
+            "id": 17755,
+            "name": "Satyrmane Sash",
             "quality": "RARE",
             "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg",
             "stats": [
-              "+15 Intellect",
-              "+7 Spell Power"
+              "+10 Intellect",
+              "+7 Stamina",
+              "+14 Spell Power",
+              "+10 Shadow Resistance"
             ],
             "enchants": []
           },
@@ -1193,8 +1184,8 @@
         "professions": [
           {
             "name": "Tailoring",
-            "skill": 195,
-            "max": 225,
+            "skill": 204,
+            "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
             "primary": true
           },
@@ -1226,10 +1217,10 @@
         }
       },
       "updated": {
-        "summary": "2026-11-30T13:41:41.473Z",
-        "talents": "2026-11-30T13:41:41.473Z",
-        "equipment": "2026-11-30T13:41:41.473Z",
-        "professions": "2026-11-29T17:52:23.380Z",
+        "summary": "2026-12-01T05:47:51.468Z",
+        "talents": "2026-12-01T05:47:51.468Z",
+        "equipment": "2026-12-01T05:47:51.468Z",
+        "professions": "2026-12-01T05:47:51.468Z",
         "media": "2026-11-10T20:19:24.488Z"
       },
       "error": null
@@ -1543,20 +1534,20 @@
         "summary": {
           "name": "Wagwan",
           "surname": "Mebrudduh",
-          "level": 32,
+          "level": 33,
           "race": "Troll",
           "class": "Warlock",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796009841000,
+          "lastUpdated": 1796098745000,
           "honorableKills": 3
         },
         "talents": [
           {
             "name": "Affliction",
-            "points": 23
+            "points": 24
           }
         ],
         "equipment": [
@@ -1833,8 +1824,8 @@
         }
       },
       "updated": {
-        "summary": "2026-11-30T13:41:41.473Z",
-        "talents": "2026-11-30T13:41:41.473Z",
+        "summary": "2026-12-01T05:47:51.468Z",
+        "talents": "2026-12-01T05:47:51.468Z",
         "equipment": "2026-11-30T13:41:41.473Z",
         "professions": "2026-11-20T02:20:03.678Z",
         "media": "2026-11-10T20:19:24.488Z"
@@ -1855,7 +1846,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796013053000,
+          "lastUpdated": 1796102453000,
           "honorableKills": 0
         },
         "talents": [
@@ -1963,15 +1954,15 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 272186,
-            "name": "Overgrown Cuffs",
-            "quality": "RARE",
+            "id": 11917,
+            "name": "Shizzle's Nozzle Wiper",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132601.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg",
             "stats": [
-              "+7 Agility",
-              "+7 Stamina",
-              "+14 Attack Power"
+              "+12 Intellect",
+              "+3 Stamina",
+              "+3 Spirit"
             ],
             "enchants": []
           },
@@ -1995,16 +1986,14 @@
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 286429,
-            "name": "Big-Belly Belt",
-            "quality": "RARE",
+            "id": 281262,
+            "name": "Crystal-flecked Waistguard",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132494.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132512.jpg",
             "stats": [
-              "+8 Strength",
-              "+9 Spell Damage",
-              "+26 Spell Healing",
-              "+9 Spirit"
+              "+15 Intellect",
+              "+6 Strength"
             ],
             "enchants": []
           },
@@ -2071,11 +2060,11 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 11122,
-            "name": "Carrot on a Stick",
+            "id": 17774,
+            "name": "Mark of the Chosen",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133441.jpg",
             "stats": [],
             "enchants": []
           },
@@ -2105,7 +2094,9 @@
               "+6 Stamina",
               "+15 Expertise"
             ],
-            "enchants": []
+            "enchants": [
+              "Windfury 2"
+            ]
           },
           {
             "slot": "Ranged",
@@ -2155,9 +2146,9 @@
         }
       },
       "updated": {
-        "summary": "2026-11-30T13:41:41.473Z",
+        "summary": "2026-12-01T05:47:51.468Z",
         "talents": "2026-11-30T13:41:41.473Z",
-        "equipment": "2026-11-30T13:41:41.473Z",
+        "equipment": "2026-12-01T05:47:51.468Z",
         "professions": "2026-11-24T02:13:09.631Z",
         "media": "2026-11-10T20:19:24.488Z"
       },
@@ -2170,35 +2161,34 @@
         "summary": {
           "name": "Alex",
           "surname": "Dotcom",
-          "level": 40,
+          "level": 41,
           "race": "Orc",
           "class": "Warrior",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796006658000,
+          "lastUpdated": 1796097360000,
           "honorableKills": 2
         },
         "talents": [
           {
             "name": "Fury",
-            "points": 31
+            "points": 32
           }
         ],
         "equipment": [
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 7456,
-            "name": "Knight's Headguard of the Beast",
+            "id": 7922,
+            "name": "Steel Plate Helm",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132767.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133071.jpg",
             "stats": [
-              "+6 Agility",
-              "+5 Strength",
-              "+11 Stamina"
+              "+12 Strength",
+              "+12 Stamina"
             ],
             "enchants": []
           },
@@ -2251,14 +2241,14 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 7133,
-            "name": "Brutal Hauberk",
-            "quality": "RARE",
+            "id": 9966,
+            "name": "Embossed Plate Armor of the Monkey",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132629.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132722.jpg",
             "stats": [
-              "+5 Strength",
-              "+14 Stamina"
+              "+13 Agility",
+              "+13 Stamina"
             ],
             "enchants": []
           },
@@ -2333,13 +2323,13 @@
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 9885,
-            "name": "Huntsman's Boots of Strength",
+            "id": 9973,
+            "name": "Embossed Plate Boots of Power",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132541.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132588.jpg",
             "stats": [
-              "+12 Strength"
+              "+26 Attack Power"
             ],
             "enchants": []
           },
@@ -2464,9 +2454,9 @@
         }
       },
       "updated": {
-        "summary": "2026-11-30T13:41:41.473Z",
-        "talents": "2026-11-30T13:41:41.473Z",
-        "equipment": "2026-11-30T13:41:41.473Z",
+        "summary": "2026-12-01T05:47:51.468Z",
+        "talents": "2026-12-01T05:47:51.468Z",
+        "equipment": "2026-12-01T05:47:51.468Z",
         "professions": "2026-11-27T12:22:01.360Z",
         "media": "2026-11-10T21:00:00.659Z"
       },
