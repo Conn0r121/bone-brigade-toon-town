@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-04T04:18:03.886Z",
+  "fetchedAt": "2026-12-04T14:51:32.402Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -614,7 +614,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796278454000,
+          "lastUpdated": 1796358073000,
           "honorableKills": 2
         },
         "talents": [
@@ -892,7 +892,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-04T04:18:03.886Z",
+        "summary": "2026-12-04T14:51:32.402Z",
         "talents": "2026-12-04T04:18:03.886Z",
         "equipment": "2026-12-04T04:18:03.886Z",
         "professions": "2026-12-03T02:18:39.711Z",
@@ -914,7 +914,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796319885000,
+          "lastUpdated": 1796360516000,
           "honorableKills": 0
         },
         "talents": [
@@ -1218,7 +1218,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-04T04:18:03.886Z",
+        "summary": "2026-12-04T14:51:32.402Z",
         "talents": "2026-12-04T04:18:03.886Z",
         "equipment": "2026-12-04T04:18:03.886Z",
         "professions": "2026-12-04T04:18:03.886Z",
@@ -1848,7 +1848,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796325391000,
+          "lastUpdated": 1796362269000,
           "honorableKills": 0
         },
         "talents": [
@@ -2095,18 +2095,16 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 287015,
-            "name": "Supreme Smasher",
-            "quality": "RARE",
+            "id": 19022,
+            "name": "Nat Pagle's Extreme Angler FC-5000",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133046.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132931.jpg",
             "stats": [
-              "+18 Strength",
-              "+6 Stamina",
-              "+15 Expertise"
+              "+25 Fishing Skill"
             ],
             "enchants": [
-              "Windfury 3"
+              "Fishing Lure +75"
             ]
           },
           {
@@ -2145,7 +2143,7 @@
           },
           {
             "name": "Fishing",
-            "skill": 265,
+            "skill": 270,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
             "primary": false
@@ -2157,10 +2155,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-04T04:18:03.886Z",
+        "summary": "2026-12-04T14:51:32.402Z",
         "talents": "2026-12-04T04:18:03.886Z",
-        "equipment": "2026-12-04T04:18:03.886Z",
-        "professions": "2026-11-24T02:13:09.631Z",
+        "equipment": "2026-12-04T14:51:32.402Z",
+        "professions": "2026-12-04T14:51:32.402Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
       "error": null
