@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-04T14:51:32.402Z",
+  "fetchedAt": "2026-12-04T22:30:25.311Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -614,7 +614,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796358073000,
+          "lastUpdated": 1796413666000,
           "honorableKills": 2
         },
         "talents": [
@@ -866,7 +866,7 @@
         "professions": [
           {
             "name": "Leatherworking",
-            "skill": 268,
+            "skill": 270,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136247.jpg",
             "primary": true
@@ -892,10 +892,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-04T14:51:32.402Z",
+        "summary": "2026-12-04T22:30:25.311Z",
         "talents": "2026-12-04T04:18:03.886Z",
         "equipment": "2026-12-04T04:18:03.886Z",
-        "professions": "2026-12-03T02:18:39.711Z",
+        "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
       "error": null
@@ -914,7 +914,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796360516000,
+          "lastUpdated": 1796419888000,
           "honorableKills": 0
         },
         "talents": [
@@ -1185,7 +1185,7 @@
         "professions": [
           {
             "name": "Tailoring",
-            "skill": 232,
+            "skill": 247,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
             "primary": true
@@ -1218,10 +1218,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-04T14:51:32.402Z",
+        "summary": "2026-12-04T22:30:25.311Z",
         "talents": "2026-12-04T04:18:03.886Z",
         "equipment": "2026-12-04T04:18:03.886Z",
-        "professions": "2026-12-04T04:18:03.886Z",
+        "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1233,20 +1233,20 @@
         "summary": {
           "name": "Hunting",
           "surname": "Crooner",
-          "level": 39,
+          "level": 40,
           "race": "Orc",
           "class": "Hunter",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796315244000,
+          "lastUpdated": 1796398442000,
           "honorableKills": 0
         },
         "talents": [
           {
             "name": "Beast Mastery",
-            "points": 30
+            "points": 31
           }
         ],
         "equipment": [
@@ -1486,7 +1486,7 @@
           },
           {
             "name": "Skinning",
-            "skill": 247,
+            "skill": 253,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
             "primary": true
@@ -1519,10 +1519,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-04T04:18:03.886Z",
-        "talents": "2026-12-03T02:18:39.711Z",
+        "summary": "2026-12-04T22:30:25.311Z",
+        "talents": "2026-12-04T22:30:25.311Z",
         "equipment": "2026-12-04T04:18:03.886Z",
-        "professions": "2026-12-04T04:18:03.886Z",
+        "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1848,7 +1848,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796362269000,
+          "lastUpdated": 1796413331000,
           "honorableKills": 0
         },
         "talents": [
@@ -1914,14 +1914,15 @@
           {
             "slot": "Back",
             "slotType": "BACK",
-            "id": 9959,
-            "name": "Warmonger's Cloak of the Gorilla",
-            "quality": "UNCOMMON",
+            "id": 19121,
+            "name": "Deep Woodlands Cloak",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133772.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133769.jpg",
             "stats": [
-              "+7 Intellect",
-              "+7 Strength"
+              "+9 Intellect",
+              "+6 Stamina",
+              "+12 Spell Power"
             ],
             "enchants": []
           },
@@ -2068,44 +2069,42 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 20503,
-            "name": "Enamored Water Spirit",
-            "quality": "RARE",
+            "id": 19120,
+            "name": "Rune of the Guard Captain",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135463.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
             "stats": [
-              "+4 Mana Regeneration per 5 sec",
-              "+15 Frost Resistance"
+              "+7 Hit"
             ],
             "enchants": []
           },
           {
             "slot": "Trinket 2",
             "slotType": "TRINKET_2",
-            "id": 274615,
-            "name": "Heart of the Primeval",
-            "quality": "RARE",
+            "id": 270225,
+            "name": "Jewel of the Guard Captain",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132852.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
             "stats": [
-              "+18 Frost Resistance"
+              "+7 Critical Strike"
             ],
             "enchants": []
           },
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 19022,
-            "name": "Nat Pagle's Extreme Angler FC-5000",
-            "quality": "UNCOMMON",
+            "id": 2915,
+            "name": "Taran Icebreaker",
+            "quality": "EPIC",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132931.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133039.jpg",
             "stats": [
-              "+25 Fishing Skill"
+              "+14 Stamina",
+              "+1 Two-Handed Maces Skill"
             ],
-            "enchants": [
-              "Fishing Lure +75"
-            ]
+            "enchants": []
           },
           {
             "slot": "Ranged",
@@ -2143,7 +2142,7 @@
           },
           {
             "name": "Fishing",
-            "skill": 270,
+            "skill": 276,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
             "primary": false
@@ -2155,10 +2154,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-04T14:51:32.402Z",
+        "summary": "2026-12-04T22:30:25.311Z",
         "talents": "2026-12-04T04:18:03.886Z",
-        "equipment": "2026-12-04T14:51:32.402Z",
-        "professions": "2026-12-04T14:51:32.402Z",
+        "equipment": "2026-12-04T22:30:25.311Z",
+        "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
       "error": null
