@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-03T02:18:39.711Z",
+  "fetchedAt": "2026-12-04T04:18:03.886Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -607,14 +607,14 @@
         "summary": {
           "name": "Trandy",
           "surname": "Reid",
-          "level": 52,
+          "level": 53,
           "race": "Orc",
           "class": "Hunter",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796246763000,
+          "lastUpdated": 1796278454000,
           "honorableKills": 2
         },
         "talents": [
@@ -624,21 +624,23 @@
           },
           {
             "name": "Marksmanship",
-            "points": 12
+            "points": 13
           }
         ],
         "equipment": [
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 8208,
-            "name": "Tough Scorpid Helm",
-            "quality": "UNCOMMON",
+            "id": 270117,
+            "name": "Shapeshifter's Helm",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133122.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133111.jpg",
             "stats": [
-              "+14 Intellect",
-              "+14 Agility"
+              "+12 Intellect",
+              "+18 Agility",
+              "+12 Stamina",
+              "+7 Defense"
             ],
             "enchants": []
           },
@@ -885,16 +887,16 @@
           }
         ],
         "media": {
-          "avatar": "https://render.worldofwarcraft.com/forever-us/character/113/12258929-avatar.jpg",
-          "render": "https://render.worldofwarcraft.com/forever-us/character/113/12258929-main-raw.png"
+          "avatar": "https://render.worldofwarcraft.com/forever-us/character/6929/113/12258929-avatar.jpg",
+          "render": "https://render.worldofwarcraft.com/forever-us/character/6929/113/12258929-main-raw.png"
         }
       },
       "updated": {
-        "summary": "2026-12-03T02:18:39.711Z",
-        "talents": "2026-12-03T02:18:39.711Z",
-        "equipment": "2026-12-02T02:32:03.029Z",
+        "summary": "2026-12-04T04:18:03.886Z",
+        "talents": "2026-12-04T04:18:03.886Z",
+        "equipment": "2026-12-04T04:18:03.886Z",
         "professions": "2026-12-03T02:18:39.711Z",
-        "media": "2026-11-10T19:54:12.713Z"
+        "media": "2026-12-04T04:18:03.886Z"
       },
       "error": null
     },
@@ -912,31 +914,31 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796263530000,
+          "lastUpdated": 1796319885000,
           "honorableKills": 0
         },
         "talents": [
           {
-            "name": "Holy",
-            "points": 32
+            "name": "Shadow Magic",
+            "points": 31
           },
           {
             "name": "Discipline",
-            "points": 6
+            "points": 7
           }
         ],
         "equipment": [
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 270099,
-            "name": "Magister Cowl",
+            "id": 9470,
+            "name": "Bad Mojo Mask",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133111.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132482.jpg",
             "stats": [
-              "+8 Mana Regeneration per 5 sec",
-              "+18 Spell Power"
+              "+21 Intellect",
+              "+20 Shadow Damage"
             ],
             "enchants": []
           },
@@ -1026,33 +1028,31 @@
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 18083,
-            "name": "Jumanza Grips",
+            "id": 10019,
+            "name": "Dreamweave Gloves",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132943.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132952.jpg",
             "stats": [
-              "+7 Intellect",
-              "+10 Stamina",
-              "+6 Spell Damage",
-              "+18 Spell Healing",
-              "+4 Mana Regeneration per 5 sec"
+              "+4 Intellect",
+              "+18 Spell Power",
+              "+7 Spirit"
             ],
             "enchants": []
           },
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 274605,
-            "name": "Briny Sash",
+            "id": 17755,
+            "name": "Satyrmane Sash",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132496.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg",
             "stats": [
-              "+9 Intellect",
-              "+9 Spell Damage",
-              "+26 Spell Healing",
-              "+30 Bonus Armor"
+              "+10 Intellect",
+              "+7 Stamina",
+              "+14 Spell Power",
+              "+10 Shadow Resistance"
             ],
             "enchants": []
           },
@@ -1075,32 +1075,30 @@
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 17748,
-            "name": "Vinerot Sandals",
+            "id": 254007,
+            "name": "Black Slippers",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132578.jpg",
             "stats": [
-              "+9 Intellect",
-              "+6 Spell Damage",
-              "+18 Spell Healing",
-              "+12 Nature Resistance",
-              "+10 Spirit"
+              "+7 Intellect",
+              "+6 Stamina",
+              "+4 Spirit",
+              "+13 Shadow Damage"
             ],
             "enchants": []
           },
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
-            "id": 279845,
-            "name": "Solid Gold Band",
-            "quality": "UNCOMMON",
+            "id": 270081,
+            "name": "Purified Ring",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
             "stats": [
-              "+4 Spell Damage",
-              "+11 Spell Healing",
-              "+5 Spirit"
+              "+12 Intellect",
+              "+5 Spell Power"
             ],
             "enchants": []
           },
@@ -1147,14 +1145,25 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 17743,
-            "name": "Resurgence Rod",
+            "id": 9419,
+            "name": "Galgann's Firehammer",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135225.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133054.jpg",
+            "stats": [],
+            "enchants": []
+          },
+          {
+            "slot": "Off Hand",
+            "slotType": "OFF_HAND",
+            "id": 7610,
+            "name": "Aurora Sphere",
+            "quality": "UNCOMMON",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134121.jpg",
             "stats": [
-              "+11 Mana Regeneration per 5 sec",
-              "+11 Health Per 5 Sec."
+              "+7 Intellect",
+              "+4 Spirit"
             ],
             "enchants": []
           },
@@ -1176,7 +1185,7 @@
         "professions": [
           {
             "name": "Tailoring",
-            "skill": 231,
+            "skill": 232,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
             "primary": true
@@ -1209,10 +1218,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-03T02:18:39.711Z",
-        "talents": "2026-12-03T02:18:39.711Z",
-        "equipment": "2026-12-03T02:18:39.711Z",
-        "professions": "2026-12-03T02:18:39.711Z",
+        "summary": "2026-12-04T04:18:03.886Z",
+        "talents": "2026-12-04T04:18:03.886Z",
+        "equipment": "2026-12-04T04:18:03.886Z",
+        "professions": "2026-12-04T04:18:03.886Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1231,7 +1240,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796258083000,
+          "lastUpdated": 1796315244000,
           "honorableKills": 0
         },
         "talents": [
@@ -1370,7 +1379,9 @@
               "+3 Strength",
               "+6 Stamina"
             ],
-            "enchants": []
+            "enchants": [
+              "Enchanted: Stamina +2 and Armor +16"
+            ]
           },
           {
             "slot": "Feet",
@@ -1429,14 +1440,13 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 2080,
-            "name": "Hillborne Axe of the Wolf",
-            "quality": "UNCOMMON",
+            "id": 16886,
+            "name": "Outlaw Sabre",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132402.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135343.jpg",
             "stats": [
-              "+3 Agility",
-              "+3 Spirit"
+              "+16 Attack Power"
             ],
             "enchants": []
           },
@@ -1469,22 +1479,22 @@
         "professions": [
           {
             "name": "Leatherworking",
-            "skill": 79,
+            "skill": 100,
             "max": 150,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136247.jpg",
             "primary": true
           },
           {
             "name": "Skinning",
-            "skill": 246,
+            "skill": 247,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
             "primary": true
           },
           {
             "name": "Cooking",
-            "skill": 24,
-            "max": 75,
+            "skill": 79,
+            "max": 150,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
             "primary": false
           },
@@ -1497,7 +1507,7 @@
           },
           {
             "name": "First Aid",
-            "skill": 79,
+            "skill": 89,
             "max": 150,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135966.jpg",
             "primary": false
@@ -1509,10 +1519,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-03T02:18:39.711Z",
+        "summary": "2026-12-04T04:18:03.886Z",
         "talents": "2026-12-03T02:18:39.711Z",
-        "equipment": "2026-12-03T02:18:39.711Z",
-        "professions": "2026-12-03T02:18:39.711Z",
+        "equipment": "2026-12-04T04:18:03.886Z",
+        "professions": "2026-12-04T04:18:03.886Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1831,14 +1841,14 @@
         "summary": {
           "name": "Chubarious",
           "surname": "Hubbarious",
-          "level": 50,
+          "level": 52,
           "race": "Troll",
           "class": "Shaman",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796249038000,
+          "lastUpdated": 1796325391000,
           "honorableKills": 0
         },
         "talents": [
@@ -1852,7 +1862,7 @@
           },
           {
             "name": "Elemental Combat",
-            "points": 2
+            "points": 4
           }
         ],
         "equipment": [
@@ -1960,61 +1970,68 @@
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 9390,
-            "name": "Revelosh's Gloves of the Sorcerer",
+            "id": 20369,
+            "name": "Azurite Fists",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132951.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132964.jpg",
             "stats": [
-              "+13 Intellect",
+              "+7 Intellect",
+              "+6 Agility",
               "+7 Stamina",
-              "+7 Spell Power"
+              "+14 Critical Strike",
+              "+6 Spirit"
             ],
             "enchants": [
-              "Enchanted: Attack Power +8 and Armor +32"
+              "Enchanted: Attack Power +6 and Armor +24"
             ]
           },
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 281262,
-            "name": "Crystal-flecked Waistguard",
-            "quality": "UNCOMMON",
+            "id": 12466,
+            "name": "Dawnspire Cord",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132512.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132500.jpg",
             "stats": [
-              "+15 Intellect",
-              "+6 Strength"
+              "+19 Intellect",
+              "+6 Spell Damage",
+              "+18 Spell Healing"
             ],
             "enchants": []
           },
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 270074,
-            "name": "Doomcaller's Pants",
-            "quality": "UNCOMMON",
+            "id": 10842,
+            "name": "Windscale Sarong",
+            "quality": "RARE",
             "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134594.jpg",
             "stats": [
-              "+9 Intellect",
-              "+13 Strength"
+              "+10 Stamina",
+              "+10 Hit",
+              "+8 Spell Power",
+              "+20 Spirit"
             ],
             "enchants": [
-              "Enchanted: Attack Power +8 and Armor +32"
+              "Enchanted: Attack Power +6 and Armor +24"
             ]
           },
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 20641,
-            "name": "Southsea Mojo Boots",
-            "quality": "UNCOMMON",
+            "id": 10846,
+            "name": "Bloodshot Greaves",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg",
             "stats": [
-              "+11 Intellect",
-              "+8 Spell Power"
+              "+13 Intellect",
+              "+6 Agility",
+              "+5 Strength",
+              "+14 Stamina"
             ],
             "enchants": [
               "Enchanted: Attack Power +6 and Armor +24"
@@ -2051,12 +2068,15 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 17774,
-            "name": "Mark of the Chosen",
-            "quality": "UNCOMMON",
+            "id": 20503,
+            "name": "Enamored Water Spirit",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133441.jpg",
-            "stats": [],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135463.jpg",
+            "stats": [
+              "+4 Mana Regeneration per 5 sec",
+              "+15 Frost Resistance"
+            ],
             "enchants": []
           },
           {
@@ -2085,7 +2105,9 @@
               "+6 Stamina",
               "+15 Expertise"
             ],
-            "enchants": []
+            "enchants": [
+              "Windfury 3"
+            ]
           },
           {
             "slot": "Ranged",
@@ -2130,16 +2152,16 @@
           }
         ],
         "media": {
-          "avatar": "https://render.worldofwarcraft.com/forever-us/character/181/5879221-avatar.jpg",
-          "render": "https://render.worldofwarcraft.com/forever-us/character/181/5879221-main-raw.png"
+          "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/181/5879221-avatar.jpg",
+          "render": "https://render.worldofwarcraft.com/forever-us/character/6923/181/5879221-main-raw.png"
         }
       },
       "updated": {
-        "summary": "2026-12-03T02:18:39.711Z",
-        "talents": "2026-12-03T02:18:39.711Z",
-        "equipment": "2026-12-03T02:18:39.711Z",
+        "summary": "2026-12-04T04:18:03.886Z",
+        "talents": "2026-12-04T04:18:03.886Z",
+        "equipment": "2026-12-04T04:18:03.886Z",
         "professions": "2026-11-24T02:13:09.631Z",
-        "media": "2026-11-10T20:19:24.488Z"
+        "media": "2026-12-04T04:18:03.886Z"
       },
       "error": null
     },
