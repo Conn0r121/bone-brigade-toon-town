@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-04T22:30:25.311Z",
+  "fetchedAt": "2026-12-05T07:47:23.474Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -284,14 +284,14 @@
         "summary": {
           "name": "Corener",
           "surname": "Hardboiled",
-          "level": 50,
+          "level": 51,
           "race": "Tauren",
           "class": "Druid",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796185299000,
+          "lastUpdated": 1796453066000,
           "honorableKills": 2
         },
         "talents": [
@@ -301,22 +301,21 @@
           },
           {
             "name": "Restoration",
-            "points": 9
+            "points": 10
           }
         ],
         "equipment": [
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 9534,
-            "name": "Engineer's Guild Headpiece",
-            "quality": "RARE",
+            "id": 279448,
+            "name": "Bloodsplattered Bandana",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133135.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133694.jpg",
             "stats": [
-              "+10 Spell Damage",
-              "+29 Spell Healing",
-              "+22 Spirit"
+              "+17 Stamina",
+              "+14 Critical Strike"
             ],
             "enchants": []
           },
@@ -338,44 +337,48 @@
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 270098,
-            "name": "Dank Shoulderpads",
-            "quality": "UNCOMMON",
+            "id": 276741,
+            "name": "Defias Enforcer's Shoulderpads",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135032.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135039.jpg",
             "stats": [
-              "+4 Agility",
-              "+13 Stamina"
+              "+13 Stamina",
+              "+7 Critical Strike",
+              "+28 Attack Power"
             ],
             "enchants": []
           },
           {
             "slot": "Back",
             "slotType": "BACK",
-            "id": 11311,
-            "name": "Emberscale Cape",
+            "id": 276737,
+            "name": "Cloak of the Tidemistress",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133760.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133757.jpg",
             "stats": [
-              "+14 Stamina",
-              "+4 Fire Resistance"
+              "+13 Stamina",
+              "+5 Hit",
+              "+60 Bonus Armor"
             ],
             "enchants": []
           },
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 281299,
-            "name": "Profane Ritual Robes",
+            "id": 11876,
+            "name": "Plainstalker Tunic",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132646.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132722.jpg",
             "stats": [
-              "+17 Agility",
-              "+9 Stamina"
+              "+4 Agility",
+              "+23 Stamina"
             ],
-            "enchants": []
+            "enchants": [
+              "Enchanted: Attack Power +8 and Armor +32"
+            ]
           },
           {
             "slot": "Shirt",
@@ -438,14 +441,13 @@
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 9414,
-            "name": "Oilskin Leggings",
-            "quality": "RARE",
+            "id": 10785,
+            "name": "Atal'ai Leggings of Stamina",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134587.jpg",
             "stats": [
-              "+18 Agility",
-              "+11 Spirit"
+              "+22 Stamina"
             ],
             "enchants": [
               "Enchanted: Attack Power +8 and Armor +32"
@@ -464,7 +466,9 @@
               "+5 Stamina",
               "+6 Nature Resistance"
             ],
-            "enchants": []
+            "enchants": [
+              "Enchanted: Attack Power +8 and Armor +32"
+            ]
           },
           {
             "slot": "Ring 1",
@@ -484,15 +488,14 @@
           {
             "slot": "Ring 2",
             "slotType": "FINGER_2",
-            "id": 273032,
-            "name": "Bonebinder's Signet",
-            "quality": "RARE",
+            "id": 10780,
+            "name": "Mark of Hakkar",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133370.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133347.jpg",
             "stats": [
-              "+5 Strength",
-              "+40 Bonus Armor",
-              "+6 Spirit"
+              "+6 Strength",
+              "+9 Stamina"
             ],
             "enchants": []
           },
@@ -525,15 +528,16 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 13046,
-            "name": "Blanchard's Stout",
+            "id": 13059,
+            "name": "Stoneraven",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133041.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135130.jpg",
             "stats": [
-              "+20 Strength",
+              "+13 Agility",
+              "+13 Strength",
               "+15 Stamina",
-              "+5 Fire Resistance"
+              "+9 Spirit"
             ],
             "enchants": []
           },
@@ -587,16 +591,16 @@
           }
         ],
         "media": {
-          "avatar": "https://render.worldofwarcraft.com/forever-us/character/220/5619420-avatar.jpg",
-          "render": "https://render.worldofwarcraft.com/forever-us/character/220/5619420-main-raw.png"
+          "avatar": "https://render.worldofwarcraft.com/forever-us/character/6923/220/5619420-avatar.jpg",
+          "render": "https://render.worldofwarcraft.com/forever-us/character/6923/220/5619420-main-raw.png"
         }
       },
       "updated": {
-        "summary": "2026-12-03T02:18:39.711Z",
-        "talents": "2026-12-01T05:47:51.468Z",
-        "equipment": "2026-12-01T05:47:51.468Z",
+        "summary": "2026-12-05T07:47:23.474Z",
+        "talents": "2026-12-05T07:47:23.474Z",
+        "equipment": "2026-12-05T07:47:23.474Z",
         "professions": "2026-11-29T07:28:36.831Z",
-        "media": "2026-11-10T19:54:12.713Z"
+        "media": "2026-12-05T07:47:23.474Z"
       },
       "error": null
     },
@@ -614,7 +618,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796413666000,
+          "lastUpdated": 1796452747000,
           "honorableKills": 2
         },
         "talents": [
@@ -892,7 +896,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-04T22:30:25.311Z",
+        "summary": "2026-12-05T07:47:23.474Z",
         "talents": "2026-12-04T04:18:03.886Z",
         "equipment": "2026-12-04T04:18:03.886Z",
         "professions": "2026-12-04T22:30:25.311Z",
@@ -907,14 +911,14 @@
         "summary": {
           "name": "Cannon",
           "surname": "Eye",
-          "level": 47,
+          "level": 48,
           "race": "Undead",
           "class": "Priest",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796419888000,
+          "lastUpdated": 1796450231000,
           "honorableKills": 0
         },
         "talents": [
@@ -924,7 +928,7 @@
           },
           {
             "name": "Discipline",
-            "points": 7
+            "points": 8
           }
         ],
         "equipment": [
@@ -1218,8 +1222,8 @@
         }
       },
       "updated": {
-        "summary": "2026-12-04T22:30:25.311Z",
-        "talents": "2026-12-04T04:18:03.886Z",
+        "summary": "2026-12-05T07:47:23.474Z",
+        "talents": "2026-12-05T07:47:23.474Z",
         "equipment": "2026-12-04T04:18:03.886Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-03T02:18:39.711Z"
@@ -1848,7 +1852,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796413331000,
+          "lastUpdated": 1796429323000,
           "honorableKills": 0
         },
         "talents": [
@@ -2104,7 +2108,9 @@
               "+14 Stamina",
               "+1 Two-Handed Maces Skill"
             ],
-            "enchants": []
+            "enchants": [
+              "Windfury 3"
+            ]
           },
           {
             "slot": "Ranged",
@@ -2154,9 +2160,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-04T22:30:25.311Z",
+        "summary": "2026-12-05T07:47:23.474Z",
         "talents": "2026-12-04T04:18:03.886Z",
-        "equipment": "2026-12-04T22:30:25.311Z",
+        "equipment": "2026-12-05T07:47:23.474Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
