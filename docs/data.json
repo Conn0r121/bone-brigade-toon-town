@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-05T07:47:23.474Z",
+  "fetchedAt": "2026-12-05T18:00:16.130Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -918,7 +918,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796450231000,
+          "lastUpdated": 1796481600000,
           "honorableKills": 0
         },
         "talents": [
@@ -1222,7 +1222,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-05T07:47:23.474Z",
+        "summary": "2026-12-05T18:00:16.130Z",
         "talents": "2026-12-05T07:47:23.474Z",
         "equipment": "2026-12-04T04:18:03.886Z",
         "professions": "2026-12-04T22:30:25.311Z",
@@ -1244,7 +1244,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796398442000,
+          "lastUpdated": 1796491365000,
           "honorableKills": 0
         },
         "talents": [
@@ -1490,7 +1490,7 @@
           },
           {
             "name": "Skinning",
-            "skill": 253,
+            "skill": 254,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
             "primary": true
@@ -1523,10 +1523,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-04T22:30:25.311Z",
+        "summary": "2026-12-05T18:00:16.130Z",
         "talents": "2026-12-04T22:30:25.311Z",
         "equipment": "2026-12-04T04:18:03.886Z",
-        "professions": "2026-12-04T22:30:25.311Z",
+        "professions": "2026-12-05T18:00:16.130Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -2182,7 +2182,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796097360000,
+          "lastUpdated": 1796486387000,
           "honorableKills": 2
         },
         "talents": [
@@ -2463,16 +2463,16 @@
           }
         ],
         "media": {
-          "avatar": "https://render.worldofwarcraft.com/forever-us/character/88/6986840-avatar.jpg",
-          "render": "https://render.worldofwarcraft.com/forever-us/character/88/6986840-main-raw.png"
+          "avatar": "https://render.worldofwarcraft.com/forever-us/character/6796/88/6986840-avatar.jpg",
+          "render": "https://render.worldofwarcraft.com/forever-us/character/6796/88/6986840-main-raw.png"
         }
       },
       "updated": {
-        "summary": "2026-12-01T05:47:51.468Z",
+        "summary": "2026-12-05T18:00:16.130Z",
         "talents": "2026-12-01T05:47:51.468Z",
         "equipment": "2026-12-01T05:47:51.468Z",
         "professions": "2026-11-27T12:22:01.360Z",
-        "media": "2026-11-10T21:00:00.659Z"
+        "media": "2026-12-05T18:00:16.130Z"
       },
       "error": null
     }
