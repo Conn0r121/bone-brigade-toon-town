@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-06T00:06:00.611Z",
+  "fetchedAt": "2026-12-06T07:34:38.118Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -284,14 +284,14 @@
         "summary": {
           "name": "Corener",
           "surname": "Hardboiled",
-          "level": 51,
+          "level": 52,
           "race": "Tauren",
           "class": "Druid",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796453066000,
+          "lastUpdated": 1796529441000,
           "honorableKills": 2
         },
         "talents": [
@@ -301,7 +301,7 @@
           },
           {
             "name": "Restoration",
-            "points": 10
+            "points": 11
           }
         ],
         "equipment": [
@@ -441,17 +441,17 @@
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 10785,
-            "name": "Atal'ai Leggings of Stamina",
-            "quality": "UNCOMMON",
+            "id": 270115,
+            "name": "Leggings of Freedom and Sorrow",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134587.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134591.jpg",
             "stats": [
-              "+22 Stamina"
+              "+16 Agility",
+              "+18 Stamina",
+              "+8 Defense"
             ],
-            "enchants": [
-              "Enchanted: Attack Power +8 and Armor +32"
-            ]
+            "enchants": []
           },
           {
             "slot": "Feet",
@@ -563,7 +563,7 @@
           },
           {
             "name": "Herbalism",
-            "skill": 226,
+            "skill": 227,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
             "primary": true
@@ -596,10 +596,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-05T07:47:23.474Z",
-        "talents": "2026-12-05T07:47:23.474Z",
-        "equipment": "2026-12-05T07:47:23.474Z",
-        "professions": "2026-11-29T07:28:36.831Z",
+        "summary": "2026-12-06T07:34:38.118Z",
+        "talents": "2026-12-06T07:34:38.118Z",
+        "equipment": "2026-12-06T07:34:38.118Z",
+        "professions": "2026-12-06T07:34:38.118Z",
         "media": "2026-12-05T07:47:23.474Z"
       },
       "error": null
@@ -618,7 +618,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796452747000,
+          "lastUpdated": 1796529380000,
           "honorableKills": 2
         },
         "talents": [
@@ -896,7 +896,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-05T07:47:23.474Z",
+        "summary": "2026-12-06T07:34:38.118Z",
         "talents": "2026-12-04T04:18:03.886Z",
         "equipment": "2026-12-04T04:18:03.886Z",
         "professions": "2026-12-04T22:30:25.311Z",
@@ -918,31 +918,31 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796481600000,
+          "lastUpdated": 1796532746000,
           "honorableKills": 0
         },
         "talents": [
           {
-            "name": "Shadow Magic",
-            "points": 31
+            "name": "Holy",
+            "points": 32
           },
           {
             "name": "Discipline",
-            "points": 8
+            "points": 7
           }
         ],
         "equipment": [
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 9470,
-            "name": "Bad Mojo Mask",
+            "id": 270099,
+            "name": "Magister Cowl",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132482.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133111.jpg",
             "stats": [
-              "+21 Intellect",
-              "+20 Shadow Damage"
+              "+8 Mana Regeneration per 5 sec",
+              "+18 Spell Power"
             ],
             "enchants": []
           },
@@ -1032,63 +1032,64 @@
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 10019,
-            "name": "Dreamweave Gloves",
+            "id": 18083,
+            "name": "Jumanza Grips",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132952.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132943.jpg",
             "stats": [
-              "+4 Intellect",
-              "+18 Spell Power",
-              "+7 Spirit"
+              "+7 Intellect",
+              "+10 Stamina",
+              "+6 Spell Damage",
+              "+18 Spell Healing",
+              "+4 Mana Regeneration per 5 sec"
             ],
             "enchants": []
           },
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 17755,
-            "name": "Satyrmane Sash",
+            "id": 274605,
+            "name": "Briny Sash",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132496.jpg",
             "stats": [
-              "+10 Intellect",
-              "+7 Stamina",
-              "+14 Spell Power",
-              "+10 Shadow Resistance"
+              "+9 Intellect",
+              "+9 Spell Damage",
+              "+26 Spell Healing",
+              "+30 Bonus Armor"
             ],
             "enchants": []
           },
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 9825,
-            "name": "Durable Pants of the Physician",
+            "id": 4044,
+            "name": "Aurora Pants",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134589.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134581.jpg",
             "stats": [
-              "+5 Intellect",
-              "+9 Stamina",
-              "+3 Spell Damage",
-              "+9 Spell Healing"
+              "+11 Intellect",
+              "+10 Spirit"
             ],
             "enchants": []
           },
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 254007,
-            "name": "Black Slippers",
+            "id": 17748,
+            "name": "Vinerot Sandals",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132578.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
             "stats": [
-              "+7 Intellect",
-              "+6 Stamina",
-              "+4 Spirit",
-              "+13 Shadow Damage"
+              "+9 Intellect",
+              "+6 Spell Damage",
+              "+18 Spell Healing",
+              "+12 Nature Resistance",
+              "+10 Spirit"
             ],
             "enchants": []
           },
@@ -1149,39 +1150,29 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 9419,
-            "name": "Galgann's Firehammer",
+            "id": 17743,
+            "name": "Resurgence Rod",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133054.jpg",
-            "stats": [],
-            "enchants": []
-          },
-          {
-            "slot": "Off Hand",
-            "slotType": "OFF_HAND",
-            "id": 7610,
-            "name": "Aurora Sphere",
-            "quality": "UNCOMMON",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134121.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135225.jpg",
             "stats": [
-              "+7 Intellect",
-              "+4 Spirit"
+              "+11 Mana Regeneration per 5 sec",
+              "+11 Health Per 5 Sec."
             ],
             "enchants": []
           },
           {
             "slot": "Ranged",
             "slotType": "RANGED",
-            "id": 277256,
-            "name": "Dudd's Second-Favorite Wand",
-            "quality": "UNCOMMON",
+            "id": 276735,
+            "name": "Tidesong Wand",
+            "quality": "RARE",
             "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135463.jpg",
             "stats": [
-              "+5 Intellect",
-              "+1 Mana Regeneration per 5 sec"
+              "+4 Intellect",
+              "+3 Stamina",
+              "+7 Critical Strike"
             ],
             "enchants": []
           }
@@ -1222,9 +1213,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-05T18:00:16.130Z",
-        "talents": "2026-12-05T07:47:23.474Z",
-        "equipment": "2026-12-04T04:18:03.886Z",
+        "summary": "2026-12-06T07:34:38.118Z",
+        "talents": "2026-12-06T07:34:38.118Z",
+        "equipment": "2026-12-06T07:34:38.118Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
@@ -1244,7 +1235,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796496816000,
+          "lastUpdated": 1796526713000,
           "honorableKills": 0
         },
         "talents": [
@@ -1490,7 +1481,7 @@
           },
           {
             "name": "Skinning",
-            "skill": 254,
+            "skill": 255,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
             "primary": true
@@ -1523,10 +1514,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-06T00:06:00.611Z",
+        "summary": "2026-12-06T07:34:38.118Z",
         "talents": "2026-12-04T22:30:25.311Z",
         "equipment": "2026-12-04T04:18:03.886Z",
-        "professions": "2026-12-05T18:00:16.130Z",
+        "professions": "2026-12-06T07:34:38.118Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1538,20 +1529,20 @@
         "summary": {
           "name": "Wagwan",
           "surname": "Mebrudduh",
-          "level": 33,
+          "level": 34,
           "race": "Troll",
           "class": "Warlock",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796243772000,
+          "lastUpdated": 1796529380000,
           "honorableKills": 3
         },
         "talents": [
           {
             "name": "Affliction",
-            "points": 24
+            "points": 25
           }
         ],
         "equipment": [
@@ -1759,18 +1750,16 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 6691,
-            "name": "Swinetusk Shank",
+            "id": 7714,
+            "name": "Hypnotic Blade",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133723.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135643.jpg",
             "stats": [
-              "+6 Stamina",
-              "+4 Spirit"
+              "+8 Intellect",
+              "+3 Spirit"
             ],
-            "enchants": [
-              "Enchanted: Weapon Damage +1"
-            ]
+            "enchants": []
           },
           {
             "slot": "Off Hand",
@@ -1825,16 +1814,16 @@
           }
         ],
         "media": {
-          "avatar": "https://render.worldofwarcraft.com/forever-us/character/128/7404160-avatar.jpg",
-          "render": "https://render.worldofwarcraft.com/forever-us/character/128/7404160-main-raw.png"
+          "avatar": "https://render.worldofwarcraft.com/forever-us/character/6929/128/7404160-avatar.jpg",
+          "render": "https://render.worldofwarcraft.com/forever-us/character/6929/128/7404160-main-raw.png"
         }
       },
       "updated": {
-        "summary": "2026-12-03T02:18:39.711Z",
-        "talents": "2026-12-01T05:47:51.468Z",
-        "equipment": "2026-12-03T02:18:39.711Z",
+        "summary": "2026-12-06T07:34:38.118Z",
+        "talents": "2026-12-06T07:34:38.118Z",
+        "equipment": "2026-12-06T07:34:38.118Z",
         "professions": "2026-12-03T02:18:39.711Z",
-        "media": "2026-11-10T20:19:24.488Z"
+        "media": "2026-12-06T07:34:38.118Z"
       },
       "error": null
     },
@@ -1845,14 +1834,14 @@
         "summary": {
           "name": "Chubarious",
           "surname": "Hubbarious",
-          "level": 52,
+          "level": 53,
           "race": "Troll",
           "class": "Shaman",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796429323000,
+          "lastUpdated": 1796529809000,
           "honorableKills": 0
         },
         "talents": [
@@ -1866,7 +1855,7 @@
           },
           {
             "name": "Elemental Combat",
-            "points": 4
+            "points": 5
           }
         ],
         "equipment": [
@@ -2160,8 +2149,8 @@
         }
       },
       "updated": {
-        "summary": "2026-12-05T07:47:23.474Z",
-        "talents": "2026-12-04T04:18:03.886Z",
+        "summary": "2026-12-06T07:34:38.118Z",
+        "talents": "2026-12-06T07:34:38.118Z",
         "equipment": "2026-12-05T07:47:23.474Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
