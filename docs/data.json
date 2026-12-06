@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-06T07:34:38.118Z",
+  "fetchedAt": "2026-12-06T17:53:32.574Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -618,7 +618,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796529380000,
+          "lastUpdated": 1796578124000,
           "honorableKills": 2
         },
         "talents": [
@@ -896,7 +896,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-06T07:34:38.118Z",
+        "summary": "2026-12-06T17:53:32.574Z",
         "talents": "2026-12-04T04:18:03.886Z",
         "equipment": "2026-12-04T04:18:03.886Z",
         "professions": "2026-12-04T22:30:25.311Z",
@@ -918,31 +918,31 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796532746000,
+          "lastUpdated": 1796572005000,
           "honorableKills": 0
         },
         "talents": [
           {
-            "name": "Holy",
-            "points": 32
+            "name": "Shadow Magic",
+            "points": 31
           },
           {
             "name": "Discipline",
-            "points": 7
+            "points": 8
           }
         ],
         "equipment": [
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 270099,
-            "name": "Magister Cowl",
+            "id": 9470,
+            "name": "Bad Mojo Mask",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133111.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132482.jpg",
             "stats": [
-              "+8 Mana Regeneration per 5 sec",
-              "+18 Spell Power"
+              "+21 Intellect",
+              "+20 Shadow Damage"
             ],
             "enchants": []
           },
@@ -1032,46 +1032,46 @@
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 18083,
-            "name": "Jumanza Grips",
+            "id": 10019,
+            "name": "Dreamweave Gloves",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132943.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132952.jpg",
             "stats": [
-              "+7 Intellect",
-              "+10 Stamina",
-              "+6 Spell Damage",
-              "+18 Spell Healing",
-              "+4 Mana Regeneration per 5 sec"
+              "+4 Intellect",
+              "+18 Spell Power",
+              "+7 Spirit"
             ],
             "enchants": []
           },
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 274605,
-            "name": "Briny Sash",
+            "id": 17755,
+            "name": "Satyrmane Sash",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132496.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg",
             "stats": [
-              "+9 Intellect",
-              "+9 Spell Damage",
-              "+26 Spell Healing",
-              "+30 Bonus Armor"
+              "+10 Intellect",
+              "+7 Stamina",
+              "+14 Spell Power",
+              "+10 Shadow Resistance"
             ],
             "enchants": []
           },
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 4044,
-            "name": "Aurora Pants",
+            "id": 279826,
+            "name": "Marshdweller's Pants",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134581.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134590.jpg",
             "stats": [
-              "+11 Intellect",
+              "+8 Intellect",
+              "+13 Stamina",
+              "+11 Spell Power",
               "+10 Spirit"
             ],
             "enchants": []
@@ -1079,17 +1079,16 @@
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 17748,
-            "name": "Vinerot Sandals",
+            "id": 254007,
+            "name": "Black Slippers",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132578.jpg",
             "stats": [
-              "+9 Intellect",
-              "+6 Spell Damage",
-              "+18 Spell Healing",
-              "+12 Nature Resistance",
-              "+10 Spirit"
+              "+7 Intellect",
+              "+6 Stamina",
+              "+4 Spirit",
+              "+13 Shadow Damage"
             ],
             "enchants": []
           },
@@ -1150,14 +1149,25 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 17743,
-            "name": "Resurgence Rod",
+            "id": 9419,
+            "name": "Galgann's Firehammer",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135225.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133054.jpg",
+            "stats": [],
+            "enchants": []
+          },
+          {
+            "slot": "Off Hand",
+            "slotType": "OFF_HAND",
+            "id": 7610,
+            "name": "Aurora Sphere",
+            "quality": "UNCOMMON",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134121.jpg",
             "stats": [
-              "+11 Mana Regeneration per 5 sec",
-              "+11 Health Per 5 Sec."
+              "+7 Intellect",
+              "+4 Spirit"
             ],
             "enchants": []
           },
@@ -1213,9 +1223,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-06T07:34:38.118Z",
-        "talents": "2026-12-06T07:34:38.118Z",
-        "equipment": "2026-12-06T07:34:38.118Z",
+        "summary": "2026-12-06T17:53:32.574Z",
+        "talents": "2026-12-06T17:53:32.574Z",
+        "equipment": "2026-12-06T17:53:32.574Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
@@ -1235,7 +1245,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796526713000,
+          "lastUpdated": 1796575986000,
           "honorableKills": 0
         },
         "talents": [
@@ -1514,7 +1524,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-06T07:34:38.118Z",
+        "summary": "2026-12-06T17:53:32.574Z",
         "talents": "2026-12-04T22:30:25.311Z",
         "equipment": "2026-12-04T04:18:03.886Z",
         "professions": "2026-12-06T07:34:38.118Z",
