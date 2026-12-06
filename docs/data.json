@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-05T18:00:16.130Z",
+  "fetchedAt": "2026-12-06T00:06:00.611Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -1244,7 +1244,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796491365000,
+          "lastUpdated": 1796496816000,
           "honorableKills": 0
         },
         "talents": [
@@ -1523,7 +1523,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-05T18:00:16.130Z",
+        "summary": "2026-12-06T00:06:00.611Z",
         "talents": "2026-12-04T22:30:25.311Z",
         "equipment": "2026-12-04T04:18:03.886Z",
         "professions": "2026-12-05T18:00:16.130Z",
