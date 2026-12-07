@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-07T00:14:08.504Z",
+  "fetchedAt": "2026-12-07T08:21:45.126Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -288,10 +288,10 @@
           "race": "Tauren",
           "class": "Druid",
           "faction": "Horde",
-          "guild": "The Little Buff Boys",
+          "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796591278000,
+          "lastUpdated": 1796605754000,
           "honorableKills": 2
         },
         "talents": [
@@ -394,15 +394,15 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 272186,
-            "name": "Overgrown Cuffs",
-            "quality": "RARE",
+            "id": 10107,
+            "name": "Wanderer's Bracers of the Bandit",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132601.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132604.jpg",
             "stats": [
-              "+7 Agility",
-              "+7 Stamina",
-              "+14 Attack Power"
+              "+4 Agility",
+              "+9 Stamina",
+              "+11 Attack Power"
             ],
             "enchants": []
           },
@@ -563,7 +563,7 @@
           },
           {
             "name": "Herbalism",
-            "skill": 227,
+            "skill": 228,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
             "primary": true
@@ -596,10 +596,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-07T00:14:08.504Z",
+        "summary": "2026-12-07T08:21:45.126Z",
         "talents": "2026-12-06T07:34:38.118Z",
-        "equipment": "2026-12-06T07:34:38.118Z",
-        "professions": "2026-12-06T07:34:38.118Z",
+        "equipment": "2026-12-07T08:21:45.126Z",
+        "professions": "2026-12-07T08:21:45.126Z",
         "media": "2026-12-05T07:47:23.474Z"
       },
       "error": null
@@ -611,14 +611,14 @@
         "summary": {
           "name": "Trandy",
           "surname": "Reid",
-          "level": 54,
+          "level": 55,
           "race": "Orc",
           "class": "Hunter",
           "faction": "Horde",
-          "guild": "The Little Buff Boys",
+          "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796589641000,
+          "lastUpdated": 1796622007000,
           "honorableKills": 2
         },
         "talents": [
@@ -628,7 +628,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 14
+            "points": 15
           }
         ],
         "equipment": [
@@ -666,15 +666,15 @@
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 273047,
-            "name": "Unstable Crystalline Shoulderpads",
-            "quality": "RARE",
+            "id": 12082,
+            "name": "Wyrmhide Spaulders",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135038.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135047.jpg",
             "stats": [
-              "+9 Agility",
-              "+6 Stamina",
-              "+2 Mana Regeneration per 5 sec"
+              "+15 Hit",
+              "+12 Attack Power",
+              "+18 Attack Power Vs Dragonkin"
             ],
             "enchants": []
           },
@@ -721,15 +721,14 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 272186,
-            "name": "Overgrown Cuffs",
-            "quality": "RARE",
+            "id": 12112,
+            "name": "Crypt Demon Bracers",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132601.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132616.jpg",
             "stats": [
-              "+7 Agility",
-              "+7 Stamina",
-              "+14 Attack Power"
+              "+7 Intellect",
+              "+11 Agility"
             ],
             "enchants": []
           },
@@ -831,14 +830,12 @@
           {
             "slot": "Trinket 2",
             "slotType": "TRINKET_2",
-            "id": 274641,
-            "name": "Theka's Last Breath",
-            "quality": "RARE",
+            "id": 10455,
+            "name": "Chained Essence of Eranikus",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134457.jpg",
-            "stats": [
-              "+6 Mana Regeneration per 5 sec"
-            ],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135229.jpg",
+            "stats": [],
             "enchants": []
           },
           {
@@ -896,9 +893,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-07T00:14:08.504Z",
-        "talents": "2026-12-07T00:14:08.504Z",
-        "equipment": "2026-12-04T04:18:03.886Z",
+        "summary": "2026-12-07T08:21:45.126Z",
+        "talents": "2026-12-07T08:21:45.126Z",
+        "equipment": "2026-12-07T08:21:45.126Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -911,14 +908,14 @@
         "summary": {
           "name": "Cannon",
           "surname": "Eye",
-          "level": 48,
+          "level": 49,
           "race": "Undead",
           "class": "Priest",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796572005000,
+          "lastUpdated": 1796617148000,
           "honorableKills": 0
         },
         "talents": [
@@ -949,15 +946,16 @@
           {
             "slot": "Neck",
             "slotType": "NECK",
-            "id": 7722,
-            "name": "Triune Amulet",
+            "id": 279833,
+            "name": "Courier's Clasp",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133276.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133302.jpg",
             "stats": [
-              "+7 Stamina",
+              "+10 Intellect",
               "+8 Spell Power",
-              "+7 Spirit"
+              "+7 Spirit",
+              "+10 Spell Damage Vs Humanoids"
             ],
             "enchants": []
           },
@@ -1190,7 +1188,7 @@
         "professions": [
           {
             "name": "Tailoring",
-            "skill": 247,
+            "skill": 248,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
             "primary": true
@@ -1223,10 +1221,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-06T17:53:32.574Z",
+        "summary": "2026-12-07T08:21:45.126Z",
         "talents": "2026-12-06T17:53:32.574Z",
-        "equipment": "2026-12-06T17:53:32.574Z",
-        "professions": "2026-12-04T22:30:25.311Z",
+        "equipment": "2026-12-07T08:21:45.126Z",
+        "professions": "2026-12-07T08:21:45.126Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1844,14 +1842,14 @@
         "summary": {
           "name": "Chubarious",
           "surname": "Hubbarious",
-          "level": 53,
+          "level": 54,
           "race": "Troll",
           "class": "Shaman",
           "faction": "Horde",
-          "guild": "The Little Buff Boys",
+          "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796586894000,
+          "lastUpdated": 1796619360000,
           "honorableKills": 0
         },
         "talents": [
@@ -1865,7 +1863,7 @@
           },
           {
             "name": "Elemental Combat",
-            "points": 5
+            "points": 6
           }
         ],
         "equipment": [
@@ -1960,14 +1958,14 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 15092,
-            "name": "Runic Leather Bracers",
-            "quality": "UNCOMMON",
+            "id": 11962,
+            "name": "Manacle Cuffs",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132610.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132612.jpg",
             "stats": [
-              "+10 Intellect",
-              "+10 Spell Power"
+              "+15 Intellect",
+              "+7 Spell Power"
             ],
             "enchants": []
           },
@@ -2026,16 +2024,16 @@
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 10846,
-            "name": "Bloodshot Greaves",
+            "id": 22275,
+            "name": "Firemoss Boots",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132542.jpg",
             "stats": [
-              "+13 Intellect",
-              "+6 Agility",
-              "+5 Strength",
-              "+14 Stamina"
+              "+18 Intellect",
+              "+8 Stamina",
+              "+7 Spell Damage",
+              "+20 Spell Healing"
             ],
             "enchants": [
               "Enchanted: Attack Power +6 and Armor +24"
@@ -2044,20 +2042,6 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
-            "id": 17768,
-            "name": "Woodseed Hoop",
-            "quality": "UNCOMMON",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133360.jpg",
-            "stats": [
-              "+10 Intellect",
-              "+6 Spell Power"
-            ],
-            "enchants": []
-          },
-          {
-            "slot": "Ring 2",
-            "slotType": "FINGER_2",
             "id": 270081,
             "name": "Purified Ring",
             "quality": "RARE",
@@ -2066,6 +2050,21 @@
             "stats": [
               "+12 Intellect",
               "+5 Spell Power"
+            ],
+            "enchants": []
+          },
+          {
+            "slot": "Ring 2",
+            "slotType": "FINGER_2",
+            "id": 12038,
+            "name": "Lagrave's Seal",
+            "quality": "UNCOMMON",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
+            "stats": [
+              "+7 Intellect",
+              "+8 Spell Power",
+              "+7 Spirit"
             ],
             "enchants": []
           },
@@ -2159,9 +2158,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-07T00:14:08.504Z",
-        "talents": "2026-12-06T07:34:38.118Z",
-        "equipment": "2026-12-05T07:47:23.474Z",
+        "summary": "2026-12-07T08:21:45.126Z",
+        "talents": "2026-12-07T08:21:45.126Z",
+        "equipment": "2026-12-07T08:21:45.126Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -2181,7 +2180,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796600746000,
+          "lastUpdated": 1796619192000,
           "honorableKills": 2
         },
         "talents": [
@@ -2433,14 +2432,14 @@
         "professions": [
           {
             "name": "Mining",
-            "skill": 184,
+            "skill": 215,
             "max": 225,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
             "primary": true
           },
           {
             "name": "Blacksmithing",
-            "skill": 185,
+            "skill": 195,
             "max": 225,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136241.jpg",
             "primary": true
@@ -2466,10 +2465,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-07T00:14:08.504Z",
+        "summary": "2026-12-07T08:21:45.126Z",
         "talents": "2026-12-01T05:47:51.468Z",
         "equipment": "2026-12-07T00:14:08.504Z",
-        "professions": "2026-12-07T00:14:08.504Z",
+        "professions": "2026-12-07T08:21:45.126Z",
         "media": "2026-12-05T18:00:16.130Z"
       },
       "error": null
