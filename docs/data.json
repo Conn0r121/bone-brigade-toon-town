@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-06T17:53:32.574Z",
+  "fetchedAt": "2026-12-07T00:14:08.504Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -291,7 +291,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796529441000,
+          "lastUpdated": 1796591278000,
           "honorableKills": 2
         },
         "talents": [
@@ -596,7 +596,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-06T07:34:38.118Z",
+        "summary": "2026-12-07T00:14:08.504Z",
         "talents": "2026-12-06T07:34:38.118Z",
         "equipment": "2026-12-06T07:34:38.118Z",
         "professions": "2026-12-06T07:34:38.118Z",
@@ -611,14 +611,14 @@
         "summary": {
           "name": "Trandy",
           "surname": "Reid",
-          "level": 53,
+          "level": 54,
           "race": "Orc",
           "class": "Hunter",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796578124000,
+          "lastUpdated": 1796589641000,
           "honorableKills": 2
         },
         "talents": [
@@ -628,7 +628,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 13
+            "points": 14
           }
         ],
         "equipment": [
@@ -896,8 +896,8 @@
         }
       },
       "updated": {
-        "summary": "2026-12-06T17:53:32.574Z",
-        "talents": "2026-12-04T04:18:03.886Z",
+        "summary": "2026-12-07T00:14:08.504Z",
+        "talents": "2026-12-07T00:14:08.504Z",
         "equipment": "2026-12-04T04:18:03.886Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
@@ -1851,7 +1851,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796529809000,
+          "lastUpdated": 1796586894000,
           "honorableKills": 0
         },
         "talents": [
@@ -2159,7 +2159,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-06T07:34:38.118Z",
+        "summary": "2026-12-07T00:14:08.504Z",
         "talents": "2026-12-06T07:34:38.118Z",
         "equipment": "2026-12-05T07:47:23.474Z",
         "professions": "2026-12-04T22:30:25.311Z",
@@ -2181,7 +2181,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796486387000,
+          "lastUpdated": 1796600746000,
           "honorableKills": 2
         },
         "talents": [
@@ -2363,14 +2363,13 @@
           {
             "slot": "Ring 2",
             "slotType": "FINGER_2",
-            "id": 9588,
-            "name": "Nogg's Gold Ring",
-            "quality": "RARE",
+            "id": 12010,
+            "name": "Fen Ring of Power",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133346.jpg",
             "stats": [
-              "+10 Stamina",
-              "+3 Defense"
+              "+16 Attack Power"
             ],
             "enchants": []
           },
@@ -2434,15 +2433,15 @@
         "professions": [
           {
             "name": "Mining",
-            "skill": 119,
-            "max": 150,
+            "skill": 184,
+            "max": 225,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
             "primary": true
           },
           {
             "name": "Blacksmithing",
-            "skill": 126,
-            "max": 150,
+            "skill": 185,
+            "max": 225,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136241.jpg",
             "primary": true
           },
@@ -2467,10 +2466,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-05T18:00:16.130Z",
+        "summary": "2026-12-07T00:14:08.504Z",
         "talents": "2026-12-01T05:47:51.468Z",
-        "equipment": "2026-12-01T05:47:51.468Z",
-        "professions": "2026-11-27T12:22:01.360Z",
+        "equipment": "2026-12-07T00:14:08.504Z",
+        "professions": "2026-12-07T00:14:08.504Z",
         "media": "2026-12-05T18:00:16.130Z"
       },
       "error": null
