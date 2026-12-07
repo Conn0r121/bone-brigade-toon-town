@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-07T08:21:45.126Z",
+  "fetchedAt": "2026-12-07T22:52:36.011Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -915,7 +915,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796617148000,
+          "lastUpdated": 1796656403000,
           "honorableKills": 0
         },
         "talents": [
@@ -1221,7 +1221,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-07T08:21:45.126Z",
+        "summary": "2026-12-07T22:52:36.011Z",
         "talents": "2026-12-06T17:53:32.574Z",
         "equipment": "2026-12-07T08:21:45.126Z",
         "professions": "2026-12-07T08:21:45.126Z",
@@ -1842,14 +1842,14 @@
         "summary": {
           "name": "Chubarious",
           "surname": "Hubbarious",
-          "level": 54,
+          "level": 55,
           "race": "Troll",
           "class": "Shaman",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796619360000,
+          "lastUpdated": 1796662720000,
           "honorableKills": 0
         },
         "talents": [
@@ -1863,7 +1863,7 @@
           },
           {
             "name": "Elemental Combat",
-            "points": 6
+            "points": 7
           }
         ],
         "equipment": [
@@ -2006,16 +2006,13 @@
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 10842,
-            "name": "Windscale Sarong",
-            "quality": "RARE",
+            "id": 15186,
+            "name": "Praetorian Leggings of Nature's Wrath",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134594.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg",
             "stats": [
-              "+10 Stamina",
-              "+10 Hit",
-              "+8 Spell Power",
-              "+20 Spirit"
+              "+34 Nature Damage"
             ],
             "enchants": [
               "Enchanted: Attack Power +6 and Armor +24"
@@ -2071,14 +2068,12 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 19120,
-            "name": "Rune of the Guard Captain",
+            "id": 10455,
+            "name": "Chained Essence of Eranikus",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
-            "stats": [
-              "+7 Hit"
-            ],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135229.jpg",
+            "stats": [],
             "enchants": []
           },
           {
@@ -2106,9 +2101,7 @@
               "+14 Stamina",
               "+1 Two-Handed Maces Skill"
             ],
-            "enchants": [
-              "Windfury 3"
-            ]
+            "enchants": []
           },
           {
             "slot": "Ranged",
@@ -2158,9 +2151,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-07T08:21:45.126Z",
-        "talents": "2026-12-07T08:21:45.126Z",
-        "equipment": "2026-12-07T08:21:45.126Z",
+        "summary": "2026-12-07T22:52:36.011Z",
+        "talents": "2026-12-07T22:52:36.011Z",
+        "equipment": "2026-12-07T22:52:36.011Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
