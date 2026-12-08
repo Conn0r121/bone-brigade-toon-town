@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-08T10:56:07.502Z",
+  "fetchedAt": "2026-12-08T23:34:10.053Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -618,7 +618,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796705023000,
+          "lastUpdated": 1796761544000,
           "honorableKills": 2
         },
         "talents": [
@@ -893,7 +893,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-08T10:56:07.502Z",
+        "summary": "2026-12-08T23:34:10.053Z",
         "talents": "2026-12-08T10:56:07.502Z",
         "equipment": "2026-12-08T10:56:07.502Z",
         "professions": "2026-12-04T22:30:25.311Z",
@@ -1842,14 +1842,14 @@
         "summary": {
           "name": "Chubarious",
           "surname": "Hubbarious",
-          "level": 55,
+          "level": 56,
           "race": "Troll",
           "class": "Shaman",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796705341000,
+          "lastUpdated": 1796766244000,
           "honorableKills": 0
         },
         "talents": [
@@ -1858,12 +1858,12 @@
             "points": 31
           },
           {
-            "name": "Restoration",
+            "name": "Elemental Combat",
             "points": 8
           },
           {
-            "name": "Elemental Combat",
-            "points": 7
+            "name": "Restoration",
+            "points": 8
           }
         ],
         "equipment": [
@@ -2157,8 +2157,8 @@
         }
       },
       "updated": {
-        "summary": "2026-12-08T10:56:07.502Z",
-        "talents": "2026-12-07T22:52:36.011Z",
+        "summary": "2026-12-08T23:34:10.053Z",
+        "talents": "2026-12-08T23:34:10.053Z",
         "equipment": "2026-12-08T10:56:07.502Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
@@ -2179,7 +2179,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796706913000,
+          "lastUpdated": 1796768427000,
           "honorableKills": 2
         },
         "talents": [
@@ -2440,7 +2440,7 @@
           },
           {
             "name": "Blacksmithing",
-            "skill": 225,
+            "skill": 233,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136241.jpg",
             "primary": true
@@ -2466,10 +2466,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-08T10:56:07.502Z",
+        "summary": "2026-12-08T23:34:10.053Z",
         "talents": "2026-12-01T05:47:51.468Z",
         "equipment": "2026-12-08T10:56:07.502Z",
-        "professions": "2026-12-08T10:56:07.502Z",
+        "professions": "2026-12-08T23:34:10.053Z",
         "media": "2026-12-05T18:00:16.130Z"
       },
       "error": null
