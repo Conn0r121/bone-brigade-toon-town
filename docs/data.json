@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-07T22:52:36.011Z",
+  "fetchedAt": "2026-12-08T10:56:07.502Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -284,14 +284,14 @@
         "summary": {
           "name": "Corener",
           "surname": "Hardboiled",
-          "level": 52,
+          "level": 53,
           "race": "Tauren",
           "class": "Druid",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796605754000,
+          "lastUpdated": 1796704284000,
           "honorableKills": 2
         },
         "talents": [
@@ -301,7 +301,7 @@
           },
           {
             "name": "Restoration",
-            "points": 11
+            "points": 12
           }
         ],
         "equipment": [
@@ -563,7 +563,7 @@
           },
           {
             "name": "Herbalism",
-            "skill": 228,
+            "skill": 230,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
             "primary": true
@@ -596,10 +596,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-07T08:21:45.126Z",
-        "talents": "2026-12-06T07:34:38.118Z",
+        "summary": "2026-12-08T10:56:07.502Z",
+        "talents": "2026-12-08T10:56:07.502Z",
         "equipment": "2026-12-07T08:21:45.126Z",
-        "professions": "2026-12-07T08:21:45.126Z",
+        "professions": "2026-12-08T10:56:07.502Z",
         "media": "2026-12-05T07:47:23.474Z"
       },
       "error": null
@@ -611,14 +611,14 @@
         "summary": {
           "name": "Trandy",
           "surname": "Reid",
-          "level": 55,
+          "level": 56,
           "race": "Orc",
           "class": "Hunter",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796622007000,
+          "lastUpdated": 1796705023000,
           "honorableKills": 2
         },
         "talents": [
@@ -628,7 +628,7 @@
           },
           {
             "name": "Marksmanship",
-            "points": 15
+            "points": 16
           }
         ],
         "equipment": [
@@ -651,30 +651,29 @@
           {
             "slot": "Neck",
             "slotType": "NECK",
-            "id": 19159,
-            "name": "Woven Ivy Necklace",
+            "id": 11933,
+            "name": "Imperial Jewel",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134196.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134131.jpg",
             "stats": [
-              "+9 Agility",
-              "+6 Strength",
-              "+10 Stamina"
+              "+8 Stamina",
+              "+32 Attack Power"
             ],
             "enchants": []
           },
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 12082,
-            "name": "Wyrmhide Spaulders",
-            "quality": "UNCOMMON",
+            "id": 22212,
+            "name": "Golem Fitted Pauldrons",
+            "quality": "RARE",
             "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135047.jpg",
             "stats": [
-              "+15 Hit",
-              "+12 Attack Power",
-              "+18 Attack Power Vs Dragonkin"
+              "+6 Intellect",
+              "+13 Agility",
+              "+17 Stamina"
             ],
             "enchants": []
           },
@@ -778,14 +777,15 @@
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 8209,
-            "name": "Tough Scorpid Boots",
-            "quality": "UNCOMMON",
+            "id": 270120,
+            "name": "Boots of Requite",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132588.jpg",
             "stats": [
-              "+7 Intellect",
-              "+12 Agility"
+              "+12 Intellect",
+              "+14 Agility",
+              "+11 Spirit"
             ],
             "enchants": []
           },
@@ -893,9 +893,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-07T08:21:45.126Z",
-        "talents": "2026-12-07T08:21:45.126Z",
-        "equipment": "2026-12-07T08:21:45.126Z",
+        "summary": "2026-12-08T10:56:07.502Z",
+        "talents": "2026-12-08T10:56:07.502Z",
+        "equipment": "2026-12-08T10:56:07.502Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -915,7 +915,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796656403000,
+          "lastUpdated": 1796706212000,
           "honorableKills": 0
         },
         "talents": [
@@ -1221,7 +1221,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-07T22:52:36.011Z",
+        "summary": "2026-12-08T10:56:07.502Z",
         "talents": "2026-12-06T17:53:32.574Z",
         "equipment": "2026-12-07T08:21:45.126Z",
         "professions": "2026-12-07T08:21:45.126Z",
@@ -1849,7 +1849,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796662720000,
+          "lastUpdated": 1796705341000,
           "honorableKills": 0
         },
         "talents": [
@@ -2006,17 +2006,18 @@
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 15186,
-            "name": "Praetorian Leggings of Nature's Wrath",
-            "quality": "UNCOMMON",
+            "id": 11823,
+            "name": "Luminary Kilt",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134586.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134593.jpg",
             "stats": [
-              "+34 Nature Damage"
+              "+20 Intellect",
+              "+8 Stamina",
+              "+22 Spell Power",
+              "+8 Spirit"
             ],
-            "enchants": [
-              "Enchanted: Attack Power +6 and Armor +24"
-            ]
+            "enchants": []
           },
           {
             "slot": "Feet",
@@ -2039,29 +2040,32 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
-            "id": 270081,
-            "name": "Purified Ring",
+            "id": 11934,
+            "name": "Emperor's Seal of the Elder",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133366.jpg",
             "stats": [
-              "+12 Intellect",
-              "+5 Spell Power"
+              "+11 Intellect",
+              "+5 Spell Power",
+              "+6 Frost Resistance",
+              "+6 Arcane Resistance",
+              "+6 Spirit"
             ],
             "enchants": []
           },
           {
             "slot": "Ring 2",
             "slotType": "FINGER_2",
-            "id": 12038,
-            "name": "Lagrave's Seal",
-            "quality": "UNCOMMON",
+            "id": 12545,
+            "name": "Eye of Orgrimmar",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133347.jpg",
             "stats": [
               "+7 Intellect",
-              "+8 Spell Power",
-              "+7 Spirit"
+              "+18 Spell Power",
+              "+2 Spell Piercing"
             ],
             "enchants": []
           },
@@ -2101,14 +2105,16 @@
               "+14 Stamina",
               "+1 Two-Handed Maces Skill"
             ],
-            "enchants": []
+            "enchants": [
+              "Windfury 3"
+            ]
           },
           {
             "slot": "Ranged",
             "slotType": "RANGED",
-            "id": 263412,
-            "name": "Totem of Charged Flames",
-            "quality": "UNCOMMON",
+            "id": 22395,
+            "name": "Totem of Rage",
+            "quality": "RARE",
             "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134919.jpg",
             "stats": [],
@@ -2151,9 +2157,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-07T22:52:36.011Z",
+        "summary": "2026-12-08T10:56:07.502Z",
         "talents": "2026-12-07T22:52:36.011Z",
-        "equipment": "2026-12-07T22:52:36.011Z",
+        "equipment": "2026-12-08T10:56:07.502Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -2173,7 +2179,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796619192000,
+          "lastUpdated": 1796706913000,
           "honorableKills": 2
         },
         "talents": [
@@ -2336,7 +2342,9 @@
             "stats": [
               "+26 Attack Power"
             ],
-            "enchants": []
+            "enchants": [
+              "Enchanted: Mithril Spurs"
+            ]
           },
           {
             "slot": "Ring 1",
@@ -2425,15 +2433,15 @@
         "professions": [
           {
             "name": "Mining",
-            "skill": 215,
+            "skill": 225,
             "max": 225,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
             "primary": true
           },
           {
             "name": "Blacksmithing",
-            "skill": 195,
-            "max": 225,
+            "skill": 225,
+            "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136241.jpg",
             "primary": true
           },
@@ -2458,10 +2466,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-07T08:21:45.126Z",
+        "summary": "2026-12-08T10:56:07.502Z",
         "talents": "2026-12-01T05:47:51.468Z",
-        "equipment": "2026-12-07T00:14:08.504Z",
-        "professions": "2026-12-07T08:21:45.126Z",
+        "equipment": "2026-12-08T10:56:07.502Z",
+        "professions": "2026-12-08T10:56:07.502Z",
         "media": "2026-12-05T18:00:16.130Z"
       },
       "error": null
