@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-08T23:34:10.053Z",
+  "fetchedAt": "2026-12-09T11:23:46.389Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -908,14 +908,14 @@
         "summary": {
           "name": "Cannon",
           "surname": "Eye",
-          "level": 49,
+          "level": 50,
           "race": "Undead",
           "class": "Priest",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796706212000,
+          "lastUpdated": 1796788401000,
           "honorableKills": 0
         },
         "talents": [
@@ -1221,7 +1221,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-08T10:56:07.502Z",
+        "summary": "2026-12-09T11:23:46.389Z",
         "talents": "2026-12-06T17:53:32.574Z",
         "equipment": "2026-12-07T08:21:45.126Z",
         "professions": "2026-12-07T08:21:45.126Z",
@@ -1842,14 +1842,14 @@
         "summary": {
           "name": "Chubarious",
           "surname": "Hubbarious",
-          "level": 56,
+          "level": 57,
           "race": "Troll",
           "class": "Shaman",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796766244000,
+          "lastUpdated": 1796796134000,
           "honorableKills": 0
         },
         "talents": [
@@ -1958,14 +1958,16 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 11962,
-            "name": "Manacle Cuffs",
+            "id": 13179,
+            "name": "Brazecore Armguards",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132612.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132608.jpg",
             "stats": [
-              "+15 Intellect",
-              "+7 Spell Power"
+              "+8 Intellect",
+              "+10 Stamina",
+              "+4 Mana Regeneration per 5 sec",
+              "+8 Spell Power"
             ],
             "enchants": []
           },
@@ -2157,9 +2159,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-08T23:34:10.053Z",
+        "summary": "2026-12-09T11:23:46.389Z",
         "talents": "2026-12-08T23:34:10.053Z",
-        "equipment": "2026-12-08T10:56:07.502Z",
+        "equipment": "2026-12-09T11:23:46.389Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -2172,34 +2174,35 @@
         "summary": {
           "name": "Alex",
           "surname": "Dotcom",
-          "level": 41,
+          "level": 42,
           "race": "Orc",
           "class": "Warrior",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796768427000,
+          "lastUpdated": 1796784783000,
           "honorableKills": 2
         },
         "talents": [
           {
             "name": "Fury",
-            "points": 32
+            "points": 33
           }
         ],
         "equipment": [
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 7922,
-            "name": "Steel Plate Helm",
-            "quality": "UNCOMMON",
+            "id": 275006,
+            "name": "Krol'dok Warplate Helmet",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133071.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133122.jpg",
             "stats": [
-              "+12 Strength",
-              "+12 Stamina"
+              "+19 Strength",
+              "+10 Stamina",
+              "+10 Spirit"
             ],
             "enchants": []
           },
@@ -2387,8 +2390,35 @@
             "enchants": []
           },
           {
+            "slot": "Trinket 2",
+            "slotType": "TRINKET_2",
+            "id": 275009,
+            "name": "Emblem of Slamming",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133793.jpg",
+            "stats": [
+              "+14 Attack Power"
+            ],
+            "enchants": []
+          },
+          {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
+            "id": 286430,
+            "name": "Toofbreaker",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133488.jpg",
+            "stats": [
+              "+7 Strength",
+              "+5 Stamina"
+            ],
+            "enchants": []
+          },
+          {
+            "slot": "Off Hand",
+            "slotType": "OFF_HAND",
             "id": 6802,
             "name": "Sword of Omen",
             "quality": "RARE",
@@ -2402,30 +2432,15 @@
             "enchants": []
           },
           {
-            "slot": "Off Hand",
-            "slotType": "OFF_HAND",
-            "id": 10823,
-            "name": "Vanquisher's Sword",
-            "quality": "RARE",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg",
-            "stats": [
-              "+22 Attack Power"
-            ],
-            "enchants": []
-          },
-          {
             "slot": "Ranged",
             "slotType": "RANGED",
-            "id": 274292,
-            "name": "Houndmaster Boomerang",
-            "quality": "RARE",
+            "id": 8188,
+            "name": "Explosive Shotgun",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135646.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135617.jpg",
             "stats": [
-              "+4 Stamina",
-              "+4 Attack Power",
-              "+9 Attack Power Vs Beasts"
+              "+5 Strength"
             ],
             "enchants": []
           }
@@ -2466,9 +2481,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-08T23:34:10.053Z",
-        "talents": "2026-12-01T05:47:51.468Z",
-        "equipment": "2026-12-08T10:56:07.502Z",
+        "summary": "2026-12-09T11:23:46.389Z",
+        "talents": "2026-12-09T11:23:46.389Z",
+        "equipment": "2026-12-09T11:23:46.389Z",
         "professions": "2026-12-08T23:34:10.053Z",
         "media": "2026-12-05T18:00:16.130Z"
       },
