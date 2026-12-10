@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-09T11:23:46.389Z",
+  "fetchedAt": "2026-12-10T18:12:36.537Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -284,14 +284,14 @@
         "summary": {
           "name": "Corener",
           "surname": "Hardboiled",
-          "level": 53,
+          "level": 54,
           "race": "Tauren",
           "class": "Druid",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796704284000,
+          "lastUpdated": 1796881223000,
           "honorableKills": 2
         },
         "talents": [
@@ -301,7 +301,7 @@
           },
           {
             "name": "Restoration",
-            "points": 12
+            "points": 13
           }
         ],
         "equipment": [
@@ -427,52 +427,68 @@
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 281261,
-            "name": "Crystal-flecked Cord",
+            "id": 10190,
+            "name": "Swashbuckler's Belt of the Eagle",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132515.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132502.jpg",
             "stats": [
-              "+14 Intellect",
-              "+9 Stamina"
+              "+11 Intellect",
+              "+11 Stamina"
             ],
             "enchants": []
           },
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 270115,
-            "name": "Leggings of Freedom and Sorrow",
+            "id": 11821,
+            "name": "Warstrife Leggings",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134591.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134589.jpg",
             "stats": [
-              "+16 Agility",
-              "+18 Stamina",
-              "+8 Defense"
+              "+7 Agility",
+              "+8 Strength",
+              "+22 Stamina",
+              "+7 Defense",
+              "+12 Dodge"
             ],
             "enchants": []
           },
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 17728,
-            "name": "Albino Crocscale Boots",
+            "id": 18043,
+            "name": "Coal Miner Boots",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132542.jpg",
             "stats": [
-              "+20 Agility",
-              "+5 Stamina",
-              "+6 Nature Resistance"
+              "+9 Strength",
+              "+17 Stamina",
+              "+5 Defense",
+              "+6 Fire Resistance"
             ],
-            "enchants": [
-              "Enchanted: Attack Power +8 and Armor +32"
-            ]
+            "enchants": []
           },
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
+            "id": 22255,
+            "name": "Magma Forged Band",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133346.jpg",
+            "stats": [
+              "+12 Agility",
+              "+7 Strength",
+              "+7 Stamina"
+            ],
+            "enchants": []
+          },
+          {
+            "slot": "Ring 2",
+            "slotType": "FINGER_2",
             "id": 11118,
             "name": "Archaedic Stone of Shadow Protection",
             "quality": "RARE",
@@ -482,20 +498,6 @@
               "+8 Stamina",
               "+8 Shadow Resistance",
               "+50 Bonus Armor"
-            ],
-            "enchants": []
-          },
-          {
-            "slot": "Ring 2",
-            "slotType": "FINGER_2",
-            "id": 10780,
-            "name": "Mark of Hakkar",
-            "quality": "UNCOMMON",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133347.jpg",
-            "stats": [
-              "+6 Strength",
-              "+9 Stamina"
             ],
             "enchants": []
           },
@@ -596,9 +598,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-08T10:56:07.502Z",
-        "talents": "2026-12-08T10:56:07.502Z",
-        "equipment": "2026-12-07T08:21:45.126Z",
+        "summary": "2026-12-10T18:12:36.537Z",
+        "talents": "2026-12-10T18:12:36.537Z",
+        "equipment": "2026-12-10T18:12:36.537Z",
         "professions": "2026-12-08T10:56:07.502Z",
         "media": "2026-12-05T07:47:23.474Z"
       },
@@ -618,7 +620,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796761544000,
+          "lastUpdated": 1796881940000,
           "honorableKills": 2
         },
         "talents": [
@@ -819,12 +821,15 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 11122,
-            "name": "Carrot on a Stick",
+            "id": 260308,
+            "name": "Hyjal Postal Clasp",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
-            "stats": [],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/959837.jpg",
+            "stats": [
+              "+10 Frost Resistance",
+              "+10 Nature Resistance"
+            ],
             "enchants": []
           },
           {
@@ -893,9 +898,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-08T23:34:10.053Z",
+        "summary": "2026-12-10T18:12:36.537Z",
         "talents": "2026-12-08T10:56:07.502Z",
-        "equipment": "2026-12-08T10:56:07.502Z",
+        "equipment": "2026-12-10T18:12:36.537Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -915,7 +920,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796788401000,
+          "lastUpdated": 1796916230000,
           "honorableKills": 0
         },
         "talents": [
@@ -925,7 +930,7 @@
           },
           {
             "name": "Discipline",
-            "points": 8
+            "points": 10
           }
         ],
         "equipment": [
@@ -977,13 +982,14 @@
           {
             "slot": "Back",
             "slotType": "BACK",
-            "id": 10776,
-            "name": "Silky Spider Cape",
+            "id": 12465,
+            "name": "Nightfall Drape",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133769.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133757.jpg",
             "stats": [
-              "+10 Stamina"
+              "+14 Stamina",
+              "+9 Spell Power"
             ],
             "enchants": []
           },
@@ -1221,9 +1227,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-09T11:23:46.389Z",
-        "talents": "2026-12-06T17:53:32.574Z",
-        "equipment": "2026-12-07T08:21:45.126Z",
+        "summary": "2026-12-10T18:12:36.537Z",
+        "talents": "2026-12-10T18:12:36.537Z",
+        "equipment": "2026-12-10T18:12:36.537Z",
         "professions": "2026-12-07T08:21:45.126Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
@@ -1236,20 +1242,24 @@
         "summary": {
           "name": "Hunting",
           "surname": "Crooner",
-          "level": 40,
+          "level": 42,
           "race": "Orc",
           "class": "Hunter",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796575986000,
+          "lastUpdated": 1796836568000,
           "honorableKills": 0
         },
         "talents": [
           {
             "name": "Beast Mastery",
             "points": 31
+          },
+          {
+            "name": "Marksmanship",
+            "points": 2
           }
         ],
         "equipment": [
@@ -1489,7 +1499,7 @@
           },
           {
             "name": "Skinning",
-            "skill": 255,
+            "skill": 256,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
             "primary": true
@@ -1522,10 +1532,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-06T17:53:32.574Z",
-        "talents": "2026-12-04T22:30:25.311Z",
+        "summary": "2026-12-10T18:12:36.537Z",
+        "talents": "2026-12-10T18:12:36.537Z",
         "equipment": "2026-12-04T04:18:03.886Z",
-        "professions": "2026-12-06T07:34:38.118Z",
+        "professions": "2026-12-10T18:12:36.537Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1544,7 +1554,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796529380000,
+          "lastUpdated": 1796877305000,
           "honorableKills": 3
         },
         "talents": [
@@ -1772,14 +1782,14 @@
           {
             "slot": "Off Hand",
             "slotType": "OFF_HAND",
-            "id": 6898,
-            "name": "Orb of Soran'ruk",
+            "id": 7749,
+            "name": "Omega Orb",
             "quality": "RARE",
             "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134335.jpg",
             "stats": [
-              "+9 Fire Damage",
-              "+9 Shadow Damage"
+              "+3 Mana Regeneration per 5 sec",
+              "+9 Spell Power"
             ],
             "enchants": []
           },
@@ -1827,9 +1837,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-06T07:34:38.118Z",
+        "summary": "2026-12-10T18:12:36.537Z",
         "talents": "2026-12-06T07:34:38.118Z",
-        "equipment": "2026-12-06T07:34:38.118Z",
+        "equipment": "2026-12-10T18:12:36.537Z",
         "professions": "2026-12-03T02:18:39.711Z",
         "media": "2026-12-06T07:34:38.118Z"
       },
@@ -1842,20 +1852,20 @@
         "summary": {
           "name": "Chubarious",
           "surname": "Hubbarious",
-          "level": 57,
+          "level": 58,
           "race": "Troll",
           "class": "Shaman",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796796134000,
+          "lastUpdated": 1796881964000,
           "honorableKills": 0
         },
         "talents": [
           {
             "name": "Enhancement",
-            "points": 31
+            "points": 33
           },
           {
             "name": "Elemental Combat",
@@ -1930,19 +1940,17 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 8349,
-            "name": "Feathered Breastplate",
+            "id": 280057,
+            "name": "Robes of Dark Summons",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132721.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132666.jpg",
             "stats": [
-              "+10 Intellect",
-              "+19 Spell Power",
-              "+24 Spirit"
+              "+14 Stamina",
+              "+18 Hit",
+              "+21 Spell Power"
             ],
-            "enchants": [
-              "Enchanted: Attack Power +6 and Armor +24"
-            ]
+            "enchants": []
           },
           {
             "slot": "Shirt",
@@ -2159,9 +2167,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-09T11:23:46.389Z",
-        "talents": "2026-12-08T23:34:10.053Z",
-        "equipment": "2026-12-09T11:23:46.389Z",
+        "summary": "2026-12-10T18:12:36.537Z",
+        "talents": "2026-12-10T18:12:36.537Z",
+        "equipment": "2026-12-10T18:12:36.537Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
