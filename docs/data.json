@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-10T18:12:36.537Z",
+  "fetchedAt": "2026-12-11T09:15:15.089Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -291,7 +291,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796881223000,
+          "lastUpdated": 1796964020000,
           "honorableKills": 2
         },
         "talents": [
@@ -409,20 +409,17 @@
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 10777,
-            "name": "Arachnid Gloves of the Bandit",
-            "quality": "RARE",
+            "id": 15708,
+            "name": "Blight Leather Gloves",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132966.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132959.jpg",
             "stats": [
-              "+4 Agility",
-              "+9 Stamina",
-              "+10 Attack Power",
-              "+10 Nature Resistance"
+              "+13 Agility",
+              "+8 Strength",
+              "+8 Stamina"
             ],
-            "enchants": [
-              "Enchanted: Attack Power +8 and Armor +32"
-            ]
+            "enchants": []
           },
           {
             "slot": "Waist",
@@ -504,14 +501,12 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 270225,
-            "name": "Jewel of the Guard Captain",
+            "id": 11122,
+            "name": "Carrot on a Stick",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
-            "stats": [
-              "+7 Critical Strike"
-            ],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
+            "stats": [],
             "enchants": []
           },
           {
@@ -565,7 +560,7 @@
           },
           {
             "name": "Herbalism",
-            "skill": 230,
+            "skill": 231,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
             "primary": true
@@ -598,10 +593,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-10T18:12:36.537Z",
+        "summary": "2026-12-11T09:15:15.089Z",
         "talents": "2026-12-10T18:12:36.537Z",
-        "equipment": "2026-12-10T18:12:36.537Z",
-        "professions": "2026-12-08T10:56:07.502Z",
+        "equipment": "2026-12-11T09:15:15.089Z",
+        "professions": "2026-12-11T09:15:15.089Z",
         "media": "2026-12-05T07:47:23.474Z"
       },
       "error": null
@@ -613,24 +608,28 @@
         "summary": {
           "name": "Trandy",
           "surname": "Reid",
-          "level": 56,
+          "level": 57,
           "race": "Orc",
           "class": "Hunter",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796881940000,
+          "lastUpdated": 1796965279000,
           "honorableKills": 2
         },
         "talents": [
           {
-            "name": "Beast Mastery",
-            "points": 31
+            "name": "Marksmanship",
+            "points": 41
           },
           {
-            "name": "Marksmanship",
-            "points": 16
+            "name": "Beast Mastery",
+            "points": 5
+          },
+          {
+            "name": "Survival",
+            "points": 2
           }
         ],
         "equipment": [
@@ -667,15 +666,16 @@
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 22212,
-            "name": "Golem Fitted Pauldrons",
+            "id": 16679,
+            "name": "Beaststalker's Mantle",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135047.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135041.jpg",
             "stats": [
-              "+6 Intellect",
-              "+13 Agility",
-              "+17 Stamina"
+              "+7 Intellect",
+              "+11 Agility",
+              "+17 Stamina",
+              "+7 Spirit"
             ],
             "enchants": []
           },
@@ -696,15 +696,15 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 274639,
-            "name": "Sacrificial Chain Vest",
-            "quality": "RARE",
+            "id": 15825,
+            "name": "Traphook Jerkin",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132747.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132741.jpg",
             "stats": [
-              "+6 Intellect",
-              "+34 Attack Power",
-              "+16 Spirit"
+              "+18 Agility",
+              "+4 Strength",
+              "+15 Spirit"
             ],
             "enchants": []
           },
@@ -736,28 +736,33 @@
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 11918,
-            "name": "Grotslab Gloves",
-            "quality": "UNCOMMON",
+            "id": 16676,
+            "name": "Beaststalker's Gloves",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132951.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132944.jpg",
             "stats": [
-              "+12 Intellect",
-              "+12 Agility"
+              "+10 Intellect",
+              "+14 Agility",
+              "+10 Stamina",
+              "+10 Spirit"
             ],
             "enchants": []
           },
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 17778,
-            "name": "Sagebrush Girdle",
-            "quality": "UNCOMMON",
+            "id": 16680,
+            "name": "Beaststalker's Belt",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132514.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132517.jpg",
             "stats": [
               "+9 Intellect",
-              "+11 Agility"
+              "+10 Agility",
+              "+8 Strength",
+              "+6 Stamina",
+              "+11 Spirit"
             ],
             "enchants": []
           },
@@ -898,9 +903,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-10T18:12:36.537Z",
-        "talents": "2026-12-08T10:56:07.502Z",
-        "equipment": "2026-12-10T18:12:36.537Z",
+        "summary": "2026-12-11T09:15:15.089Z",
+        "talents": "2026-12-11T09:15:15.089Z",
+        "equipment": "2026-12-11T09:15:15.089Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -920,7 +925,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796916230000,
+          "lastUpdated": 1796965351000,
           "honorableKills": 0
         },
         "talents": [
@@ -1006,7 +1011,9 @@
               "+18 Spell Power",
               "+14 Spirit"
             ],
-            "enchants": []
+            "enchants": [
+              "Enchanted: Intellect +4"
+            ]
           },
           {
             "slot": "Shirt",
@@ -1031,7 +1038,9 @@
               "+3 Mana Regeneration per 5 sec",
               "+9 Spell Power"
             ],
-            "enchants": []
+            "enchants": [
+              "Enchanted: Strength +4"
+            ]
           },
           {
             "slot": "Hands",
@@ -1194,15 +1203,15 @@
         "professions": [
           {
             "name": "Tailoring",
-            "skill": 248,
+            "skill": 249,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
             "primary": true
           },
           {
             "name": "Enchanting",
-            "skill": 97,
-            "max": 150,
+            "skill": 188,
+            "max": 225,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136244.jpg",
             "primary": true
           },
@@ -1227,10 +1236,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-10T18:12:36.537Z",
+        "summary": "2026-12-11T09:15:15.089Z",
         "talents": "2026-12-10T18:12:36.537Z",
-        "equipment": "2026-12-10T18:12:36.537Z",
-        "professions": "2026-12-07T08:21:45.126Z",
+        "equipment": "2026-12-11T09:15:15.089Z",
+        "professions": "2026-12-11T09:15:15.089Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1275,6 +1284,21 @@
               "+4 Agility",
               "+10 Stamina",
               "+11 Attack Power"
+            ],
+            "enchants": []
+          },
+          {
+            "slot": "Neck",
+            "slotType": "NECK",
+            "id": 10824,
+            "name": "Amberglow Talisman",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133294.jpg",
+            "stats": [
+              "+1 Agility",
+              "+7 Stamina",
+              "+10 Spirit"
             ],
             "enchants": []
           },
@@ -1336,33 +1360,31 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 271732,
-            "name": "Dirt-Heavy Bracers",
-            "quality": "UNCOMMON",
+            "id": 274599,
+            "name": "Oathbound Bracers",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132603.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132611.jpg",
             "stats": [
-              "+10 Attack Power",
-              "+4 Spirit"
+              "+6 Agility",
+              "+9 Hit"
             ],
             "enchants": []
           },
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 4253,
-            "name": "Toughened Leather Gloves",
+            "id": 274610,
+            "name": "Ritual-Binder's Gloves",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132958.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132949.jpg",
             "stats": [
-              "+6 Agility",
-              "+6 Strength",
-              "+3 Stamina"
+              "+13 Agility",
+              "+8 Spell Power",
+              "+6 Spirit"
             ],
-            "enchants": [
-              "Enchanted: Stamina +3 and Armor +24"
-            ]
+            "enchants": []
           },
           {
             "slot": "Waist",
@@ -1453,6 +1475,19 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
+            "id": 10823,
+            "name": "Vanquisher's Sword",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg",
+            "stats": [
+              "+22 Attack Power"
+            ],
+            "enchants": []
+          },
+          {
+            "slot": "Off Hand",
+            "slotType": "OFF_HAND",
             "id": 16886,
             "name": "Outlaw Sabre",
             "quality": "RARE",
@@ -1464,27 +1499,16 @@
             "enchants": []
           },
           {
-            "slot": "Off Hand",
-            "slotType": "OFF_HAND",
-            "id": 274952,
-            "name": "Jom-jom's Gabbar",
-            "quality": "UNCOMMON",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135661.jpg",
-            "stats": [],
-            "enchants": []
-          },
-          {
             "slot": "Ranged",
             "slotType": "RANGED",
-            "id": 274084,
-            "name": "Quilboar Blaster",
+            "id": 274604,
+            "name": "Frosty Blunderbuss",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135614.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135612.jpg",
             "stats": [
-              "+4 Agility",
-              "+4 Spirit"
+              "+4 Stamina",
+              "+10 Attack Power"
             ],
             "enchants": []
           }
@@ -1534,7 +1558,7 @@
       "updated": {
         "summary": "2026-12-10T18:12:36.537Z",
         "talents": "2026-12-10T18:12:36.537Z",
-        "equipment": "2026-12-04T04:18:03.886Z",
+        "equipment": "2026-12-11T09:15:15.089Z",
         "professions": "2026-12-10T18:12:36.537Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
@@ -1859,7 +1883,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796881964000,
+          "lastUpdated": 1796942685000,
           "honorableKills": 0
         },
         "talents": [
@@ -1966,50 +1990,50 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 13179,
-            "name": "Brazecore Armguards",
+            "id": 227017,
+            "name": "Bands of The Five Thunders",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132608.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132601.jpg",
             "stats": [
-              "+8 Intellect",
+              "+9 Intellect",
+              "+9 Strength",
               "+10 Stamina",
-              "+4 Mana Regeneration per 5 sec",
-              "+8 Spell Power"
+              "+9 Spell Power"
             ],
             "enchants": []
           },
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 20369,
-            "name": "Azurite Fists",
-            "quality": "RARE",
+            "id": 227022,
+            "name": "Fists of The Five Thunders",
+            "quality": "EPIC",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132964.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132945.jpg",
             "stats": [
-              "+7 Intellect",
-              "+6 Agility",
-              "+7 Stamina",
+              "+10 Intellect",
+              "+9 Strength",
+              "+10 Stamina",
               "+14 Critical Strike",
-              "+6 Spirit"
+              "+9 Spell Power"
             ],
-            "enchants": [
-              "Enchanted: Attack Power +6 and Armor +24"
-            ]
+            "enchants": []
           },
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 12466,
-            "name": "Dawnspire Cord",
+            "id": 227018,
+            "name": "Girdle of The Five Thunders",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132500.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132505.jpg",
             "stats": [
-              "+19 Intellect",
-              "+6 Spell Damage",
-              "+18 Spell Healing"
+              "+11 Intellect",
+              "+10 Strength",
+              "+11 Stamina",
+              "+10 Hit",
+              "+8 Spell Power"
             ],
             "enchants": []
           },
@@ -2115,9 +2139,7 @@
               "+14 Stamina",
               "+1 Two-Handed Maces Skill"
             ],
-            "enchants": [
-              "Windfury 3"
-            ]
+            "enchants": []
           },
           {
             "slot": "Ranged",
@@ -2167,9 +2189,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-10T18:12:36.537Z",
+        "summary": "2026-12-11T09:15:15.089Z",
         "talents": "2026-12-10T18:12:36.537Z",
-        "equipment": "2026-12-10T18:12:36.537Z",
+        "equipment": "2026-12-11T09:15:15.089Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -2189,7 +2211,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796784783000,
+          "lastUpdated": 1796960861000,
           "honorableKills": 2
         },
         "talents": [
@@ -2217,16 +2239,15 @@
           {
             "slot": "Neck",
             "slotType": "NECK",
-            "id": 274385,
-            "name": "Abomination Chain",
+            "id": 275004,
+            "name": "Chain of the Corruptor",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132507.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133306.jpg",
             "stats": [
-              "+10 Stamina",
-              "+3 Defense",
-              "+6 Attack Power",
-              "+6 Attack Power Vs Humanoids"
+              "+4 Agility",
+              "+12 Stamina",
+              "+5 Spell Power"
             ],
             "enchants": []
           },
@@ -2442,13 +2463,15 @@
           {
             "slot": "Ranged",
             "slotType": "RANGED",
-            "id": 8188,
-            "name": "Explosive Shotgun",
-            "quality": "UNCOMMON",
+            "id": 274292,
+            "name": "Houndmaster Boomerang",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135617.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135646.jpg",
             "stats": [
-              "+5 Strength"
+              "+4 Stamina",
+              "+4 Attack Power",
+              "+9 Attack Power Vs Beasts"
             ],
             "enchants": []
           }
@@ -2489,9 +2512,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-09T11:23:46.389Z",
+        "summary": "2026-12-11T09:15:15.089Z",
         "talents": "2026-12-09T11:23:46.389Z",
-        "equipment": "2026-12-09T11:23:46.389Z",
+        "equipment": "2026-12-11T09:15:15.089Z",
         "professions": "2026-12-08T23:34:10.053Z",
         "media": "2026-12-05T18:00:16.130Z"
       },
