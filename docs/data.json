@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-12T02:33:30.973Z",
+  "fetchedAt": "2026-12-12T18:15:03.485Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -291,7 +291,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796964020000,
+          "lastUpdated": 1797054985000,
           "honorableKills": 2
         },
         "talents": [
@@ -308,14 +308,14 @@
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 279448,
-            "name": "Bloodsplattered Bandana",
+            "id": 10111,
+            "name": "Wanderer's Hat of the Monkey",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133694.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133152.jpg",
             "stats": [
-              "+17 Stamina",
-              "+14 Critical Strike"
+              "+17 Agility",
+              "+17 Stamina"
             ],
             "enchants": []
           },
@@ -367,17 +367,17 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 11876,
-            "name": "Plainstalker Tunic",
+            "id": 10182,
+            "name": "Swashbuckler's Breastplate of the Monkey",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132722.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132717.jpg",
             "stats": [
-              "+4 Agility",
-              "+23 Stamina"
+              "+17 Agility",
+              "+17 Stamina"
             ],
             "enchants": [
-              "Enchanted: Attack Power +8 and Armor +32"
+              "Enchanted: Stamina +5 and Armor +40"
             ]
           },
           {
@@ -394,15 +394,14 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 10107,
-            "name": "Wanderer's Bracers of the Bandit",
-            "quality": "UNCOMMON",
+            "id": 16710,
+            "name": "Shadowcraft Bracers",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132604.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg",
             "stats": [
-              "+4 Agility",
-              "+9 Stamina",
-              "+11 Attack Power"
+              "+15 Agility",
+              "+7 Stamina"
             ],
             "enchants": []
           },
@@ -419,19 +418,22 @@
               "+8 Strength",
               "+8 Stamina"
             ],
-            "enchants": []
+            "enchants": [
+              "Enchanted: Stamina +5 and Armor +40"
+            ]
           },
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 10190,
-            "name": "Swashbuckler's Belt of the Eagle",
-            "quality": "UNCOMMON",
+            "id": 13118,
+            "name": "Serpentine Sash",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132502.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132514.jpg",
             "stats": [
-              "+11 Intellect",
-              "+11 Stamina"
+              "+14 Agility",
+              "+9 Strength",
+              "+14 Stamina"
             ],
             "enchants": []
           },
@@ -450,7 +452,9 @@
               "+7 Defense",
               "+12 Dodge"
             ],
-            "enchants": []
+            "enchants": [
+              "Enchanted: Stamina +5 and Armor +40"
+            ]
           },
           {
             "slot": "Feet",
@@ -466,7 +470,9 @@
               "+5 Defense",
               "+6 Fire Resistance"
             ],
-            "enchants": []
+            "enchants": [
+              "Enchanted: Stamina +5 and Armor +40"
+            ]
           },
           {
             "slot": "Ring 1",
@@ -501,12 +507,14 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 11122,
-            "name": "Carrot on a Stick",
+            "id": 270225,
+            "name": "Jewel of the Guard Captain",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
-            "stats": [],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
+            "stats": [
+              "+7 Critical Strike"
+            ],
             "enchants": []
           },
           {
@@ -525,16 +533,15 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 13059,
-            "name": "Stoneraven",
-            "quality": "RARE",
+            "id": 943,
+            "name": "Warden Staff",
+            "quality": "EPIC",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135130.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135166.jpg",
             "stats": [
-              "+13 Agility",
-              "+13 Strength",
-              "+15 Stamina",
-              "+9 Spirit"
+              "+11 Stamina",
+              "+10 Defense",
+              "+260 Bonus Armor"
             ],
             "enchants": []
           },
@@ -593,9 +600,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-11T09:15:15.089Z",
+        "summary": "2026-12-12T18:15:03.485Z",
         "talents": "2026-12-10T18:12:36.537Z",
-        "equipment": "2026-12-11T09:15:15.089Z",
+        "equipment": "2026-12-12T18:15:03.485Z",
         "professions": "2026-12-11T09:15:15.089Z",
         "media": "2026-12-05T07:47:23.474Z"
       },
@@ -615,7 +622,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797026199000,
+          "lastUpdated": 1797055576000,
           "honorableKills": 2
         },
         "talents": [
@@ -826,15 +833,12 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 260308,
-            "name": "Hyjal Postal Clasp",
+            "id": 11122,
+            "name": "Carrot on a Stick",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/959837.jpg",
-            "stats": [
-              "+10 Frost Resistance",
-              "+10 Nature Resistance"
-            ],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
+            "stats": [],
             "enchants": []
           },
           {
@@ -865,12 +869,15 @@
           {
             "slot": "Ranged",
             "slotType": "RANGED",
-            "id": 17753,
-            "name": "Verdant Keeper's Aim",
+            "id": 12651,
+            "name": "Blackcrow",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135491.jpg",
-            "stats": [],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135533.jpg",
+            "stats": [
+              "+3 Agility",
+              "+9 Hit"
+            ],
             "enchants": []
           }
         ],
@@ -903,9 +910,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-12T02:33:30.973Z",
+        "summary": "2026-12-12T18:15:03.485Z",
         "talents": "2026-12-12T02:33:30.973Z",
-        "equipment": "2026-12-11T09:15:15.089Z",
+        "equipment": "2026-12-12T18:15:03.485Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -918,14 +925,14 @@
         "summary": {
           "name": "Cannon",
           "surname": "Eye",
-          "level": 50,
+          "level": 51,
           "race": "Undead",
           "class": "Priest",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797003646000,
+          "lastUpdated": 1797095947000,
           "honorableKills": 0
         },
         "talents": [
@@ -1236,7 +1243,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-12T02:33:30.973Z",
+        "summary": "2026-12-12T18:15:03.485Z",
         "talents": "2026-12-10T18:12:36.537Z",
         "equipment": "2026-12-12T02:33:30.973Z",
         "professions": "2026-12-12T02:33:30.973Z",
@@ -1876,20 +1883,20 @@
         "summary": {
           "name": "Chubarious",
           "surname": "Hubbarious",
-          "level": 58,
+          "level": 59,
           "race": "Troll",
           "class": "Shaman",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797010812000,
+          "lastUpdated": 1797097523000,
           "honorableKills": 0
         },
         "talents": [
           {
             "name": "Enhancement",
-            "points": 33
+            "points": 34
           },
           {
             "name": "Elemental Combat",
@@ -2006,19 +2013,17 @@
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 227022,
-            "name": "Fists of The Five Thunders",
-            "quality": "EPIC",
+            "id": 15653,
+            "name": "Merciless Gauntlets of Power",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132945.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132938.jpg",
             "stats": [
-              "+10 Intellect",
-              "+9 Strength",
-              "+10 Stamina",
-              "+14 Critical Strike",
-              "+9 Spell Power"
+              "+34 Attack Power"
             ],
-            "enchants": []
+            "enchants": [
+              "Enchanted: Lotus Claw"
+            ]
           },
           {
             "slot": "Waist",
@@ -2040,16 +2045,15 @@
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 11823,
-            "name": "Luminary Kilt",
-            "quality": "RARE",
+            "id": 252486,
+            "name": "Ironfeather Leggings",
+            "quality": "EPIC",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134593.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134651.jpg",
             "stats": [
-              "+20 Intellect",
-              "+8 Stamina",
-              "+22 Spell Power",
-              "+8 Spirit"
+              "+18 Intellect",
+              "+14 Critical Strike",
+              "+38 Spell Power"
             ],
             "enchants": []
           },
@@ -2074,23 +2078,6 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
-            "id": 11934,
-            "name": "Emperor's Seal of the Elder",
-            "quality": "RARE",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133366.jpg",
-            "stats": [
-              "+11 Intellect",
-              "+5 Spell Power",
-              "+6 Frost Resistance",
-              "+6 Arcane Resistance",
-              "+6 Spirit"
-            ],
-            "enchants": []
-          },
-          {
-            "slot": "Ring 2",
-            "slotType": "FINGER_2",
             "id": 12545,
             "name": "Eye of Orgrimmar",
             "quality": "RARE",
@@ -2100,6 +2087,20 @@
               "+7 Intellect",
               "+18 Spell Power",
               "+2 Spell Piercing"
+            ],
+            "enchants": []
+          },
+          {
+            "slot": "Ring 2",
+            "slotType": "FINGER_2",
+            "id": 13345,
+            "name": "Seal of Rivendare",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133358.jpg",
+            "stats": [
+              "+17 Intellect",
+              "+8 Spell Power"
             ],
             "enchants": []
           },
@@ -2189,9 +2190,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-12T02:33:30.973Z",
-        "talents": "2026-12-10T18:12:36.537Z",
-        "equipment": "2026-12-11T09:15:15.089Z",
+        "summary": "2026-12-12T18:15:03.485Z",
+        "talents": "2026-12-12T18:15:03.485Z",
+        "equipment": "2026-12-12T18:15:03.485Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
