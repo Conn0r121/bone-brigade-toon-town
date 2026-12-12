@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-11T09:15:15.089Z",
+  "fetchedAt": "2026-12-12T02:33:30.973Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -608,14 +608,14 @@
         "summary": {
           "name": "Trandy",
           "surname": "Reid",
-          "level": 57,
+          "level": 58,
           "race": "Orc",
           "class": "Hunter",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796965279000,
+          "lastUpdated": 1797026199000,
           "honorableKills": 2
         },
         "talents": [
@@ -629,7 +629,7 @@
           },
           {
             "name": "Survival",
-            "points": 2
+            "points": 3
           }
         ],
         "equipment": [
@@ -903,8 +903,8 @@
         }
       },
       "updated": {
-        "summary": "2026-12-11T09:15:15.089Z",
-        "talents": "2026-12-11T09:15:15.089Z",
+        "summary": "2026-12-12T02:33:30.973Z",
+        "talents": "2026-12-12T02:33:30.973Z",
         "equipment": "2026-12-11T09:15:15.089Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
@@ -925,7 +925,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796965351000,
+          "lastUpdated": 1797003646000,
           "honorableKills": 0
         },
         "talents": [
@@ -1012,7 +1012,7 @@
               "+14 Spirit"
             ],
             "enchants": [
-              "Enchanted: Intellect +4"
+              "Enchanted: Intellect +6"
             ]
           },
           {
@@ -1210,7 +1210,7 @@
           },
           {
             "name": "Enchanting",
-            "skill": 188,
+            "skill": 217,
             "max": 225,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136244.jpg",
             "primary": true
@@ -1236,10 +1236,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-11T09:15:15.089Z",
+        "summary": "2026-12-12T02:33:30.973Z",
         "talents": "2026-12-10T18:12:36.537Z",
-        "equipment": "2026-12-11T09:15:15.089Z",
-        "professions": "2026-12-11T09:15:15.089Z",
+        "equipment": "2026-12-12T02:33:30.973Z",
+        "professions": "2026-12-12T02:33:30.973Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1258,7 +1258,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796836568000,
+          "lastUpdated": 1797003413000,
           "honorableKills": 0
         },
         "talents": [
@@ -1523,7 +1523,7 @@
           },
           {
             "name": "Skinning",
-            "skill": 256,
+            "skill": 260,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134366.jpg",
             "primary": true
@@ -1556,10 +1556,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-10T18:12:36.537Z",
+        "summary": "2026-12-12T02:33:30.973Z",
         "talents": "2026-12-10T18:12:36.537Z",
         "equipment": "2026-12-11T09:15:15.089Z",
-        "professions": "2026-12-10T18:12:36.537Z",
+        "professions": "2026-12-12T02:33:30.973Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1883,7 +1883,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796942685000,
+          "lastUpdated": 1797010812000,
           "honorableKills": 0
         },
         "talents": [
@@ -2189,7 +2189,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-11T09:15:15.089Z",
+        "summary": "2026-12-12T02:33:30.973Z",
         "talents": "2026-12-10T18:12:36.537Z",
         "equipment": "2026-12-11T09:15:15.089Z",
         "professions": "2026-12-04T22:30:25.311Z",
