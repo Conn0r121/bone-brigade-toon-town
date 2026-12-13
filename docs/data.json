@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-12T18:15:03.485Z",
+  "fetchedAt": "2026-12-13T07:36:06.694Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -284,14 +284,14 @@
         "summary": {
           "name": "Corener",
           "surname": "Hardboiled",
-          "level": 54,
+          "level": 55,
           "race": "Tauren",
           "class": "Druid",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797054985000,
+          "lastUpdated": 1797141812000,
           "honorableKills": 2
         },
         "talents": [
@@ -301,7 +301,7 @@
           },
           {
             "name": "Restoration",
-            "points": 13
+            "points": 14
           }
         ],
         "equipment": [
@@ -477,6 +477,21 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
+            "id": 12544,
+            "name": "Thrall's Resolve",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133347.jpg",
+            "stats": [
+              "+6 Strength",
+              "+7 Stamina",
+              "+150 Bonus Armor"
+            ],
+            "enchants": []
+          },
+          {
+            "slot": "Ring 2",
+            "slotType": "FINGER_2",
             "id": 22255,
             "name": "Magma Forged Band",
             "quality": "RARE",
@@ -486,21 +501,6 @@
               "+12 Agility",
               "+7 Strength",
               "+7 Stamina"
-            ],
-            "enchants": []
-          },
-          {
-            "slot": "Ring 2",
-            "slotType": "FINGER_2",
-            "id": 11118,
-            "name": "Archaedic Stone of Shadow Protection",
-            "quality": "RARE",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135241.jpg",
-            "stats": [
-              "+8 Stamina",
-              "+8 Shadow Resistance",
-              "+50 Bonus Armor"
             ],
             "enchants": []
           },
@@ -567,7 +567,7 @@
           },
           {
             "name": "Herbalism",
-            "skill": 231,
+            "skill": 232,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136246.jpg",
             "primary": true
@@ -600,10 +600,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-12T18:15:03.485Z",
-        "talents": "2026-12-10T18:12:36.537Z",
-        "equipment": "2026-12-12T18:15:03.485Z",
-        "professions": "2026-12-11T09:15:15.089Z",
+        "summary": "2026-12-13T07:36:06.694Z",
+        "talents": "2026-12-13T07:36:06.694Z",
+        "equipment": "2026-12-13T07:36:06.694Z",
+        "professions": "2026-12-13T07:36:06.694Z",
         "media": "2026-12-05T07:47:23.474Z"
       },
       "error": null
@@ -615,14 +615,14 @@
         "summary": {
           "name": "Trandy",
           "surname": "Reid",
-          "level": 58,
+          "level": 60,
           "race": "Orc",
           "class": "Hunter",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797055576000,
+          "lastUpdated": 1797138845000,
           "honorableKills": 2
         },
         "talents": [
@@ -636,23 +636,22 @@
           },
           {
             "name": "Survival",
-            "points": 3
+            "points": 5
           }
         ],
         "equipment": [
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 270117,
-            "name": "Shapeshifter's Helm",
-            "quality": "RARE",
+            "id": 252605,
+            "name": "Black Dragonscale Helm",
+            "quality": "EPIC",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133111.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133077.jpg",
             "stats": [
-              "+12 Intellect",
-              "+18 Agility",
-              "+12 Stamina",
-              "+7 Defense"
+              "+38 Intellect",
+              "+21 Agility",
+              "+14 Critical Strike"
             ],
             "enchants": []
           },
@@ -729,62 +728,59 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 12112,
-            "name": "Crypt Demon Bracers",
-            "quality": "UNCOMMON",
+            "id": 16710,
+            "name": "Shadowcraft Bracers",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132616.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg",
             "stats": [
-              "+7 Intellect",
-              "+11 Agility"
+              "+15 Agility",
+              "+7 Stamina"
             ],
             "enchants": []
           },
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 16676,
-            "name": "Beaststalker's Gloves",
+            "id": 15063,
+            "name": "Devilsaur Gauntlets",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132944.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132960.jpg",
             "stats": [
-              "+10 Intellect",
-              "+14 Agility",
-              "+10 Stamina",
-              "+10 Spirit"
+              "+9 Stamina",
+              "+14 Critical Strike",
+              "+28 Attack Power"
             ],
             "enchants": []
           },
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 16680,
-            "name": "Beaststalker's Belt",
+            "id": 22232,
+            "name": "Marksman's Girdle",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132517.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132507.jpg",
             "stats": [
-              "+9 Intellect",
-              "+10 Agility",
-              "+8 Strength",
-              "+6 Stamina",
-              "+11 Spirit"
+              "+21 Agility",
+              "+10 Hit",
+              "+2 Mana Regeneration per 5 sec"
             ],
             "enchants": []
           },
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 17754,
-            "name": "Infernal Trickster Leggings",
+            "id": 15062,
+            "name": "Devilsaur Leggings",
             "quality": "RARE",
             "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134706.jpg",
             "stats": [
-              "+8 Intellect",
-              "+20 Agility",
-              "+10 Spirit"
+              "+12 Stamina",
+              "+14 Critical Strike",
+              "+46 Attack Power"
             ],
             "enchants": []
           },
@@ -820,35 +816,39 @@
           {
             "slot": "Ring 2",
             "slotType": "FINGER_2",
-            "id": 11999,
-            "name": "Lodestone Hoop of Agility",
-            "quality": "UNCOMMON",
+            "id": 13098,
+            "name": "Painweaver Band",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133344.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133360.jpg",
             "stats": [
-              "+11 Agility"
+              "+9 Stamina",
+              "+14 Critical Strike",
+              "+12 Attack Power"
             ],
             "enchants": []
           },
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 11122,
-            "name": "Carrot on a Stick",
-            "quality": "UNCOMMON",
+            "id": 22321,
+            "name": "Heart of Wyrmthalak",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
-            "stats": [],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134084.jpg",
+            "stats": [
+              "+13 Fire Resistance"
+            ],
             "enchants": []
           },
           {
             "slot": "Trinket 2",
             "slotType": "TRINKET_2",
-            "id": 10455,
-            "name": "Chained Essence of Eranikus",
-            "quality": "UNCOMMON",
+            "id": 13965,
+            "name": "Blackhand's Breadth",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135229.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133604.jpg",
             "stats": [],
             "enchants": []
           },
@@ -910,9 +910,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-12T18:15:03.485Z",
-        "talents": "2026-12-12T02:33:30.973Z",
-        "equipment": "2026-12-12T18:15:03.485Z",
+        "summary": "2026-12-13T07:36:06.694Z",
+        "talents": "2026-12-13T07:36:06.694Z",
+        "equipment": "2026-12-13T07:36:06.694Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -932,7 +932,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797095947000,
+          "lastUpdated": 1797137289000,
           "honorableKills": 0
         },
         "talents": [
@@ -1243,7 +1243,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-12T18:15:03.485Z",
+        "summary": "2026-12-13T07:36:06.694Z",
         "talents": "2026-12-10T18:12:36.537Z",
         "equipment": "2026-12-12T02:33:30.973Z",
         "professions": "2026-12-12T02:33:30.973Z",
@@ -1883,14 +1883,14 @@
         "summary": {
           "name": "Chubarious",
           "surname": "Hubbarious",
-          "level": 59,
+          "level": 60,
           "race": "Troll",
           "class": "Shaman",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797097523000,
+          "lastUpdated": 1797145568000,
           "honorableKills": 0
         },
         "talents": [
@@ -1899,11 +1899,11 @@
             "points": 34
           },
           {
-            "name": "Elemental Combat",
-            "points": 8
+            "name": "Restoration",
+            "points": 9
           },
           {
-            "name": "Restoration",
+            "name": "Elemental Combat",
             "points": 8
           }
         ],
@@ -1911,14 +1911,14 @@
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 270099,
-            "name": "Magister Cowl",
-            "quality": "RARE",
+            "id": 15651,
+            "name": "Merciless Crown of the Falcon",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133111.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132768.jpg",
             "stats": [
-              "+8 Mana Regeneration per 5 sec",
-              "+18 Spell Power"
+              "+16 Intellect",
+              "+16 Agility"
             ],
             "enchants": []
           },
@@ -2107,17 +2107,6 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 10455,
-            "name": "Chained Essence of Eranikus",
-            "quality": "UNCOMMON",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135229.jpg",
-            "stats": [],
-            "enchants": []
-          },
-          {
-            "slot": "Trinket 2",
-            "slotType": "TRINKET_2",
             "id": 270225,
             "name": "Jewel of the Guard Captain",
             "quality": "UNCOMMON",
@@ -2126,6 +2115,17 @@
             "stats": [
               "+7 Critical Strike"
             ],
+            "enchants": []
+          },
+          {
+            "slot": "Trinket 2",
+            "slotType": "TRINKET_2",
+            "id": 13965,
+            "name": "Blackhand's Breadth",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133604.jpg",
+            "stats": [],
             "enchants": []
           },
           {
@@ -2190,9 +2190,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-12T18:15:03.485Z",
-        "talents": "2026-12-12T18:15:03.485Z",
-        "equipment": "2026-12-12T18:15:03.485Z",
+        "summary": "2026-12-13T07:36:06.694Z",
+        "talents": "2026-12-13T07:36:06.694Z",
+        "equipment": "2026-12-13T07:36:06.694Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
