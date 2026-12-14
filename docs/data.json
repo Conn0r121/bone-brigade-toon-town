@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-14T00:55:33.077Z",
+  "fetchedAt": "2026-12-14T19:16:57.484Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -622,7 +622,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797178606000,
+          "lastUpdated": 1797224199000,
           "honorableKills": 2
         },
         "talents": [
@@ -869,14 +869,13 @@
           {
             "slot": "Ranged",
             "slotType": "RANGED",
-            "id": 12651,
-            "name": "Blackcrow",
+            "id": 18680,
+            "name": "Ancient Bone Bow",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135533.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135496.jpg",
             "stats": [
-              "+3 Agility",
-              "+9 Hit"
+              "+11 Agility"
             ],
             "enchants": []
           }
@@ -910,9 +909,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-14T00:55:33.077Z",
+        "summary": "2026-12-14T19:16:57.484Z",
         "talents": "2026-12-13T07:36:06.694Z",
-        "equipment": "2026-12-13T07:36:06.694Z",
+        "equipment": "2026-12-14T19:16:57.484Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -1265,7 +1264,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797208235000,
+          "lastUpdated": 1797261762000,
           "honorableKills": 0
         },
         "talents": [
@@ -1482,27 +1481,13 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 15234,
-            "name": "Greater Scythe of the Wolf",
-            "quality": "UNCOMMON",
+            "id": 6365,
+            "name": "Strong Fishing Pole",
+            "quality": "COMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132394.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132932.jpg",
             "stats": [
-              "+5 Agility",
-              "+5 Spirit"
-            ],
-            "enchants": []
-          },
-          {
-            "slot": "Off Hand",
-            "slotType": "OFF_HAND",
-            "id": 10823,
-            "name": "Vanquisher's Sword",
-            "quality": "RARE",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg",
-            "stats": [
-              "+22 Attack Power"
+              "+5 Fishing Skill"
             ],
             "enchants": []
           },
@@ -1545,8 +1530,8 @@
           },
           {
             "name": "Fishing",
-            "skill": 17,
-            "max": 75,
+            "skill": 50,
+            "max": 150,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
             "primary": false
           },
@@ -1564,10 +1549,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-14T00:55:33.077Z",
+        "summary": "2026-12-14T19:16:57.484Z",
         "talents": "2026-12-10T18:12:36.537Z",
-        "equipment": "2026-12-14T00:55:33.077Z",
-        "professions": "2026-12-14T00:55:33.077Z",
+        "equipment": "2026-12-14T19:16:57.484Z",
+        "professions": "2026-12-14T19:16:57.484Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1891,7 +1876,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797201784000,
+          "lastUpdated": 1797272407000,
           "honorableKills": 0
         },
         "talents": [
@@ -2143,9 +2128,7 @@
               "+14 Stamina",
               "+1 Two-Handed Maces Skill"
             ],
-            "enchants": [
-              "Windfury 4"
-            ]
+            "enchants": []
           },
           {
             "slot": "Ranged",
@@ -2195,9 +2178,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-14T00:55:33.077Z",
+        "summary": "2026-12-14T19:16:57.484Z",
         "talents": "2026-12-13T07:36:06.694Z",
-        "equipment": "2026-12-14T00:55:33.077Z",
+        "equipment": "2026-12-14T19:16:57.484Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -2217,7 +2200,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1796960861000,
+          "lastUpdated": 1797218310000,
           "honorableKills": 2
         },
         "talents": [
@@ -2260,15 +2243,15 @@
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 274607,
-            "name": "Viscera Spaulders",
+            "id": 250576,
+            "name": "Officer's Pauldrons",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135047.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135044.jpg",
             "stats": [
-              "+9 Strength",
-              "+10 Stamina",
-              "+70 Bonus Armor"
+              "+8 Agility",
+              "+13 Strength",
+              "+10 Stamina"
             ],
             "enchants": []
           },
@@ -2387,20 +2370,6 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
-            "id": 274614,
-            "name": "Knucklebone Ring",
-            "quality": "RARE",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133722.jpg",
-            "stats": [
-              "+7 Stamina",
-              "+2 Physical Damage"
-            ],
-            "enchants": []
-          },
-          {
-            "slot": "Ring 2",
-            "slotType": "FINGER_2",
             "id": 12010,
             "name": "Fen Ring of Power",
             "quality": "UNCOMMON",
@@ -2408,6 +2377,21 @@
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133346.jpg",
             "stats": [
               "+16 Attack Power"
+            ],
+            "enchants": []
+          },
+          {
+            "slot": "Ring 2",
+            "slotType": "FINGER_2",
+            "id": 275000,
+            "name": "Zarmok's Plated Signet",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133359.jpg",
+            "stats": [
+              "+9 Stamina",
+              "+5 Hit",
+              "+11 Block Value"
             ],
             "enchants": []
           },
@@ -2486,13 +2470,13 @@
           {
             "name": "Mining",
             "skill": 225,
-            "max": 225,
+            "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
             "primary": true
           },
           {
             "name": "Blacksmithing",
-            "skill": 233,
+            "skill": 234,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136241.jpg",
             "primary": true
@@ -2518,10 +2502,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-11T09:15:15.089Z",
+        "summary": "2026-12-14T19:16:57.484Z",
         "talents": "2026-12-09T11:23:46.389Z",
-        "equipment": "2026-12-11T09:15:15.089Z",
-        "professions": "2026-12-08T23:34:10.053Z",
+        "equipment": "2026-12-14T19:16:57.484Z",
+        "professions": "2026-12-14T19:16:57.484Z",
         "media": "2026-12-05T18:00:16.130Z"
       },
       "error": null
