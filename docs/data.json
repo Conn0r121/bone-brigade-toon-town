@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-14T19:16:57.484Z",
+  "fetchedAt": "2026-12-15T15:25:38.329Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -931,7 +931,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797137289000,
+          "lastUpdated": 1797306664000,
           "honorableKills": 0
         },
         "talents": [
@@ -1209,7 +1209,7 @@
         "professions": [
           {
             "name": "Tailoring",
-            "skill": 249,
+            "skill": 250,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
             "primary": true
@@ -1242,10 +1242,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-13T07:36:06.694Z",
+        "summary": "2026-12-15T15:25:38.329Z",
         "talents": "2026-12-10T18:12:36.537Z",
         "equipment": "2026-12-12T02:33:30.973Z",
-        "professions": "2026-12-12T02:33:30.973Z",
+        "professions": "2026-12-15T15:25:38.329Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1876,7 +1876,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797272407000,
+          "lastUpdated": 1797312410000,
           "honorableKills": 0
         },
         "talents": [
@@ -1897,14 +1897,15 @@
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 15651,
-            "name": "Merciless Crown of the Falcon",
-            "quality": "UNCOMMON",
+            "id": 16686,
+            "name": "Magister's Crown",
+            "quality": "RARE",
             "itemLevel": null,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132768.jpg",
             "stats": [
-              "+16 Intellect",
-              "+16 Agility"
+              "+30 Intellect",
+              "+10 Stamina",
+              "+11 Spell Power"
             ],
             "enchants": []
           },
@@ -1942,15 +1943,15 @@
           {
             "slot": "Back",
             "slotType": "BACK",
-            "id": 19121,
-            "name": "Deep Woodlands Cloak",
+            "id": 272411,
+            "name": "Arcanoweave Cloak",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133769.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133757.jpg",
             "stats": [
-              "+9 Intellect",
-              "+6 Stamina",
-              "+12 Spell Power"
+              "+8 Intellect",
+              "+10 Hit",
+              "+16 Spell Power"
             ],
             "enchants": []
           },
@@ -2178,9 +2179,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-14T19:16:57.484Z",
+        "summary": "2026-12-15T15:25:38.329Z",
         "talents": "2026-12-13T07:36:06.694Z",
-        "equipment": "2026-12-14T19:16:57.484Z",
+        "equipment": "2026-12-15T15:25:38.329Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
