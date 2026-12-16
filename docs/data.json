@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-15T15:25:38.329Z",
+  "fetchedAt": "2026-12-16T08:34:41.488Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -622,7 +622,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797224199000,
+          "lastUpdated": 1797392925000,
           "honorableKills": 2
         },
         "talents": [
@@ -909,7 +909,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-14T19:16:57.484Z",
+        "summary": "2026-12-16T08:34:41.488Z",
         "talents": "2026-12-13T07:36:06.694Z",
         "equipment": "2026-12-14T19:16:57.484Z",
         "professions": "2026-12-04T22:30:25.311Z",
@@ -931,7 +931,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797306664000,
+          "lastUpdated": 1797392790000,
           "honorableKills": 0
         },
         "talents": [
@@ -1242,7 +1242,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-15T15:25:38.329Z",
+        "summary": "2026-12-16T08:34:41.488Z",
         "talents": "2026-12-10T18:12:36.537Z",
         "equipment": "2026-12-12T02:33:30.973Z",
         "professions": "2026-12-15T15:25:38.329Z",
@@ -1876,7 +1876,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797312410000,
+          "lastUpdated": 1797394820000,
           "honorableKills": 0
         },
         "talents": [
@@ -2179,7 +2179,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-15T15:25:38.329Z",
+        "summary": "2026-12-16T08:34:41.488Z",
         "talents": "2026-12-13T07:36:06.694Z",
         "equipment": "2026-12-15T15:25:38.329Z",
         "professions": "2026-12-04T22:30:25.311Z",
