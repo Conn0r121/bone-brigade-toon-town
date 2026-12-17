@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-16T08:34:41.488Z",
+  "fetchedAt": "2026-12-17T22:06:17.242Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -291,7 +291,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797141812000,
+          "lastUpdated": 1797542156000,
           "honorableKills": 2
         },
         "talents": [
@@ -600,7 +600,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-13T07:36:06.694Z",
+        "summary": "2026-12-17T22:06:17.242Z",
         "talents": "2026-12-13T07:36:06.694Z",
         "equipment": "2026-12-13T07:36:06.694Z",
         "professions": "2026-12-13T07:36:06.694Z",
@@ -1264,7 +1264,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797261762000,
+          "lastUpdated": 1797543483000,
           "honorableKills": 0
         },
         "talents": [
@@ -1489,7 +1489,9 @@
             "stats": [
               "+5 Fishing Skill"
             ],
-            "enchants": []
+            "enchants": [
+              "Fishing Lure +50"
+            ]
           },
           {
             "slot": "Ranged",
@@ -1530,7 +1532,7 @@
           },
           {
             "name": "Fishing",
-            "skill": 50,
+            "skill": 52,
             "max": 150,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
             "primary": false
@@ -1549,10 +1551,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-14T19:16:57.484Z",
+        "summary": "2026-12-17T22:06:17.242Z",
         "talents": "2026-12-10T18:12:36.537Z",
-        "equipment": "2026-12-14T19:16:57.484Z",
-        "professions": "2026-12-14T19:16:57.484Z",
+        "equipment": "2026-12-17T22:06:17.242Z",
+        "professions": "2026-12-17T22:06:17.242Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
