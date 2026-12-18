@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-17T22:06:17.242Z",
+  "fetchedAt": "2026-12-18T05:24:21.739Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -291,7 +291,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797542156000,
+          "lastUpdated": 1797546070000,
           "honorableKills": 2
         },
         "talents": [
@@ -600,7 +600,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-17T22:06:17.242Z",
+        "summary": "2026-12-18T05:24:21.739Z",
         "talents": "2026-12-13T07:36:06.694Z",
         "equipment": "2026-12-13T07:36:06.694Z",
         "professions": "2026-12-13T07:36:06.694Z",
