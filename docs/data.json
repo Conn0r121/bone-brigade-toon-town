@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-18T05:24:21.739Z",
+  "fetchedAt": "2026-12-20T05:01:26.989Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -2196,14 +2196,14 @@
         "summary": {
           "name": "Alex",
           "surname": "Dotcom",
-          "level": 42,
+          "level": 43,
           "race": "Orc",
           "class": "Warrior",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797218310000,
+          "lastUpdated": 1797727655000,
           "honorableKills": 2
         },
         "talents": [
@@ -2505,7 +2505,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-14T19:16:57.484Z",
+        "summary": "2026-12-20T05:01:26.989Z",
         "talents": "2026-12-09T11:23:46.389Z",
         "equipment": "2026-12-14T19:16:57.484Z",
         "professions": "2026-12-14T19:16:57.484Z",
