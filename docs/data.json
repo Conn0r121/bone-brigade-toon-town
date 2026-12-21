@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-21T10:35:53.401Z",
+  "fetchedAt": "2026-12-21T21:04:00.704Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -1264,7 +1264,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797543483000,
+          "lastUpdated": 1797865048000,
           "honorableKills": 0
         },
         "talents": [
@@ -1481,17 +1481,30 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 6365,
-            "name": "Strong Fishing Pole",
-            "quality": "COMMON",
+            "id": 279887,
+            "name": "I'lalai Flayer",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132932.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132397.jpg",
             "stats": [
-              "+5 Fishing Skill"
+              "+3 Agility",
+              "+4 Strength",
+              "+8 Stamina"
             ],
-            "enchants": [
-              "Fishing Lure +50"
-            ]
+            "enchants": []
+          },
+          {
+            "slot": "Off Hand",
+            "slotType": "OFF_HAND",
+            "id": 10823,
+            "name": "Vanquisher's Sword",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg",
+            "stats": [
+              "+22 Attack Power"
+            ],
+            "enchants": []
           },
           {
             "slot": "Ranged",
@@ -1525,14 +1538,14 @@
           },
           {
             "name": "Cooking",
-            "skill": 79,
+            "skill": 86,
             "max": 150,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
             "primary": false
           },
           {
             "name": "Fishing",
-            "skill": 52,
+            "skill": 69,
             "max": 150,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136245.jpg",
             "primary": false
@@ -1551,10 +1564,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-17T22:06:17.242Z",
+        "summary": "2026-12-21T21:04:00.704Z",
         "talents": "2026-12-10T18:12:36.537Z",
-        "equipment": "2026-12-17T22:06:17.242Z",
-        "professions": "2026-12-17T22:06:17.242Z",
+        "equipment": "2026-12-21T21:04:00.704Z",
+        "professions": "2026-12-21T21:04:00.704Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
@@ -1878,7 +1891,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797394820000,
+          "lastUpdated": 1797875914000,
           "honorableKills": 0
         },
         "talents": [
@@ -2181,7 +2194,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-16T08:34:41.488Z",
+        "summary": "2026-12-21T21:04:00.704Z",
         "talents": "2026-12-13T07:36:06.694Z",
         "equipment": "2026-12-15T15:25:38.329Z",
         "professions": "2026-12-04T22:30:25.311Z",
