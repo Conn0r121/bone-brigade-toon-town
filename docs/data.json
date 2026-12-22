@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-22T02:40:37.797Z",
+  "fetchedAt": "2026-12-22T10:14:47.263Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -284,14 +284,14 @@
         "summary": {
           "name": "Corener",
           "surname": "Hardboiled",
-          "level": 55,
+          "level": 56,
           "race": "Tauren",
           "class": "Druid",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797826646000,
+          "lastUpdated": 1797914455000,
           "honorableKills": 2
         },
         "talents": [
@@ -301,7 +301,11 @@
           },
           {
             "name": "Restoration",
-            "points": 14
+            "points": 10
+          },
+          {
+            "name": "Balance",
+            "points": 5
           }
         ],
         "equipment": [
@@ -600,8 +604,8 @@
         }
       },
       "updated": {
-        "summary": "2026-12-21T10:35:53.401Z",
-        "talents": "2026-12-13T07:36:06.694Z",
+        "summary": "2026-12-22T10:14:47.263Z",
+        "talents": "2026-12-22T10:14:47.263Z",
         "equipment": "2026-12-13T07:36:06.694Z",
         "professions": "2026-12-13T07:36:06.694Z",
         "media": "2026-12-05T07:47:23.474Z"
@@ -622,7 +626,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797392925000,
+          "lastUpdated": 1797911121000,
           "honorableKills": 2
         },
         "talents": [
@@ -909,7 +913,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-16T08:34:41.488Z",
+        "summary": "2026-12-22T10:14:47.263Z",
         "talents": "2026-12-13T07:36:06.694Z",
         "equipment": "2026-12-14T19:16:57.484Z",
         "professions": "2026-12-04T22:30:25.311Z",
@@ -1891,7 +1895,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797903425000,
+          "lastUpdated": 1797914705000,
           "honorableKills": 0
         },
         "talents": [
@@ -2195,7 +2199,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-22T02:40:37.797Z",
+        "summary": "2026-12-22T10:14:47.263Z",
         "talents": "2026-12-13T07:36:06.694Z",
         "equipment": "2026-12-22T02:40:37.797Z",
         "professions": "2026-12-04T22:30:25.311Z",
