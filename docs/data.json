@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-22T19:20:07.578Z",
+  "fetchedAt": "2026-12-23T01:24:28.808Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -935,7 +935,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797889022000,
+          "lastUpdated": 1797983642000,
           "honorableKills": 0
         },
         "talents": [
@@ -1246,7 +1246,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-22T02:40:37.797Z",
+        "summary": "2026-12-23T01:24:28.808Z",
         "talents": "2026-12-10T18:12:36.537Z",
         "equipment": "2026-12-12T02:33:30.973Z",
         "professions": "2026-12-22T02:40:37.797Z",
@@ -1895,7 +1895,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797965938000,
+          "lastUpdated": 1797984739000,
           "honorableKills": 0
         },
         "talents": [
@@ -2085,6 +2085,21 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
+            "id": 272406,
+            "name": "Channeler's Ring",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133366.jpg",
+            "stats": [
+              "+14 Intellect",
+              "+10 Hit",
+              "+9 Spell Power"
+            ],
+            "enchants": []
+          },
+          {
+            "slot": "Ring 2",
+            "slotType": "FINGER_2",
             "id": 12545,
             "name": "Eye of Orgrimmar",
             "quality": "RARE",
@@ -2098,28 +2113,16 @@
             "enchants": []
           },
           {
-            "slot": "Ring 2",
-            "slotType": "FINGER_2",
-            "id": 13345,
-            "name": "Seal of Rivendare",
-            "quality": "RARE",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133358.jpg",
-            "stats": [
-              "+17 Intellect",
-              "+8 Spell Power"
-            ],
-            "enchants": []
-          },
-          {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 12846,
-            "name": "Argent Dawn Commission",
-            "quality": "COMMON",
+            "id": 270225,
+            "name": "Jewel of the Guard Captain",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133440.jpg",
-            "stats": [],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
+            "stats": [
+              "+7 Critical Strike"
+            ],
             "enchants": []
           },
           {
@@ -2197,9 +2200,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-22T19:20:07.578Z",
+        "summary": "2026-12-23T01:24:28.808Z",
         "talents": "2026-12-13T07:36:06.694Z",
-        "equipment": "2026-12-22T19:20:07.578Z",
+        "equipment": "2026-12-23T01:24:28.808Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
