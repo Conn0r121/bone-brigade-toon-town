@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-24T10:24:16.574Z",
+  "fetchedAt": "2026-12-24T18:44:38.873Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -626,17 +626,21 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798076636000,
+          "lastUpdated": 1798136079000,
           "honorableKills": 2
         },
         "talents": [
           {
-            "name": "Beast Mastery",
-            "points": 31
+            "name": "Marksmanship",
+            "points": 41
           },
           {
-            "name": "Marksmanship",
-            "points": 20
+            "name": "Beast Mastery",
+            "points": 5
+          },
+          {
+            "name": "Survival",
+            "points": 5
           }
         ],
         "equipment": [
@@ -727,14 +731,14 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 16710,
-            "name": "Shadowcraft Bracers",
+            "id": 270125,
+            "name": "Satyrhide Armbands",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132617.jpg",
             "stats": [
-              "+15 Agility",
-              "+7 Stamina"
+              "+9 Intellect",
+              "+14 Agility"
             ],
             "enchants": []
           },
@@ -868,13 +872,14 @@
           {
             "slot": "Ranged",
             "slotType": "RANGED",
-            "id": 18680,
-            "name": "Ancient Bone Bow",
+            "id": 13023,
+            "name": "Eaglehorn Long Bow",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135496.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135499.jpg",
             "stats": [
-              "+11 Agility"
+              "+10 Agility",
+              "+4 Stamina"
             ],
             "enchants": []
           }
@@ -908,9 +913,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-24T10:24:16.574Z",
-        "talents": "2026-12-23T18:59:46.097Z",
-        "equipment": "2026-12-24T10:24:16.574Z",
+        "summary": "2026-12-24T18:44:38.873Z",
+        "talents": "2026-12-24T18:44:38.873Z",
+        "equipment": "2026-12-24T18:44:38.873Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -930,7 +935,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798082013000,
+          "lastUpdated": 1798136417000,
           "honorableKills": 0
         },
         "talents": [
@@ -1248,7 +1253,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-24T10:24:16.574Z",
+        "summary": "2026-12-24T18:44:38.873Z",
         "talents": "2026-12-24T01:28:58.512Z",
         "equipment": "2026-12-24T01:28:58.512Z",
         "professions": "2026-12-22T02:40:37.797Z",
