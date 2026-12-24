@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-24T01:28:58.512Z",
+  "fetchedAt": "2026-12-24T10:24:16.574Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -284,14 +284,14 @@
         "summary": {
           "name": "Corener",
           "surname": "Hardboiled",
-          "level": 57,
+          "level": 59,
           "race": "Tauren",
           "class": "Druid",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798067179000,
+          "lastUpdated": 1798093076000,
           "honorableKills": 2
         },
         "talents": [
@@ -302,6 +302,10 @@
           {
             "name": "Restoration",
             "points": 16
+          },
+          {
+            "name": "Balance",
+            "points": 2
           }
         ],
         "equipment": [
@@ -600,8 +604,8 @@
         }
       },
       "updated": {
-        "summary": "2026-12-24T01:28:58.512Z",
-        "talents": "2026-12-23T10:00:21.669Z",
+        "summary": "2026-12-24T10:24:16.574Z",
+        "talents": "2026-12-24T10:24:16.574Z",
         "equipment": "2026-12-23T10:00:21.669Z",
         "professions": "2026-12-23T10:00:21.669Z",
         "media": "2026-12-05T07:47:23.474Z"
@@ -622,7 +626,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798051459000,
+          "lastUpdated": 1798076636000,
           "honorableKills": 2
         },
         "talents": [
@@ -654,44 +658,43 @@
           {
             "slot": "Neck",
             "slotType": "NECK",
-            "id": 11933,
-            "name": "Imperial Jewel",
+            "id": 15411,
+            "name": "Mark of Fordring",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134131.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133440.jpg",
             "stats": [
-              "+8 Stamina",
-              "+32 Attack Power"
+              "+14 Critical Strike",
+              "+26 Attack Power"
             ],
             "enchants": []
           },
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 16679,
-            "name": "Beaststalker's Mantle",
+            "id": 16708,
+            "name": "Shadowcraft Spaulders",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135041.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135038.jpg",
             "stats": [
-              "+7 Intellect",
-              "+11 Agility",
-              "+17 Stamina",
-              "+7 Spirit"
+              "+22 Agility",
+              "+9 Stamina",
+              "+2 Hit"
             ],
             "enchants": []
           },
           {
             "slot": "Back",
             "slotType": "BACK",
-            "id": 15427,
-            "name": "Peerless Cloak of the Falcon",
-            "quality": "UNCOMMON",
+            "id": 13340,
+            "name": "Cape of the Black Baron",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133754.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133772.jpg",
             "stats": [
-              "+9 Intellect",
-              "+9 Agility"
+              "+15 Agility",
+              "+20 Attack Power"
             ],
             "enchants": []
           },
@@ -905,9 +908,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-23T18:59:46.097Z",
+        "summary": "2026-12-24T10:24:16.574Z",
         "talents": "2026-12-23T18:59:46.097Z",
-        "equipment": "2026-12-14T19:16:57.484Z",
+        "equipment": "2026-12-24T10:24:16.574Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -927,7 +930,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798074732000,
+          "lastUpdated": 1798082013000,
           "honorableKills": 0
         },
         "talents": [
@@ -1245,7 +1248,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-24T01:28:58.512Z",
+        "summary": "2026-12-24T10:24:16.574Z",
         "talents": "2026-12-24T01:28:58.512Z",
         "equipment": "2026-12-24T01:28:58.512Z",
         "professions": "2026-12-22T02:40:37.797Z",
