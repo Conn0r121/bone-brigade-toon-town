@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-23T18:59:46.097Z",
+  "fetchedAt": "2026-12-24T01:28:58.512Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -291,7 +291,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798006159000,
+          "lastUpdated": 1798067179000,
           "honorableKills": 2
         },
         "talents": [
@@ -600,7 +600,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-23T10:00:21.669Z",
+        "summary": "2026-12-24T01:28:58.512Z",
         "talents": "2026-12-23T10:00:21.669Z",
         "equipment": "2026-12-23T10:00:21.669Z",
         "professions": "2026-12-23T10:00:21.669Z",
@@ -920,14 +920,14 @@
         "summary": {
           "name": "Cannon",
           "surname": "Eye",
-          "level": 51,
+          "level": 53,
           "race": "Undead",
           "class": "Priest",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797989638000,
+          "lastUpdated": 1798074732000,
           "honorableKills": 0
         },
         "talents": [
@@ -937,7 +937,7 @@
           },
           {
             "name": "Discipline",
-            "points": 10
+            "points": 13
           }
         ],
         "equipment": [
@@ -989,14 +989,16 @@
           {
             "slot": "Back",
             "slotType": "BACK",
-            "id": 12465,
-            "name": "Nightfall Drape",
+            "id": 11623,
+            "name": "Spritecaster Cape",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133757.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133772.jpg",
             "stats": [
-              "+14 Stamina",
-              "+9 Spell Power"
+              "+6 Intellect",
+              "+5 Stamina",
+              "+14 Spell Power",
+              "+6 Spirit"
             ],
             "enchants": []
           },
@@ -1110,28 +1112,32 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
-            "id": 270081,
-            "name": "Purified Ring",
+            "id": 22257,
+            "name": "Bloodclot Band",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133343.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133378.jpg",
             "stats": [
-              "+12 Intellect",
-              "+5 Spell Power"
+              "+8 Intellect",
+              "+8 Stamina",
+              "+5 Spell Damage",
+              "+15 Spell Healing",
+              "+6 Spirit"
             ],
             "enchants": []
           },
           {
             "slot": "Ring 2",
             "slotType": "FINGER_2",
-            "id": 17768,
-            "name": "Woodseed Hoop",
+            "id": 12038,
+            "name": "Lagrave's Seal",
             "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133360.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
             "stats": [
-              "+10 Intellect",
-              "+6 Spell Power"
+              "+7 Intellect",
+              "+8 Spell Power",
+              "+7 Spirit"
             ],
             "enchants": []
           },
@@ -1175,14 +1181,15 @@
           {
             "slot": "Off Hand",
             "slotType": "OFF_HAND",
-            "id": 7610,
-            "name": "Aurora Sphere",
-            "quality": "UNCOMMON",
+            "id": 11625,
+            "name": "Enthralled Sphere",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134121.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134335.jpg",
             "stats": [
-              "+7 Intellect",
-              "+4 Spirit"
+              "+9 Intellect",
+              "+6 Spell Power",
+              "+3 Spirit"
             ],
             "enchants": []
           },
@@ -1238,9 +1245,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-23T10:00:21.669Z",
-        "talents": "2026-12-10T18:12:36.537Z",
-        "equipment": "2026-12-12T02:33:30.973Z",
+        "summary": "2026-12-24T01:28:58.512Z",
+        "talents": "2026-12-24T01:28:58.512Z",
+        "equipment": "2026-12-24T01:28:58.512Z",
         "professions": "2026-12-22T02:40:37.797Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
@@ -1887,7 +1894,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798006197000,
+          "lastUpdated": 1798072622000,
           "honorableKills": 0
         },
         "talents": [
@@ -1923,30 +1930,33 @@
           {
             "slot": "Neck",
             "slotType": "NECK",
-            "id": 22149,
-            "name": "Beads of Ogre Mojo",
+            "id": 22403,
+            "name": "Nacreous Shell Necklace",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133280.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133297.jpg",
             "stats": [
-              "+12 Intellect",
+              "+8 Intellect",
               "+7 Stamina",
-              "+13 Spell Power"
+              "+10 Hit",
+              "+9 Spell Power"
             ],
             "enchants": []
           },
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 15067,
-            "name": "Ironfeather Shoulders",
+            "id": 227019,
+            "name": "Spaulders of The Five Thunders",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135037.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135060.jpg",
             "stats": [
-              "+20 Intellect",
-              "+15 Spell Power",
-              "+8 Spirit"
+              "+11 Intellect",
+              "+10 Strength",
+              "+11 Stamina",
+              "+10 Expertise",
+              "+8 Spell Power"
             ],
             "enchants": []
           },
@@ -1968,15 +1978,15 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 280057,
-            "name": "Robes of Dark Summons",
+            "id": 14536,
+            "name": "Bonebrace Hauberk",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132666.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132636.jpg",
             "stats": [
-              "+14 Stamina",
-              "+18 Hit",
-              "+21 Spell Power"
+              "+15 Intellect",
+              "+56 Attack Power",
+              "+4 Spirit"
             ],
             "enchants": []
           },
@@ -2059,20 +2069,19 @@
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 22275,
-            "name": "Firemoss Boots",
-            "quality": "RARE",
+            "id": 227023,
+            "name": "Treads of The Five Thunders",
+            "quality": "EPIC",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132542.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132592.jpg",
             "stats": [
-              "+18 Intellect",
-              "+8 Stamina",
-              "+7 Spell Damage",
-              "+20 Spell Healing"
+              "+12 Intellect",
+              "+12 Strength",
+              "+13 Stamina",
+              "+4 Mana Regeneration per 5 sec",
+              "+13 Spell Power"
             ],
-            "enchants": [
-              "Enchanted: Attack Power +6 and Armor +24"
-            ]
+            "enchants": []
           },
           {
             "slot": "Ring 1",
@@ -2190,9 +2199,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-23T10:00:21.669Z",
+        "summary": "2026-12-24T01:28:58.512Z",
         "talents": "2026-12-13T07:36:06.694Z",
-        "equipment": "2026-12-23T10:00:21.669Z",
+        "equipment": "2026-12-24T01:28:58.512Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
