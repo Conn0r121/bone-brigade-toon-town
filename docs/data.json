@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-24T18:44:38.873Z",
+  "fetchedAt": "2026-12-25T01:20:40.310Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -626,7 +626,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798136079000,
+          "lastUpdated": 1798152576000,
           "honorableKills": 2
         },
         "talents": [
@@ -913,7 +913,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-24T18:44:38.873Z",
+        "summary": "2026-12-25T01:20:40.310Z",
         "talents": "2026-12-24T18:44:38.873Z",
         "equipment": "2026-12-24T18:44:38.873Z",
         "professions": "2026-12-04T22:30:25.311Z",
@@ -935,7 +935,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798136417000,
+          "lastUpdated": 1798146518000,
           "honorableKills": 0
         },
         "talents": [
@@ -1253,7 +1253,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-24T18:44:38.873Z",
+        "summary": "2026-12-25T01:20:40.310Z",
         "talents": "2026-12-24T01:28:58.512Z",
         "equipment": "2026-12-24T01:28:58.512Z",
         "professions": "2026-12-22T02:40:37.797Z",
@@ -2229,7 +2229,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797990790000,
+          "lastUpdated": 1798153915000,
           "honorableKills": 2
         },
         "talents": [
@@ -2498,7 +2498,7 @@
         "professions": [
           {
             "name": "Mining",
-            "skill": 226,
+            "skill": 228,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
             "primary": true
@@ -2531,10 +2531,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-23T10:00:21.669Z",
+        "summary": "2026-12-25T01:20:40.310Z",
         "talents": "2026-12-23T10:00:21.669Z",
         "equipment": "2026-12-14T19:16:57.484Z",
-        "professions": "2026-12-22T02:40:37.797Z",
+        "professions": "2026-12-25T01:20:40.310Z",
         "media": "2026-12-05T18:00:16.130Z"
       },
       "error": null
