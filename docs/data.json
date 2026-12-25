@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-25T10:34:16.047Z",
+  "fetchedAt": "2026-12-25T18:43:37.847Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -935,46 +935,47 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798176594000,
+          "lastUpdated": 1798220506000,
           "honorableKills": 0
         },
         "talents": [
           {
-            "name": "Holy",
-            "points": 32
+            "name": "Shadow Magic",
+            "points": 31
           },
           {
             "name": "Discipline",
-            "points": 13
+            "points": 14
           }
         ],
         "equipment": [
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 10097,
-            "name": "Councillor's Circlet of Healing",
-            "quality": "UNCOMMON",
+            "id": 9470,
+            "name": "Bad Mojo Mask",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132767.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132482.jpg",
             "stats": [
-              "+18 Spell Damage",
-              "+55 Spell Healing"
+              "+21 Intellect",
+              "+20 Shadow Damage"
             ],
             "enchants": []
           },
           {
             "slot": "Neck",
             "slotType": "NECK",
-            "id": 10829,
-            "name": "Dragon's Eye",
+            "id": 279833,
+            "name": "Courier's Clasp",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133279.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133302.jpg",
             "stats": [
-              "+4 Spell Damage",
-              "+13 Spell Healing",
-              "+15 Spirit"
+              "+10 Intellect",
+              "+8 Spell Power",
+              "+7 Spirit",
+              "+10 Spell Damage Vs Humanoids"
             ],
             "enchants": []
           },
@@ -1071,49 +1072,47 @@
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 274605,
-            "name": "Briny Sash",
+            "id": 17755,
+            "name": "Satyrmane Sash",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132496.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg",
             "stats": [
-              "+9 Intellect",
-              "+9 Spell Damage",
-              "+26 Spell Healing",
-              "+30 Bonus Armor"
+              "+10 Intellect",
+              "+7 Stamina",
+              "+14 Spell Power",
+              "+10 Shadow Resistance"
             ],
             "enchants": []
           },
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 11123,
-            "name": "Rainstrider Leggings",
-            "quality": "RARE",
+            "id": 279826,
+            "name": "Marshdweller's Pants",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134588.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134590.jpg",
             "stats": [
-              "+7 Stamina",
-              "+6 Spell Damage",
-              "+18 Spell Healing",
-              "+26 Spirit"
+              "+8 Intellect",
+              "+13 Stamina",
+              "+11 Spell Power",
+              "+10 Spirit"
             ],
             "enchants": []
           },
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 22245,
-            "name": "Soot Encrusted Footwear",
+            "id": 11822,
+            "name": "Omnicast Boots",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132562.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
             "stats": [
-              "+9 Intellect",
+              "+12 Intellect",
               "+8 Stamina",
-              "+7 Spell Damage",
-              "+20 Spell Healing",
-              "+14 Spirit"
+              "+20 Spell Power"
             ],
             "enchants": []
           },
@@ -1178,14 +1177,26 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 17743,
-            "name": "Resurgence Rod",
+            "id": 9419,
+            "name": "Galgann's Firehammer",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135225.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133054.jpg",
+            "stats": [],
+            "enchants": []
+          },
+          {
+            "slot": "Off Hand",
+            "slotType": "OFF_HAND",
+            "id": 11625,
+            "name": "Enthralled Sphere",
+            "quality": "RARE",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134335.jpg",
             "stats": [
-              "+11 Mana Regeneration per 5 sec",
-              "+11 Health Per 5 Sec."
+              "+9 Intellect",
+              "+6 Spell Power",
+              "+3 Spirit"
             ],
             "enchants": []
           },
@@ -1241,9 +1252,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-25T10:34:16.047Z",
-        "talents": "2026-12-25T10:34:16.047Z",
-        "equipment": "2026-12-25T10:34:16.047Z",
+        "summary": "2026-12-25T18:43:37.847Z",
+        "talents": "2026-12-25T18:43:37.847Z",
+        "equipment": "2026-12-25T18:43:37.847Z",
         "professions": "2026-12-22T02:40:37.797Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
