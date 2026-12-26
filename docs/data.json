@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-26T17:40:59.490Z",
+  "fetchedAt": "2026-12-26T21:50:40.467Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -626,7 +626,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798256850000,
+          "lastUpdated": 1798314930000,
           "honorableKills": 2
         },
         "talents": [
@@ -790,15 +790,15 @@
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 270120,
-            "name": "Boots of Requite",
+            "id": 13967,
+            "name": "Windreaver Greaves",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132588.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132585.jpg",
             "stats": [
-              "+12 Intellect",
-              "+14 Agility",
-              "+11 Spirit"
+              "+4 Intellect",
+              "+20 Agility",
+              "+10 Hit"
             ],
             "enchants": []
           },
@@ -915,9 +915,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-26T09:59:34.370Z",
+        "summary": "2026-12-26T21:50:40.467Z",
         "talents": "2026-12-24T18:44:38.873Z",
-        "equipment": "2026-12-26T17:40:59.490Z",
+        "equipment": "2026-12-26T21:50:40.467Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -937,7 +937,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798302706000,
+          "lastUpdated": 1798320071000,
           "honorableKills": 0
         },
         "talents": [
@@ -1041,32 +1041,31 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 9448,
-            "name": "Spidertank Oilrag",
+            "id": 12626,
+            "name": "Funeral Cuffs",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133679.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg",
             "stats": [
-              "+3 Mana Regeneration per 5 sec",
-              "+9 Spell Power"
+              "+14 Intellect",
+              "+6 Spell Damage",
+              "+18 Spell Healing",
+              "+7 Shadow Resistance"
             ],
-            "enchants": [
-              "Enchanted: Strength +4"
-            ]
+            "enchants": []
           },
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 22256,
-            "name": "Mana Shaping Handwraps",
+            "id": 13253,
+            "name": "Hands of Power",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132951.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132948.jpg",
             "stats": [
-              "+11 Intellect",
-              "+9 Stamina",
-              "+16 Spell Power",
-              "+7 Spirit"
+              "+9 Intellect",
+              "+23 Spell Power",
+              "+8 Spirit"
             ],
             "enchants": []
           },
@@ -1260,9 +1259,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-26T17:40:59.490Z",
+        "summary": "2026-12-26T21:50:40.467Z",
         "talents": "2026-12-26T09:59:34.370Z",
-        "equipment": "2026-12-26T09:59:34.370Z",
+        "equipment": "2026-12-26T21:50:40.467Z",
         "professions": "2026-12-26T01:11:53.202Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
