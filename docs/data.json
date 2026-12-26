@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-25T18:43:37.847Z",
+  "fetchedAt": "2026-12-26T01:11:53.202Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -626,7 +626,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798180600000,
+          "lastUpdated": 1798231540000,
           "honorableKills": 2
         },
         "talents": [
@@ -805,14 +805,15 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
-            "id": 9533,
-            "name": "Masons Fraternity Ring",
+            "id": 280015,
+            "name": "Venomvessel Ring",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133383.jpg",
             "stats": [
-              "+14 Agility",
-              "+5 Stamina"
+              "+11 Stamina",
+              "+11 Hit",
+              "+9 Spirit"
             ],
             "enchants": []
           },
@@ -858,14 +859,15 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 15275,
-            "name": "Thaumaturgist Staff of the Falcon",
-            "quality": "UNCOMMON",
+            "id": 279910,
+            "name": "Beastslayer's Trident",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135140.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135127.jpg",
             "stats": [
-              "+15 Intellect",
-              "+15 Agility"
+              "+26 Agility",
+              "+16 Hit",
+              "+33 Attack Power Vs Beasts"
             ],
             "enchants": []
           },
@@ -913,9 +915,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-25T10:34:16.047Z",
+        "summary": "2026-12-26T01:11:53.202Z",
         "talents": "2026-12-24T18:44:38.873Z",
-        "equipment": "2026-12-25T10:34:16.047Z",
+        "equipment": "2026-12-26T01:11:53.202Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -935,7 +937,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798220506000,
+          "lastUpdated": 1798233386000,
           "honorableKills": 0
         },
         "talents": [
@@ -1188,15 +1190,15 @@
           {
             "slot": "Off Hand",
             "slotType": "OFF_HAND",
-            "id": 11625,
-            "name": "Enthralled Sphere",
+            "id": 18316,
+            "name": "Obsidian Bauble",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134335.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134336.jpg",
             "stats": [
               "+9 Intellect",
-              "+6 Spell Power",
-              "+3 Spirit"
+              "+7 Critical Strike",
+              "+15 Spell Power"
             ],
             "enchants": []
           },
@@ -1219,7 +1221,7 @@
         "professions": [
           {
             "name": "Tailoring",
-            "skill": 251,
+            "skill": 252,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
             "primary": true
@@ -1252,10 +1254,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-25T18:43:37.847Z",
+        "summary": "2026-12-26T01:11:53.202Z",
         "talents": "2026-12-25T18:43:37.847Z",
-        "equipment": "2026-12-25T18:43:37.847Z",
-        "professions": "2026-12-22T02:40:37.797Z",
+        "equipment": "2026-12-26T01:11:53.202Z",
+        "professions": "2026-12-26T01:11:53.202Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
       "error": null
