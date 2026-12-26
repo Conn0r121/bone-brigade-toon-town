@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-26T01:11:53.202Z",
+  "fetchedAt": "2026-12-26T09:59:34.370Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -626,7 +626,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798231540000,
+          "lastUpdated": 1798256850000,
           "honorableKills": 2
         },
         "talents": [
@@ -915,7 +915,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-26T01:11:53.202Z",
+        "summary": "2026-12-26T09:59:34.370Z",
         "talents": "2026-12-24T18:44:38.873Z",
         "equipment": "2026-12-26T01:11:53.202Z",
         "professions": "2026-12-04T22:30:25.311Z",
@@ -930,54 +930,53 @@
         "summary": {
           "name": "Cannon",
           "surname": "Eye",
-          "level": 54,
+          "level": 55,
           "race": "Undead",
           "class": "Priest",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798233386000,
+          "lastUpdated": 1798261308000,
           "honorableKills": 0
         },
         "talents": [
           {
-            "name": "Shadow Magic",
-            "points": 31
+            "name": "Holy",
+            "points": 32
           },
           {
             "name": "Discipline",
-            "points": 14
+            "points": 13
           }
         ],
         "equipment": [
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 9470,
-            "name": "Bad Mojo Mask",
-            "quality": "RARE",
+            "id": 10097,
+            "name": "Councillor's Circlet of Healing",
+            "quality": "UNCOMMON",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132482.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132767.jpg",
             "stats": [
-              "+21 Intellect",
-              "+20 Shadow Damage"
+              "+18 Spell Damage",
+              "+55 Spell Healing"
             ],
             "enchants": []
           },
           {
             "slot": "Neck",
             "slotType": "NECK",
-            "id": 279833,
-            "name": "Courier's Clasp",
+            "id": 10829,
+            "name": "Dragon's Eye",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133302.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133279.jpg",
             "stats": [
-              "+10 Intellect",
-              "+8 Spell Power",
-              "+7 Spirit",
-              "+10 Spell Damage Vs Humanoids"
+              "+4 Spell Damage",
+              "+13 Spell Healing",
+              "+15 Spirit"
             ],
             "enchants": []
           },
@@ -1074,47 +1073,49 @@
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 17755,
-            "name": "Satyrmane Sash",
+            "id": 274605,
+            "name": "Briny Sash",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132513.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132496.jpg",
             "stats": [
-              "+10 Intellect",
-              "+7 Stamina",
-              "+14 Spell Power",
-              "+10 Shadow Resistance"
+              "+9 Intellect",
+              "+9 Spell Damage",
+              "+26 Spell Healing",
+              "+30 Bonus Armor"
             ],
             "enchants": []
           },
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 279826,
-            "name": "Marshdweller's Pants",
-            "quality": "UNCOMMON",
+            "id": 11123,
+            "name": "Rainstrider Leggings",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134590.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134588.jpg",
             "stats": [
-              "+8 Intellect",
-              "+13 Stamina",
-              "+11 Spell Power",
-              "+10 Spirit"
+              "+7 Stamina",
+              "+6 Spell Damage",
+              "+18 Spell Healing",
+              "+26 Spirit"
             ],
             "enchants": []
           },
           {
             "slot": "Feet",
             "slotType": "FEET",
-            "id": 11822,
-            "name": "Omnicast Boots",
+            "id": 22245,
+            "name": "Soot Encrusted Footwear",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132539.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132562.jpg",
             "stats": [
-              "+12 Intellect",
+              "+9 Intellect",
               "+8 Stamina",
-              "+20 Spell Power"
+              "+7 Spell Damage",
+              "+20 Spell Healing",
+              "+14 Spirit"
             ],
             "enchants": []
           },
@@ -1179,12 +1180,17 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 9419,
-            "name": "Galgann's Firehammer",
+            "id": 18491,
+            "name": "Lorespinner",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133054.jpg",
-            "stats": [],
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135657.jpg",
+            "stats": [
+              "+6 Intellect",
+              "+5 Stamina",
+              "+3 Mana Regeneration per 5 sec",
+              "+5 Spirit"
+            ],
             "enchants": []
           },
           {
@@ -1254,9 +1260,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-26T01:11:53.202Z",
-        "talents": "2026-12-25T18:43:37.847Z",
-        "equipment": "2026-12-26T01:11:53.202Z",
+        "summary": "2026-12-26T09:59:34.370Z",
+        "talents": "2026-12-26T09:59:34.370Z",
+        "equipment": "2026-12-26T09:59:34.370Z",
         "professions": "2026-12-26T01:11:53.202Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
