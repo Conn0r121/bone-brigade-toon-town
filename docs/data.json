@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-26T09:59:34.370Z",
+  "fetchedAt": "2026-12-26T17:40:59.490Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -676,15 +676,15 @@
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 16708,
-            "name": "Shadowcraft Spaulders",
+            "id": 18686,
+            "name": "Bone Golem Shoulders",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135038.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135034.jpg",
             "stats": [
-              "+22 Agility",
-              "+9 Stamina",
-              "+2 Hit"
+              "+12 Intellect",
+              "+19 Agility",
+              "+9 Stamina"
             ],
             "enchants": []
           },
@@ -917,7 +917,7 @@
       "updated": {
         "summary": "2026-12-26T09:59:34.370Z",
         "talents": "2026-12-24T18:44:38.873Z",
-        "equipment": "2026-12-26T01:11:53.202Z",
+        "equipment": "2026-12-26T17:40:59.490Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -937,7 +937,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798261308000,
+          "lastUpdated": 1798302706000,
           "honorableKills": 0
         },
         "talents": [
@@ -1260,7 +1260,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-26T09:59:34.370Z",
+        "summary": "2026-12-26T17:40:59.490Z",
         "talents": "2026-12-26T09:59:34.370Z",
         "equipment": "2026-12-26T09:59:34.370Z",
         "professions": "2026-12-26T01:11:53.202Z",
