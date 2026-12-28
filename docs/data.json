@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-27T19:48:17.487Z",
+  "fetchedAt": "2026-12-28T01:06:09.749Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -626,7 +626,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798314930000,
+          "lastUpdated": 1798408910000,
           "honorableKills": 2
         },
         "talents": [
@@ -915,7 +915,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-26T21:50:40.467Z",
+        "summary": "2026-12-28T01:06:09.749Z",
         "talents": "2026-12-24T18:44:38.873Z",
         "equipment": "2026-12-26T21:50:40.467Z",
         "professions": "2026-12-04T22:30:25.311Z",
@@ -937,7 +937,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798400832000,
+          "lastUpdated": 1798416769000,
           "honorableKills": 0
         },
         "talents": [
@@ -1122,6 +1122,21 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
+            "id": 12038,
+            "name": "Lagrave's Seal",
+            "quality": "UNCOMMON",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
+            "stats": [
+              "+7 Intellect",
+              "+8 Spell Power",
+              "+7 Spirit"
+            ],
+            "enchants": []
+          },
+          {
+            "slot": "Ring 2",
+            "slotType": "FINGER_2",
             "id": 22257,
             "name": "Bloodclot Band",
             "quality": "RARE",
@@ -1133,21 +1148,6 @@
               "+5 Spell Damage",
               "+15 Spell Healing",
               "+6 Spirit"
-            ],
-            "enchants": []
-          },
-          {
-            "slot": "Ring 2",
-            "slotType": "FINGER_2",
-            "id": 12038,
-            "name": "Lagrave's Seal",
-            "quality": "UNCOMMON",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
-            "stats": [
-              "+7 Intellect",
-              "+8 Spell Power",
-              "+7 Spirit"
             ],
             "enchants": []
           },
@@ -1244,9 +1244,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-27T19:48:17.487Z",
+        "summary": "2026-12-28T01:06:09.749Z",
         "talents": "2026-12-27T05:46:08.180Z",
-        "equipment": "2026-12-27T05:46:08.180Z",
+        "equipment": "2026-12-28T01:06:09.749Z",
         "professions": "2026-12-26T01:11:53.202Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
