@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-28T01:06:09.749Z",
+  "fetchedAt": "2026-12-28T11:30:52.068Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -291,7 +291,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798093076000,
+          "lastUpdated": 1798433256000,
           "honorableKills": 2
         },
         "talents": [
@@ -398,14 +398,16 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 16710,
-            "name": "Shadowcraft Bracers",
+            "id": 226796,
+            "name": "Feralheart Wristguards",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132606.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132608.jpg",
             "stats": [
-              "+15 Agility",
-              "+7 Stamina"
+              "+5 Agility",
+              "+8 Strength",
+              "+16 Stamina",
+              "+3 Defense"
             ],
             "enchants": []
           },
@@ -604,9 +606,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-24T10:24:16.574Z",
+        "summary": "2026-12-28T11:30:52.068Z",
         "talents": "2026-12-24T10:24:16.574Z",
-        "equipment": "2026-12-23T10:00:21.669Z",
+        "equipment": "2026-12-28T11:30:52.068Z",
         "professions": "2026-12-23T10:00:21.669Z",
         "media": "2026-12-05T07:47:23.474Z"
       },
@@ -930,14 +932,14 @@
         "summary": {
           "name": "Cannon",
           "surname": "Eye",
-          "level": 57,
+          "level": 58,
           "race": "Undead",
           "class": "Priest",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798416769000,
+          "lastUpdated": 1798434268000,
           "honorableKills": 0
         },
         "talents": [
@@ -1122,21 +1124,6 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
-            "id": 12038,
-            "name": "Lagrave's Seal",
-            "quality": "UNCOMMON",
-            "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
-            "stats": [
-              "+7 Intellect",
-              "+8 Spell Power",
-              "+7 Spirit"
-            ],
-            "enchants": []
-          },
-          {
-            "slot": "Ring 2",
-            "slotType": "FINGER_2",
             "id": 22257,
             "name": "Bloodclot Band",
             "quality": "RARE",
@@ -1148,6 +1135,21 @@
               "+5 Spell Damage",
               "+15 Spell Healing",
               "+6 Spirit"
+            ],
+            "enchants": []
+          },
+          {
+            "slot": "Ring 2",
+            "slotType": "FINGER_2",
+            "id": 12038,
+            "name": "Lagrave's Seal",
+            "quality": "UNCOMMON",
+            "itemLevel": null,
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
+            "stats": [
+              "+7 Intellect",
+              "+8 Spell Power",
+              "+7 Spirit"
             ],
             "enchants": []
           },
@@ -1244,9 +1246,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-28T01:06:09.749Z",
+        "summary": "2026-12-28T11:30:52.068Z",
         "talents": "2026-12-27T05:46:08.180Z",
-        "equipment": "2026-12-28T01:06:09.749Z",
+        "equipment": "2026-12-28T11:30:52.068Z",
         "professions": "2026-12-26T01:11:53.202Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
@@ -1259,14 +1261,14 @@
         "summary": {
           "name": "Hunting",
           "surname": "Crooner",
-          "level": 42,
+          "level": 43,
           "race": "Orc",
           "class": "Hunter",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1797865048000,
+          "lastUpdated": 1798427196000,
           "honorableKills": 0
         },
         "talents": [
@@ -1566,7 +1568,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-21T21:04:00.704Z",
+        "summary": "2026-12-28T11:30:52.068Z",
         "talents": "2026-12-10T18:12:36.537Z",
         "equipment": "2026-12-21T21:04:00.704Z",
         "professions": "2026-12-21T21:04:00.704Z",
@@ -1893,7 +1895,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798394532000,
+          "lastUpdated": 1798435813000,
           "honorableKills": 0
         },
         "talents": [
@@ -2198,7 +2200,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-27T19:48:17.487Z",
+        "summary": "2026-12-28T11:30:52.068Z",
         "talents": "2026-12-13T07:36:06.694Z",
         "equipment": "2026-12-24T01:28:58.512Z",
         "professions": "2026-12-04T22:30:25.311Z",
@@ -2220,7 +2222,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798168885000,
+          "lastUpdated": 1798421394000,
           "honorableKills": 2
         },
         "talents": [
@@ -2360,15 +2362,15 @@
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 250523,
-            "name": "Veteran's Silvered Chain Leggings",
+            "id": 287013,
+            "name": "Krol'dok Warplate Legplates",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134657.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134584.jpg",
             "stats": [
-              "+7 Agility",
-              "+11 Strength",
-              "+8 Stamina"
+              "+8 Strength",
+              "+19 Stamina",
+              "+8 Defense"
             ],
             "enchants": []
           },
@@ -2522,9 +2524,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-25T10:34:16.047Z",
+        "summary": "2026-12-28T11:30:52.068Z",
         "talents": "2026-12-23T10:00:21.669Z",
-        "equipment": "2026-12-14T19:16:57.484Z",
+        "equipment": "2026-12-28T11:30:52.068Z",
         "professions": "2026-12-25T01:20:40.310Z",
         "media": "2026-12-05T18:00:16.130Z"
       },
