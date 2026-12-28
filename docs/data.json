@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-28T11:30:52.068Z",
+  "fetchedAt": "2026-12-28T22:28:51.539Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -932,14 +932,14 @@
         "summary": {
           "name": "Cannon",
           "surname": "Eye",
-          "level": 58,
+          "level": 59,
           "race": "Undead",
           "class": "Priest",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798434268000,
+          "lastUpdated": 1798495220000,
           "honorableKills": 0
         },
         "talents": [
@@ -1020,15 +1020,15 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 280057,
-            "name": "Robes of Dark Summons",
+            "id": 276394,
+            "name": "Luxurious Smoking Jacket",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132666.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132688.jpg",
             "stats": [
-              "+14 Stamina",
-              "+18 Hit",
-              "+21 Spell Power"
+              "+18 Intellect",
+              "+17 Spell Power",
+              "+20 Fire Resistance"
             ],
             "enchants": []
           },
@@ -1093,16 +1093,17 @@
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 279826,
-            "name": "Marshdweller's Pants",
-            "quality": "UNCOMMON",
+            "id": 16694,
+            "name": "Devout Skirt",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134590.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134588.jpg",
             "stats": [
-              "+8 Intellect",
-              "+13 Stamina",
-              "+11 Spell Power",
-              "+10 Spirit"
+              "+15 Intellect",
+              "+12 Stamina",
+              "+8 Spell Damage",
+              "+24 Spell Healing",
+              "+23 Spirit"
             ],
             "enchants": []
           },
@@ -1246,9 +1247,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-28T11:30:52.068Z",
+        "summary": "2026-12-28T22:28:51.539Z",
         "talents": "2026-12-27T05:46:08.180Z",
-        "equipment": "2026-12-28T11:30:52.068Z",
+        "equipment": "2026-12-28T22:28:51.539Z",
         "professions": "2026-12-26T01:11:53.202Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
@@ -1895,7 +1896,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798435813000,
+          "lastUpdated": 1798482467000,
           "honorableKills": 0
         },
         "talents": [
@@ -2200,7 +2201,7 @@
         }
       },
       "updated": {
-        "summary": "2026-12-28T11:30:52.068Z",
+        "summary": "2026-12-28T22:28:51.539Z",
         "talents": "2026-12-13T07:36:06.694Z",
         "equipment": "2026-12-24T01:28:58.512Z",
         "professions": "2026-12-04T22:30:25.311Z",
