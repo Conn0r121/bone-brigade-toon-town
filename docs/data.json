@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-28T22:28:51.539Z",
+  "fetchedAt": "2026-12-29T07:08:15.237Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -284,28 +284,28 @@
         "summary": {
           "name": "Corener",
           "surname": "Hardboiled",
-          "level": 59,
+          "level": 60,
           "race": "Tauren",
           "class": "Druid",
           "faction": "Horde",
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798433256000,
+          "lastUpdated": 1798519717000,
           "honorableKills": 2
         },
         "talents": [
           {
             "name": "Feral Combat",
-            "points": 32
+            "points": 36
           },
           {
             "name": "Restoration",
-            "points": 16
+            "points": 10
           },
           {
             "name": "Balance",
-            "points": 2
+            "points": 5
           }
         ],
         "equipment": [
@@ -414,32 +414,33 @@
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 15708,
-            "name": "Blight Leather Gloves",
-            "quality": "UNCOMMON",
+            "id": 226802,
+            "name": "Feralheart Grips",
+            "quality": "EPIC",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132959.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132951.jpg",
             "stats": [
-              "+13 Agility",
-              "+8 Strength",
-              "+8 Stamina"
+              "+7 Agility",
+              "+11 Strength",
+              "+15 Stamina",
+              "+7 Defense",
+              "+12 Dodge"
             ],
-            "enchants": [
-              "Enchanted: Stamina +5 and Armor +40"
-            ]
+            "enchants": []
           },
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 13252,
-            "name": "Cloudrunner Girdle",
+            "id": 226797,
+            "name": "Feralheart Waistguard",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132499.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132504.jpg",
             "stats": [
-              "+14 Agility",
-              "+13 Strength",
-              "+120 Bonus Armor"
+              "+9 Agility",
+              "+11 Strength",
+              "+18 Stamina",
+              "+7 Defense"
             ],
             "enchants": []
           },
@@ -606,9 +607,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-28T11:30:52.068Z",
-        "talents": "2026-12-24T10:24:16.574Z",
-        "equipment": "2026-12-28T11:30:52.068Z",
+        "summary": "2026-12-29T07:08:15.237Z",
+        "talents": "2026-12-29T07:08:15.237Z",
+        "equipment": "2026-12-29T07:08:15.237Z",
         "professions": "2026-12-23T10:00:21.669Z",
         "media": "2026-12-05T07:47:23.474Z"
       },
@@ -939,13 +940,13 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798495220000,
+          "lastUpdated": 1798522574000,
           "honorableKills": 0
         },
         "talents": [
           {
             "name": "Shadow Magic",
-            "points": 32
+            "points": 33
           },
           {
             "name": "Discipline",
@@ -953,7 +954,7 @@
           },
           {
             "name": "Holy",
-            "points": 1
+            "points": 3
           }
         ],
         "equipment": [
@@ -1247,8 +1248,8 @@
         }
       },
       "updated": {
-        "summary": "2026-12-28T22:28:51.539Z",
-        "talents": "2026-12-27T05:46:08.180Z",
+        "summary": "2026-12-29T07:08:15.237Z",
+        "talents": "2026-12-29T07:08:15.237Z",
         "equipment": "2026-12-28T22:28:51.539Z",
         "professions": "2026-12-26T01:11:53.202Z",
         "media": "2026-12-03T02:18:39.711Z"
@@ -1896,7 +1897,7 @@
           "guild": "Midwest Retirement Home",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798482467000,
+          "lastUpdated": 1798521700000,
           "honorableKills": 0
         },
         "talents": [
@@ -1980,15 +1981,15 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 14536,
-            "name": "Bonebrace Hauberk",
+            "id": 13944,
+            "name": "Tombstone Breastplate",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132636.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132639.jpg",
             "stats": [
-              "+15 Intellect",
-              "+56 Attack Power",
-              "+4 Spirit"
+              "+12 Strength",
+              "+12 Stamina",
+              "+28 Critical Strike"
             ],
             "enchants": []
           },
@@ -2201,9 +2202,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-28T22:28:51.539Z",
+        "summary": "2026-12-29T07:08:15.237Z",
         "talents": "2026-12-13T07:36:06.694Z",
-        "equipment": "2026-12-24T01:28:58.512Z",
+        "equipment": "2026-12-29T07:08:15.237Z",
         "professions": "2026-12-04T22:30:25.311Z",
         "media": "2026-12-04T04:18:03.886Z"
       },
@@ -2216,20 +2217,24 @@
         "summary": {
           "name": "Alex",
           "surname": "Dotcom",
-          "level": 44,
+          "level": 45,
           "race": "Orc",
           "class": "Warrior",
           "faction": "Horde",
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798421394000,
+          "lastUpdated": 1798516250000,
           "honorableKills": 2
         },
         "talents": [
           {
             "name": "Fury",
             "points": 35
+          },
+          {
+            "name": "Arms",
+            "points": 1
           }
         ],
         "equipment": [
@@ -2321,14 +2326,14 @@
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 274599,
-            "name": "Oathbound Bracers",
+            "id": 9409,
+            "name": "Ironaya's Bracers of Strength",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132611.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132618.jpg",
             "stats": [
-              "+6 Agility",
-              "+9 Hit"
+              "+11 Strength",
+              "+50 Bonus Armor"
             ],
             "enchants": []
           },
@@ -2492,7 +2497,7 @@
         "professions": [
           {
             "name": "Mining",
-            "skill": 228,
+            "skill": 231,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
             "primary": true
@@ -2525,10 +2530,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-28T11:30:52.068Z",
-        "talents": "2026-12-23T10:00:21.669Z",
-        "equipment": "2026-12-28T11:30:52.068Z",
-        "professions": "2026-12-25T01:20:40.310Z",
+        "summary": "2026-12-29T07:08:15.237Z",
+        "talents": "2026-12-29T07:08:15.237Z",
+        "equipment": "2026-12-29T07:08:15.237Z",
+        "professions": "2026-12-29T07:08:15.237Z",
         "media": "2026-12-05T18:00:16.130Z"
       },
       "error": null
