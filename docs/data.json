@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-30T17:00:29.134Z",
+  "fetchedAt": "2026-12-31T06:22:56.636Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -940,7 +940,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798644199000,
+          "lastUpdated": 1798694404000,
           "honorableKills": 0
         },
         "talents": [
@@ -971,31 +971,34 @@
           {
             "slot": "Neck",
             "slotType": "NECK",
-            "id": 13960,
-            "name": "Heart of the Fiend",
+            "id": 13141,
+            "name": "Tooth of Gnarr",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134335.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133296.jpg",
             "stats": [
-              "+10 Stamina",
-              "+7 Spell Damage",
-              "+22 Spell Healing",
-              "+10 Spirit"
+              "+11 Intellect",
+              "+7 Stamina",
+              "+5 Spell Damage",
+              "+15 Spell Healing",
+              "+3 Mana Regeneration per 5 sec"
             ],
             "enchants": []
           },
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 16689,
-            "name": "Magister's Mantle",
+            "id": 22405,
+            "name": "Mantle of the Scarlet Crusade",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135054.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135033.jpg",
             "stats": [
-              "+22 Intellect",
-              "+6 Stamina",
-              "+8 Spell Power"
+              "+12 Intellect",
+              "+11 Stamina",
+              "+7 Spell Damage",
+              "+20 Spell Healing",
+              "+12 Spirit"
             ],
             "enchants": []
           },
@@ -1018,19 +1021,18 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 10021,
-            "name": "Dreamweave Vest",
+            "id": 16688,
+            "name": "Magister's Robes",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132683.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132666.jpg",
             "stats": [
-              "+9 Intellect",
-              "+18 Spell Power",
-              "+14 Spirit"
+              "+28 Intellect",
+              "+9 Stamina",
+              "+12 Spell Power",
+              "+8 Spirit"
             ],
-            "enchants": [
-              "Enchanted: Intellect +6"
-            ]
+            "enchants": []
           },
           {
             "slot": "Shirt",
@@ -1250,9 +1252,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-30T17:00:29.134Z",
+        "summary": "2026-12-31T06:22:56.636Z",
         "talents": "2026-12-29T23:39:26.835Z",
-        "equipment": "2026-12-29T23:39:26.835Z",
+        "equipment": "2026-12-31T06:22:56.636Z",
         "professions": "2026-12-26T01:11:53.202Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
@@ -2223,10 +2225,10 @@
           "race": "Orc",
           "class": "Warrior",
           "faction": "Horde",
-          "guild": "The Little Buff Boys",
+          "guild": null,
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798516250000,
+          "lastUpdated": 1798687633000,
           "honorableKills": 2
         },
         "talents": [
@@ -2400,13 +2402,16 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
-            "id": 12010,
-            "name": "Fen Ring of Power",
-            "quality": "UNCOMMON",
+            "id": 11118,
+            "name": "Archaedic Stone of the Beast",
+            "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133346.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135241.jpg",
             "stats": [
-              "+16 Attack Power"
+              "+5 Agility",
+              "+4 Strength",
+              "+8 Stamina",
+              "+50 Bonus Armor"
             ],
             "enchants": []
           },
@@ -2499,7 +2504,7 @@
         "professions": [
           {
             "name": "Mining",
-            "skill": 231,
+            "skill": 234,
             "max": 300,
             "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
             "primary": true
@@ -2532,10 +2537,10 @@
         }
       },
       "updated": {
-        "summary": "2026-12-29T07:08:15.237Z",
+        "summary": "2026-12-31T06:22:56.636Z",
         "talents": "2026-12-29T07:08:15.237Z",
-        "equipment": "2026-12-29T07:08:15.237Z",
-        "professions": "2026-12-29T07:08:15.237Z",
+        "equipment": "2026-12-31T06:22:56.636Z",
+        "professions": "2026-12-31T06:22:56.636Z",
         "media": "2026-12-05T18:00:16.130Z"
       },
       "error": null
