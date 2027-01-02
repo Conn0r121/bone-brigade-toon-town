@@ -1,7 +1,7 @@
 {
   "title": "Bone Brigade Toon Town",
   "region": "us",
-  "fetchedAt": "2026-12-31T17:13:10.375Z",
+  "fetchedAt": "2027-01-02T16:16:42.459Z",
   "characters": [
     {
       "slug": "stardew-honeymelon",
@@ -940,7 +940,7 @@
           "guild": "The Little Buff Boys",
           "ruleset": "Normal",
           "itemLevel": null,
-          "lastUpdated": 1798732835000,
+          "lastUpdated": 1798904914000,
           "honorableKills": 0
         },
         "talents": [
@@ -1204,15 +1204,14 @@
           {
             "slot": "Ranged",
             "slotType": "RANGED",
-            "id": 276735,
-            "name": "Tidesong Wand",
+            "id": 22408,
+            "name": "Ritssyn's Wand of Bad Mojo",
             "quality": "RARE",
             "itemLevel": null,
-            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135463.jpg",
+            "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135469.jpg",
             "stats": [
-              "+4 Intellect",
-              "+3 Stamina",
-              "+7 Critical Strike"
+              "+5 Stamina",
+              "+11 Spell Power"
             ],
             "enchants": []
           }
@@ -1253,9 +1252,9 @@
         }
       },
       "updated": {
-        "summary": "2026-12-31T17:13:10.375Z",
+        "summary": "2027-01-02T16:16:42.459Z",
         "talents": "2026-12-29T23:39:26.835Z",
-        "equipment": "2026-12-31T17:13:10.375Z",
+        "equipment": "2027-01-02T16:16:42.459Z",
         "professions": "2026-12-31T17:13:10.375Z",
         "media": "2026-12-03T02:18:39.711Z"
       },
